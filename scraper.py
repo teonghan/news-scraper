@@ -1,547 +1,725 @@
 #!/usr/bin/env python3
 """
-scraper.py — Malaysian News Scraper (CLI / cron-friendly)
+scraper.py v2 — Malaysian news scraper for the UTM Risk Brief
 
-Usage examples:
-  python scraper.py
-  python scraper.py --sources nst malay_mail --delay 2 --max-items 50
-  python scraper.py --output-dir ./data --json --csv
-  python scraper.py --sources nst --no-summary --include-content
-  python scraper.py --quiet   # suppress all non-error output (good for cron)
+What changed from v1
+  * More sources: English + Malay outlets, plus Google News searches that catch
+    any outlet mentioning UTM, KPT/MOHE or QS.
+  * Lead-sentence summaries (news is written lead-first) instead of NLTK
+    frequency scoring. No NLTK dependency.
+  * Every item is tagged in code: relevance score, matched signals, source tier,
+    preliminary confidence. The AI no longer has to do this arithmetic.
+  * Near-duplicate stories are clustered; extra outlets become "corroboration".
+  * A rolling 72-hour store (store.json) keeps first_seen per item, so
+    nothing is lost between runs and "new since last brief" is possible.
+  * A health block reports each feed's status so a dead feed shows in the brief.
+  * Outputs:
+      data/latest_news.json  — v1-compatible shape (old Custom GPT keeps working)
+      data/brief_feed.json   — brief-ready: 24h window, clustered, ranked, tagged
+      data/brief_feed.md     — the same feed as Markdown, for chat browsing tools
+      store.json             — rolling store (internal; CI keeps it on the `state` branch)
+
+v2.1 (2026-12-21): The Star removed (feed gone, terms forbid scraping); Sinar Harian,
+Google News Johor and peer-university searches added; BH/HM timezone fix; honest
+User-Agent; Markdown output; --store-path. Built to run hourly.
+
+Usage
+  python scraper.py                       # scrape all feeds, write outputs
+  python scraper.py --window-hours 12     # change the brief window
   python scraper.py --list-sources
-
-Cron example (every 6 hours, output to /data/news):
-  0 */6 * * * /usr/bin/python3 /opt/scraper.py --output-dir /data/news --quiet >> /var/log/scraper.log 2>&1
+  python scraper.py --offline-csv data/latest_news.csv   # rebuild from a v1 CSV (testing)
 """
 
+from __future__ import annotations
+
 import argparse
+import csv
 import hashlib
+import html
 import json
 import logging
-import random
 import re
 import sys
 import xml.etree.ElementTree as ET
-from collections import Counter
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from io import StringIO
 from pathlib import Path
 from time import sleep
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, quote_plus, urlencode, urlsplit, urlunsplit
 
 import requests
 from bs4 import BeautifulSoup
 
+MYT = timezone(timedelta(hours=8))
+SCHEMA_VERSION = "2.2"
+
 # ─────────────────────────────────────────────
-#  Feed registry  (add more sources here)
+#  Feed registry
+#  tier: 1 = national wire / major daily / government, 2 = other established media,
+#        3 = aggregator result (outlet unknown until parsed)
+#  kind: "rss" (normal feed) or "gnews" (Google News search; outlet read per item)
+#  verified: True = confirmed working when this file was written. Unverified feeds
+#            are tried every run; failures appear in health, never stop the run.
 # ─────────────────────────────────────────────
+def gnews(q: str, lang: str = "en") -> str:
+    if lang == "ms":
+        return f"https://news.google.com/rss/search?q={quote_plus(q)}+when:2d&hl=ms&gl=MY&ceid=MY:ms"
+    return f"https://news.google.com/rss/search?q={quote_plus(q)}+when:2d&hl=en-MY&gl=MY&ceid=MY:en"
+
+
 FEED_REGISTRY: dict[str, dict] = {
-    "nst": {
-        "name": "New Straits Times",
-        "url": "https://www.nst.com.my/feed",
-        # URL path substrings to skip — any article whose link contains one
-        # of these will be dropped before fetching its body.
-        "exclude_paths": ["/lifestyle", "/sports"],
-    },
-    "malay_mail": {
-        "name": "Malay Mail",
-        "url": "https://www.malaymail.com/feed/rss/malaysia",
-        "exclude_paths": [],
-    },
-    # Add more feeds here:
-    # "freemalaysiatoday": {
-    #     "name": "Free Malaysia Today",
-    #     "url": "https://www.freemalaysiatoday.com/feed/",
-    #     "exclude_paths": [],
-    # },
+    # ── General national feeds ────────────────────────────────
+    "nst":          {"name": "New Straits Times", "url": "https://www.nst.com.my/feed",
+                     "tier": 1, "lang": "en", "kind": "rss", "verified": True,
+                     "exclude_paths": ["/lifestyle", "/sports"]},
+    "malay_mail":   {"name": "Malay Mail", "url": "https://www.malaymail.com/feed/rss/malaysia",
+                     "tier": 2, "lang": "en", "kind": "rss", "verified": True, "exclude_paths": []},
+    "bernama":      {"name": "Bernama", "url": "https://www.bernama.com/en/rssfeed.php",
+                     "tier": 1, "lang": "en", "kind": "rss", "verified": True, "exclude_paths": [],
+                     "note": "Feed has no pubDate; first_seen is used as the time."},
+    "fmt":          {"name": "Free Malaysia Today", "url": "https://cms.freemalaysiatoday.com/category/nation/feed",
+                     "tier": 2, "lang": "en", "kind": "rss", "verified": True, "exclude_paths": []},
+    "berita_harian": {"name": "Berita Harian", "url": "https://www.bharian.com.my/feed",
+                     "tier": 1, "lang": "ms", "kind": "rss", "verified": True, "tz_override": "+08:00",
+                     "exclude_paths": ["/sukan", "/hiburan", "/gaya-hidup"]},
+    "harian_metro": {"name": "Harian Metro", "url": "https://www.hmetro.com.my/feed",
+                     "tier": 2, "lang": "ms", "kind": "rss", "verified": True, "tz_override": "+08:00",
+                     "exclude_paths": ["/arena", "/rap", "/hits"]},
+    # Astro Awani removed 2026-12-21: /rss/terkini returns 404. Google News still carries Awani stories.
+    "sinar_harian": {"name": "Sinar Harian", "url": "https://www.sinarharian.com.my/rssFeed/211",
+                     "tier": 1, "lang": "ms", "kind": "rss", "verified": True,
+                     "exclude_paths": ["/sukan", "/hiburan"]},
+
+    # ── Targeted searches (catch UTM / HE stories from any outlet) ──
+    "gn_utm_en":    {"name": "Google News: UTM (EN)", "kind": "gnews", "tier": 3, "lang": "en", "verified": False,
+                     "url": gnews('"Universiti Teknologi Malaysia" OR "UTM Skudai" OR "UTM Johor" OR "UTM Pagoh"'),
+                     "exclude_paths": []},
+    "gn_utm_ms":    {"name": "Google News: UTM (BM)", "kind": "gnews", "tier": 3, "lang": "ms", "verified": False,
+                     "url": gnews('"Universiti Teknologi Malaysia" OR "pelajar UTM" OR "UTM Skudai"', "ms"),
+                     "exclude_paths": []},
+    "gn_he_en":     {"name": "Google News: Malaysian HE (EN)", "kind": "gnews", "tier": 3, "lang": "en", "verified": False,
+                     "url": gnews('"Higher Education Ministry" OR MOHE OR "public universities" Malaysia'),
+                     "exclude_paths": []},
+    "gn_he_ms":     {"name": "Google News: KPT / UA (BM)", "kind": "gnews", "tier": 3, "lang": "ms", "verified": False,
+                     "url": gnews('"Kementerian Pendidikan Tinggi" OR "Menteri Pendidikan Tinggi" OR "universiti awam" OR IPTA', "ms"),
+                     "exclude_paths": []},
+    "gn_rank":      {"name": "Google News: rankings", "kind": "gnews", "tier": 3, "lang": "en", "verified": False,
+                     "url": gnews('"QS World University Rankings" OR "Times Higher Education" Malaysia'),
+                     "exclude_paths": []},
+    "gn_johor":     {"name": "Google News: Johor campus area (BM)", "kind": "gnews", "tier": 3, "lang": "ms", "verified": False,
+                     "url": gnews('(Skudai OR "Johor Bahru" OR Pagoh OR Kulai) (universiti OR pelajar OR kampus OR banjir OR jerebu)', "ms"),
+                     "exclude_paths": []},
+    "gn_peers":     {"name": "Google News: peer universities", "kind": "gnews", "tier": 3, "lang": "en", "verified": False,
+                     "url": gnews('UTeM OR UKM OR USM OR UPM OR UiTM OR "Universiti Malaya" university Malaysia'),
+                     "exclude_paths": []},
 }
 
-USER_AGENTS = [
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36",
-    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36",
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Edge/91.0.864.59",
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Firefox/89.0",
-]
+# Outlet tiers for Google News items (matched against the <source> name)
+OUTLET_TIERS = {
+    1: ["bernama", "new straits times", "nst", "the star", "berita harian", "astro awani", "utusan",
+        "sinar harian", "the edge", "gov.my", "kementerian", "ministry", "reuters", "channel newsasia",
+        "cna", "straits times", "south china morning post", "times higher education", "qs"],
+    2: ["malay mail", "free malaysia today", "fmt", "malaysiakini", "harian metro", "kosmo", "the vibes",
+        "says", "mstar", "oriental daily", "sin chew", "china press", "nanyang", "the sun", "theedge"],
+}
+TIER_BASE_CONFIDENCE = {1: 0.90, 2: 0.80, 3: 0.70}
 
+# Honest, identifiable User-Agent (a university project should say who it is).
+# "Mozilla/5.0 (compatible; ...)" is the usual bot form and is accepted by most sites.
+USER_AGENT = "Mozilla/5.0 (compatible; UTM-RiskBrief/2.2; +https://github.com/teonghan/news-scraper)"
 NAMESPACES = {"content": "http://purl.org/rss/1.0/modules/content/"}
+_TRACKING_KEYS = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content",
+                  "gclid", "fbclid", "mc_cid", "mc_eid", "igshid", "mibextid"}
 
-_TRACKING_KEYS = {
-    "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content",
-    "gclid", "fbclid", "mc_cid", "mc_eid", "igshid", "mibextid",
+# ─────────────────────────────────────────────
+#  Relevance signals (English + Malay). Weights add up; score capped at 100.
+#  Tune here — the skill reads the matched signal names, not the weights.
+#
+#  The job here is to SIGNAL, not to assess: cast a wide net, never drop a story,
+#  and let the AI and the officer judge. Two kinds of signal:
+#    ANCHORS — is this about UTM or our sector? Stories with an anchor sort first.
+#    TOPICS  — what kind of risk is it? They flag a story with or without an anchor.
+#  Malay words take prefixes/suffixes (di-, mem-, pem-, peng-, ter-, -an), so Malay
+#  patterns allow them where it matters (dibuli, digodam, diserang).
+#  v2.2 (2026-12-21): audited on 17,517 real stories; see SIGNALS_AUDIT.md.
+# ─────────────────────────────────────────────
+SIGNALS: dict[str, tuple[int, str]] = {
+    # ── Anchors ──
+    "utm_named":    (60, r"\bUTM\b|Universiti Teknologi Malaysia|\bUTMKL\b|\bUTM ?SPACE\b|\bMJIIT\b|"
+                         r"Malaysia-Japan International Institute of Technology|Azman Hashim International Business School|PALAPES UTM"),
+    "he_sector":    (20, r"\buniversit(y|ies|i)\b|\bIPTA\b|\bIPTS\b|\bIPT\b|\bMOHE\b|\bKPT\b|higher education|pendidikan tinggi|"
+                         r"\bMQA\b|\bPTPTN\b|\bvarsit(y|ies)\b|undergraduate|postgraduate|lecturer|pensyarah|mahasiswa|"
+                         r"\bcampus(es)?\b|\bkampus\b|\bUA\b|\bUUCA\b|\bAUKU\b|\bkolej universiti\b|"
+                         r"(ahli|kakitangan|staf) akademik|\bacademics\b|"
+                         r"(?-i:\b(UTeM|UKM|USM|UPM|UiTM|UIAM|IIUM|UUM|UMS|UNIMAS|UTHM|UMPSA|UniMAP|UMT|UPSI|UniSZA|USIM|UMK)\b)"),
+    "students":     (10, r"\bstudents?\b|\bpelajar\b|\bsiswa(zah)?\b|\bhostel\b|\basrama\b|\bPALAPES\b|\bPLKN\b|\bcadets?\b|\bkadet\b"),
+    "rankings":     (25, r"\bQS\b|Times Higher Education|(?-i:\bTHE\b) ?(World|Asia|Impact)|university rankings?|"
+                         r"rankings? of universities|\bkedudukan universiti\b|\bpenarafan universiti\b"),
+    # ── Topics ──
+    "campus_geo":   (10, r"\bSkudai\b|\bJohor\b|\bJohor Bahru\b|\bJB\b|\bIskandar\b|\bPagoh\b|\bMuar\b|\bKulai\b|\bTebrau\b|"
+                         r"Jalan Semarak|\bRTS\b|\bJS-?SEZ\b|\bcauseway\b|Tambak Johor"),
+    "cyber":        (15, r"phishing|ransomware|malware|data (breach|leak)|kebocoran data|\bhack(ed|ers?|ing)?\b|"
+                         r"\b(di|peng|pe)?godam(an)?\b|\bPDPA\b|cyber ?(attack|security|threat)s?|serangan siber|"
+                         r"keselamatan siber|NACSA|CyberSecurity Malaysia"),
+    "scam":         (5,  r"\bscam(s|mers?)?\b|\bpenipuan\b|\bMCMC\b|impersonat|menyamar"),
+    "env_health":   (12, r"\bhaze\b|jerebu|\bAPI (reading|level|index)|unhealthy (air|API)|air quality|air pollutant|\bIPU\b|Indeks Pencemaran Udara|\bdengue\b|denggi|"
+                         r"heat ?wave|gelombang haba|heatstroke|strok haba|\bflood(s|ing)?\b|\bbanjir\b|outbreak|\bwabak\b|"
+                         r"influenza|\bHFMD\b|\bTB\b|tuberculosis|food poisoning|keracunan makanan|landslide|tanah runtuh"),
+    "ops":          (12, r"power (outage|cut|failure)|blackout|bekalan (air|elektrik)|gangguan bekalan|water (disruption|cut|supply)|"
+                         r"\bSAJ\b|Ranhill|\bclosure\b|(building|roof|ceiling|bridge|structure|wall|hostel|block)s? (partially )?collaps|\bruntuh\b|fire (broke out|gutted|destroyed)|\bgutted\b|\bblaze\b|"
+                         r"(building|lab|laboratory|hostel|campus|dorm|asrama|kampus|faculty)[^.]{0,30}\bfire\b|kebakaran|\bterbakar\b|"
+                         r"explosion|\bletupan\b|lab(oratory)? accident|gas leak|kebocoran gas|structural"),
+    "sensitivity":  (12, r"\b3R\b|racial|\bracis[mt]\b|\bethnic|\bkaum\b|perkauman|\brace (relations|issue|card|-based)|"
+                         r"religio(n|us)|\bagama\b|\bIslam\b|\bdiscriminat|diskriminasi|sensitiviti|\bhalal\b|Akta Hasutan|"
+                         r"Sedition|\bLGBT|\bmurtad\b|apostasy|\bblasphem|menghina"),
+    "safety_death": (15, r"\bdied\b|\bdeath\b|\bkilled\b|\bmaut\b|meninggal|ditemui mati|\b(di|mem|pem|ter)?buli(an)?\b|"
+                         r"\bbull(y|ied|ying)\b|\bragging\b|assault|\b(di)?serang(an)?\b|sexual harassment|gangguan seksual|"
+                         r"\brape[ds]?\b|\b(di)?rogol\b|\bamang\b|\b(men|di)?cabul\b|\bliwat\b|suicide|bunuh diri|\bmissing\b|\b(di)?laporkan hilang\b|"
+                         r"drown(ed|ing)?|\blemas\b|\binjur(ed|ies|y)\b|\bcedera\b"),
+    "welfare":      (12, r"mental health|kesihatan mental|depression|kemurungan|\bprotest(s|ers)?\b|street demonstration|\bhimpunan\b|"
+                         r"\bbantahan\b|drug abuse|penyalahgunaan dadah|tuition fees?|\byuran\b|\bfood insecurity\b|kebajikan pelajar"),
+    "intl":         (8,  r"\bIndonesia\b|\bChina\b|\bChinese students\b|\bvisa\b|immigration|imigresen|international students?|"
+                         r"pelajar antarabangsa|Middle East|\bGaza\b|\bIran\b|\bJapan\b|\bJICA\b|Erasmus"),
+    "policy":       (12, r"directive|\barahan\b|circular|pekeliling|\bguideline|garis panduan|(?-i:\b[A-Z][a-z]+ Act\b)|(?-i:\bAct \d{4}\b)|(?-i:\bthe Act\b)|\bakta\b|amendment|"
+                         r"pindaan|\bpolicy\b|\bdasar (kerajaan|pendidikan|negara|baharu|awam|kementerian)\b|Cabinet|Kabinet|Parliament|Dewan Rakyat"),
+    "funding":      (8,  r"Budget 20\d\d|Belanjawan|\ballocation\b|peruntukan|\bgrant(s)?\b|\bgeran\b|\bMOSTI\b|\bPetronas\b|"
+                         r"Khazanah|\bfunding\b|\bdana\b|funding cut|pemotongan"),
+    "integrity":    (12, r"plagiari|\bplagiat|misconduct|salah laku|fabricat|retraction|\bretracted\b|\bMACC\b|\bSPRM\b|"
+                         r"corruption|rasuah|bribe|integrity|integriti"),
+    "reputation":   (10, r"\bviral\b|\btular\b|backlash|netizens?|kecaman|\bdikecam\b|controvers|kontroversi|\bboikot\b|"
+                         r"\bboycott|outrage|\bslammed\b|\bcriticised\b|\bdikritik\b"),
+    "partnership":  (6,  r"\bMoU\b|\bMoA\b|memorandum|memorandum persefahaman|kerjasama strategik|strategic partnership"),
 }
+ANCHORS = {"utm_named", "he_sector", "students", "rankings"}
+_SIGNAL_RX = {k: re.compile(rx, re.I) for k, (_, rx) in SIGNALS.items()}
+# "UTM" in English is also a map projection & a tracking-param prefix; require word boundary
+# and ignore "utm_" which canonical_url already strips.
 
-MALAY_STOPWORDS = {
-    "yang", "dan", "atau", "untuk", "kepada", "dalam", "dengan",
-    "itu", "ini", "tidak", "ada", "bagi", "oleh", "terhadap",
-    "akan", "kerana", "juga",
-}
+# A UTM academic quoted as an expert on property, rates or elections is not a UTM event.
+# Keep it flagged (a sensitive comment can still matter) but don't let it outrank incidents.
+UTM_COMMENTATOR = re.compile(
+    r"(Universiti Teknologi Malaysia|\bUTM\b)('s)?( \(UTM\))?,?( [\w&'’-]+){0,10}? (associate professor|assoc prof|professor|"
+    r"prof\.?|senior lecturer|lecturer|economist|analyst|academic|researcher|Dr)\b|"
+    r"\b(analyst|economist|academician|academic|professor|senior lecturer|lecturer|penganalisis|pakar)\b[^.]{0,90}"
+    r"(Universiti Teknologi Malaysia|\bUTM\b)", re.I)
+UTM_EVENT_HINTS = re.compile(r"\bUTM (student|cadet|campus|hostel|staff)s?\b|pelajar UTM|kampus UTM|\bat UTM\b|"
+                             r"Palapes|\bVC\b|vice-chancellor|naib canselor", re.I)
+
+_SPEECH = re.compile(r"\b(said|says|according to|told|noted|believes|kata|menurut|berkata|jelasnya)\b", re.I)
+
+# Any academic quoted as an analyst ("penganalisis dari Universiti X berkata…") is commentary,
+# not a university story. Strip those spans before looking for HE-sector words.
+HE_COMMENTATOR = re.compile(
+    r"\b(penganalisis|pensyarah|profesor|prof\.?|analyst|economist|lecturer|professor|academic|academician|pakar|ahli akademik)\b"
+    r"[^.]{0,80}?\b(universiti|university)\b[\w ,'’()-]{0,60}|"
+    r"\b(universiti|university)\b[\w ,'’()-]{0,60}?\b(penganalisis|pensyarah|profesor|analyst|economist|lecturer|professor|academic)\b",
+    re.I)
+
+# School pupils are not HEI students (classification rule: Schools ≠ HEIs).
+SCHOOL_CONTEXT = re.compile(r"\bForm (One|Two|Three|Four|Five|Six|[1-6])\b|\bTingkatan\b|\bSPM\b|\bSTPM\b|\bUPSR\b|\bPT3\b|"
+                            r"\bschools?\b|\bsekolah\b|\bmurid\b|\bpupils?\b|tahfiz|kindergarten|\btadika\b|\bmaahad\b|\bMRSM\b|\bguru\b|\bteachers?\b|\bcikgu\b", re.I)
+
+LOW_SIGNAL_HINTS = re.compile(
+    r"\bfootball\b|\bbola sepak\b|\bHarimau Malaya\b|\bJDT\b|\bbox office\b|\bcelebrit|\bartis\b|"
+    r"\bpetrol price|\bharga minyak\b|\bringgit (opens|closes)|\bBursa\b|\bKLCI\b|\bstock(s)?\b", re.I)
+
 
 # ─────────────────────────────────────────────
-#  Logging setup
+#  Helpers
 # ─────────────────────────────────────────────
-
-def setup_logging(quiet: bool, verbose: bool) -> logging.Logger:
-    logger = logging.getLogger("scraper")
-    handler = logging.StreamHandler(sys.stderr)
-    handler.setFormatter(logging.Formatter("%(asctime)s [%(levelname)s] %(message)s", "%Y-%m-%d %H:%M:%S"))
-    logger.addHandler(handler)
-    if quiet:
-        logger.setLevel(logging.WARNING)
-    elif verbose:
-        logger.setLevel(logging.DEBUG)
-    else:
-        logger.setLevel(logging.INFO)
-    return logger
+def log_setup(quiet: bool, verbose: bool) -> logging.Logger:
+    lg = logging.getLogger("scraper")
+    h = logging.StreamHandler(sys.stderr)
+    h.setFormatter(logging.Formatter("%(asctime)s [%(levelname)s] %(message)s", "%H:%M:%S"))
+    lg.addHandler(h)
+    lg.setLevel(logging.WARNING if quiet else logging.DEBUG if verbose else logging.INFO)
+    return lg
 
 
-# ─────────────────────────────────────────────
-#  Utility helpers
-# ─────────────────────────────────────────────
-
-def random_ua() -> str:
-    return random.choice(USER_AGENTS)
+def now_myt() -> datetime:
+    return datetime.now(MYT).replace(microsecond=0)
 
 
-def clean_text(s: str | None) -> str:
+def iso(dt: datetime | None) -> str | None:
+    return dt.astimezone(MYT).strftime("%Y-%m-%dT%H:%M:%S+08:00") if dt else None
+
+
+def parse_dt(s: str | None, tz_override: str | None = None) -> datetime | None:
+    """Parse a feed date. tz_override (e.g. "+08:00") replaces the stated offset, for feeds
+    that print local Malaysian time but label it +0000 (Berita Harian, Harian Metro)."""
+    if not s or s == "No date":
+        return None
+    try:
+        dt = parsedate_to_datetime(s)
+    except Exception:
+        try:
+            dt = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    if tz_override:
+        sign = -1 if tz_override.startswith("-") else 1
+        hh, mm = tz_override.lstrip("+-").split(":")
+        dt = dt.replace(tzinfo=timezone(sign * timedelta(hours=int(hh), minutes=int(mm))))
+    elif dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(MYT)
+
+
+def clean(s: str | None) -> str:
     if not s:
         return ""
-    s = str(s).replace("\xa0", " ").replace("\u200b", " ")
+    s = html.unescape(str(s)).replace("\xa0", " ").replace("​", " ")
     return re.sub(r"\s+", " ", s).strip()
+
+
+def html_to_text(s: str | None) -> str:
+    if not s:
+        return ""
+    return clean(BeautifulSoup(s, "html.parser").get_text(separator=" ", strip=True))
 
 
 def canonical_url(url: str | None) -> str | None:
     if not url:
         return None
     try:
-        parts = urlsplit(url)
-        q = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=False)
-             if k not in _TRACKING_KEYS]
-        return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(q, doseq=True), ""))
+        p = urlsplit(url.strip())
+        q = [(k, v) for k, v in parse_qsl(p.query) if k not in _TRACKING_KEYS]
+        return urlunsplit((p.scheme, p.netloc, p.path, urlencode(q, doseq=True), ""))
     except Exception:
         return url
 
 
-def safe_iso(pubdate: str | None) -> str | None:
-    try:
-        if not pubdate or pubdate == "No date":
-            return None
-        dt = parsedate_to_datetime(pubdate)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
-        MYT = timezone(timedelta(hours=8))
-        return dt.astimezone(MYT).strftime("%Y-%m-%dT%H:%M:%S+08:00")
-    except Exception:
-        return None
+def make_id(title: str, url: str | None) -> str:
+    return hashlib.sha1(f"{title}|{url or ''}".encode()).hexdigest()[:16]
 
 
-def make_id(title: str | None, link: str | None) -> str:
-    base = f"{title or ''}|{link or ''}"
-    return hashlib.sha1(base.encode()).hexdigest()[:16]
+_BOILERPLATE = re.compile(
+    r"Your browser does not support the (audio|video) element\.?|Click to (listen|read more)\.?|"
+    r"\[?WATCH\]?:?|Follow us on [A-Za-z ,]+\.?|Read more:.*$|Baca juga:.*$|ADVERTISEMENT|IKLAN", re.I)
+_SENT_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-Z\"'“‘(])")
+_DATELINE = re.compile(r"^[A-Z][A-Z .,'-]{2,40}(, [A-Z][a-z]{2} \d{1,2})?\s*[—–:-]\s*")
 
 
-# ─────────────────────────────────────────────
-#  NLTK summariser
-# ─────────────────────────────────────────────
-
-def _ensure_nltk(logger: logging.Logger) -> None:
-    import nltk
-    needed = [("tokenizers/punkt", "punkt"), ("corpora/stopwords", "stopwords")]
-    for path, pkg in needed:
-        try:
-            nltk.data.find(path)
-        except LookupError:
-            logger.debug("Downloading NLTK resource: %s", pkg)
-            nltk.download(pkg, quiet=True)
-
-
-def summarize(text: str, max_chars: int = 600, max_sentences: int = 3,
-              logger: logging.Logger | None = None) -> str:
-    text = clean_text(text)
-    if not text:
-        return text
-    try:
-        import nltk
-        from nltk.corpus import stopwords
-        from nltk.tokenize import sent_tokenize, word_tokenize
-
-        if logger:
-            _ensure_nltk(logger)
-
-        sw = (set(stopwords.words("english"))
-              | set(stopwords.words("indonesian"))
-              | MALAY_STOPWORDS)
-
-        sentences = sent_tokenize(text)
-        words = [w for w in word_tokenize(text.lower()) if w.isalpha() and w not in sw]
-        if not sentences or not words:
-            raise ValueError("Empty after tokenization")
-
-        freq = Counter(words)
-        scored = []
-        for i, s in enumerate(sentences):
-            toks = [w for w in word_tokenize(s.lower()) if w.isalpha()]
-            sc = sum(freq.get(w, 0) for w in toks) / (1 + len(toks))
-            sc *= 1.05 ** max(0, (len(sentences) - i))
-            scored.append((i, sc))
-
-        keep = sorted(i for i, _ in
-                      sorted(scored, key=lambda x: x[1], reverse=True)
-                      [:max(1, min(max_sentences, len(sentences)))])
-        summary = clean_text(" ".join(sentences[i] for i in keep))
-        return summary
-    except Exception:
-        return (text[:max_chars].rsplit(" ", 1)[0] + "…") if len(text) > max_chars else text
-
-
-# ─────────────────────────────────────────────
-#  Scraping core
-# ─────────────────────────────────────────────
-
-def fetch_rss(url: str, logger: logging.Logger) -> ET.Element | None:
-    headers = {"User-Agent": random_ua()}
-    try:
-        resp = requests.get(url, headers=headers, timeout=15)
-        resp.raise_for_status()
-        return ET.fromstring(resp.content)
-    except (requests.RequestException, ET.ParseError) as e:
-        logger.error("RSS fetch/parse failed: %s — %s", url, e)
-        return None
-
-
-
-def fetch_body(url: str, logger: logging.Logger) -> str:
-    headers = {"User-Agent": random_ua()}
-    try:
-        resp = requests.get(url, headers=headers, timeout=15)
-        resp.raise_for_status()
-        soup = BeautifulSoup(resp.content, "html.parser")
-        node = (
-            soup.find("article")
-            or soup.find("div", class_="entry-content")
-            or soup.find("div", class_="td-post-content")
-            or soup.find("div", class_="g-item-content")
-        )
-        if node:
-            for s in node(["script", "style"]):
-                s.extract()
-            return node.get_text(separator="\n", strip=True)
-        return "Content not available (specific article tag not found)"
-    except requests.RequestException as e:
-        logger.warning("Article fetch error: %s — %s", url, e)
-        return "Content not available (network/request error)"
-    except Exception as e:
-        logger.warning("Article parse error: %s — %s", url, e)
-        return "Content not available (parsing error)"
-
-
-def parse_article(item: ET.Element, link: str, logger: logging.Logger) -> str:
-    """Mirror original logic: prefer content:encoded, then description, then scrape."""
-    content_encoded = item.find("content:encoded", NAMESPACES)
-    description_el = item.find("description")
-    description = description_el.text if description_el is not None else ""
-
-    if content_encoded is not None and content_encoded.text and content_encoded.text.strip():
-        soup = BeautifulSoup(content_encoded.text, "html.parser")
-        return soup.get_text(separator="\n", strip=True)
-    if description:
-        soup = BeautifulSoup(description, "html.parser")
-        return soup.get_text(separator="\n", strip=True)
-    return fetch_body(link, logger)
-
-def scrape_feed(key: str, meta: dict, args: argparse.Namespace,
-                logger: logging.Logger) -> list[dict]:
-    feed_name = meta["name"]
-    feed_url = meta["url"]
-    rows: list[dict] = []
-
-    logger.info("Fetching feed: %s (%s)", feed_name, feed_url)
-    feed = fetch_rss(feed_url, logger)
-    if not feed:
-        return rows
-
-    items = feed.findall(".//item")
-    logger.info("  Found %d articles in '%s'", len(items), feed_name)
-
-    # Build the combined exclude list: registry defaults + CLI overrides
-    registry_excludes = meta.get("exclude_paths", [])
-    cli_excludes = args.exclude_paths or []
-    all_excludes = [p.lower() for p in registry_excludes + cli_excludes]
-
-    max_fetch = args.max_fetch if args.max_fetch and args.max_fetch > 0 else len(items)
-
-    skipped = 0
-    for i, item in enumerate(items, 1):
-        title = item.find("title")
-        link_el = item.find("link")
-        pubdate = item.find("pubDate")
-
-        title_text = title.text if title is not None else "No title"
-        link_text = link_el.text if link_el is not None else "No link"
-        date_text = pubdate.text if pubdate is not None else "No date"
-
-        # ── URL-path filter ──────────────────────────────────────────
-        link_lower = link_text.lower()
-        if any(excl in link_lower for excl in all_excludes):
-            logger.debug("  [skip] %s", link_text)
-            skipped += 1
-            continue
-        # ─────────────────────────────────────────────────────────────
-
-        article = parse_article(item, link_text, logger)
-        rows.append({
-            "Source": feed_name,
-            "Title": title_text,
-            "Link": link_text,
-            "Article": article,
-            "Date": date_text,
-        })
-        logger.debug("  [%d/%d] %s", i, len(items), title_text[:80])
-
-        if len(rows) >= max_fetch:
-            logger.info("  Reached --max-fetch limit (%d), stopping early.", max_fetch)
+def lead_summary(text: str, max_chars: int = 420, max_sentences: int = 3) -> str:
+    """First sentences of the article (inverted pyramid). Dateline kept out."""
+    text = clean(text)
+    if not text or text.startswith("Content not available"):
+        return ""
+    text = clean(_BOILERPLATE.sub(" ", text))
+    text = _DATELINE.sub("", text, count=1)
+    out = ""
+    for sent in _SENT_SPLIT.split(text)[:max_sentences]:
+        if len(out) + len(sent) + 1 > max_chars and out:
             break
+        out = f"{out} {sent}".strip()
+    if len(out) > max_chars:
+        out = out[:max_chars].rsplit(" ", 1)[0] + "…"
+    return out
 
-        if i < len(items):
-            sleep(args.delay)
 
-    if skipped:
-        logger.info("  Skipped %d article(s) matching exclude_paths.", skipped)
+def outlet_tier(name: str) -> int:
+    n = name.lower()
+    for tier in (1, 2):
+        if any(k in n for k in OUTLET_TIERS[tier]):
+            return tier
+    return 3
 
+
+def tag(title: str, summary: str, tier: int) -> dict:
+    """Flag a story with every signal it matches. Never drops anything.
+    `anchored` = it touches UTM or the HE sector, so it sorts ahead of general national news."""
+    text = f"{title} {summary}"
+    # UTM's own name contains "Universiti"; don't let it also count as a sector story
+    sector_text = re.sub(r"Universiti Teknologi Malaysia", "UTM", text, flags=re.I)
+    # ...unless the academic is the story (charged, dismissed, harassed, died, misconduct)
+    incident = any(_SIGNAL_RX[k].search(text) for k in ("safety_death", "integrity", "welfare", "cyber"))
+    expert_quote = (bool(HE_COMMENTATOR.search(sector_text)) and bool(_SPEECH.search(text)) and not incident
+                    and not re.search(r"\b(dipecat|dismiss|sacked|charged|didakwa|suspended|digantung)", text, re.I))
+    if expert_quote:
+        sector_text = HE_COMMENTATOR.sub(" ", sector_text)
+    hits = [k for k, rx in _SIGNAL_RX.items() if rx.search(sector_text if k == "he_sector" else text)]
+    # school pupils, not university students
+    if "students" in hits and SCHOOL_CONTEXT.search(text) and not ({"he_sector", "utm_named"} & set(hits)):
+        hits.remove("students")
+        hits.append("school")
+    if expert_quote and "he_sector" not in hits:
+        hits.append("he_commentator")  # an academic quoted on something else; flagged, not anchored
+    score = sum(SIGNALS[k][0] for k in hits if k in SIGNALS)
+    if "utm_named" in hits:
+        if (UTM_COMMENTATOR.search(text) and _SPEECH.search(text) and not UTM_EVENT_HINTS.search(text)):
+            hits[hits.index("utm_named")] = "utm_commentator"
+            score -= SIGNALS["utm_named"][0] - 20
+        elif not re.search(r"Universiti Teknologi Malaysia|UTM (Skudai|Johor|KL|Kuala Lumpur|Pagoh|student|lecturer|researcher|team|staff)|"
+                           r"pelajar UTM|\bat UTM\b|\bUTM'?s\b|of UTM\b", text, re.I):
+            hits.append("utm_bare")  # bare "UTM" without context — keep, but flag weaker
+    if LOW_SIGNAL_HINTS.search(text) and not ({"utm_named", "utm_commentator"} & set(hits)):
+        score = max(0, score - 15)
+        hits.append("low_signal_hint")
+    anchored = (bool(ANCHORS & set(hits)) or "utm_commentator" in hits
+                # campus-area floods, haze, water cuts and outages have a direct pathway to UTM
+                or ("campus_geo" in hits and bool({"env_health", "ops"} & set(hits))))
+    return {"relevance": min(100, score), "signals": hits, "anchored": anchored}
+
+
+# ─────────────────────────────────────────────
+#  Fetching
+# ─────────────────────────────────────────────
+def http_get(url: str, timeout: int = 20, retries: int = 1) -> requests.Response:
+    """GET with one polite retry on rate limiting (429) or a temporary outage (503).
+    Google News returns 429 when searches come too fast."""
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/xml, text/xml, */*"}
+    for attempt in range(retries + 1):
+        r = requests.get(url, headers=headers, timeout=timeout)
+        if r.status_code in (429, 503) and attempt < retries:
+            wait = r.headers.get("Retry-After", "")
+            sleep(min(int(wait), 60) if wait.isdigit() else 15)
+            continue
+        r.raise_for_status()
+        return r
+    return r
+
+
+def fetch_body(url: str, lg: logging.Logger) -> str:
+    try:
+        soup = BeautifulSoup(http_get(url, 15).content, "html.parser")
+        node = (soup.find("article") or soup.find("div", class_="entry-content")
+                or soup.find("div", class_="td-post-content") or soup.find("div", class_="g-item-content"))
+        if node:
+            for s in node(["script", "style", "figure", "aside"]):
+                s.extract()
+            return node.get_text(separator=" ", strip=True)
+    except Exception as e:
+        lg.debug("body fetch failed %s: %s", url, e)
+    return ""
+
+
+def scrape_feed(key: str, meta: dict, args, lg: logging.Logger) -> tuple[list[dict], dict]:
+    health = {"key": key, "name": meta["name"], "ok": False, "items": 0, "kept": 0,
+              "error": None, "newest": None, "verified": meta.get("verified", False)}
+    try:
+        root = ET.fromstring(http_get(meta["url"]).content)
+    except Exception as e:
+        health["error"] = f"{type(e).__name__}: {str(e)[:120]}"
+        lg.warning("Feed failed: %s — %s", meta["name"], health["error"])
+        return [], health
+
+    items = root.findall(".//item")
+    health["ok"] = True
+    health["items"] = len(items)
+    excludes = [p.lower() for p in meta.get("exclude_paths", []) + (args.exclude_paths or [])]
+    rows: list[dict] = []
+    newest = None
+
+    for it in items[: args.max_fetch or None]:
+        title = clean(it.findtext("title"))
+        link = clean(it.findtext("link"))
+        if not title or any(x in link.lower() for x in excludes):
+            continue
+        pub = parse_dt(it.findtext("pubDate"), meta.get("tz_override"))
+        source_name = meta["name"]
+        tier = meta.get("tier", 2)
+
+        if meta["kind"] == "gnews":
+            src_el = it.find("source")
+            outlet = clean(src_el.text) if src_el is not None else ""
+            if outlet:
+                source_name = outlet
+                tier = outlet_tier(outlet)
+                title = re.sub(rf"\s+-\s+{re.escape(outlet)}$", "", title)
+            body = ""  # Google News descriptions are just link lists
+        else:
+            ce = it.find("content:encoded", NAMESPACES)
+            body = html_to_text(ce.text if ce is not None else "") or html_to_text(it.findtext("description"))
+            if len(body) < 120 and args.fetch_bodies:
+                body = fetch_body(link, lg) or body
+                sleep(args.delay)
+
+        if key == "bernama":
+            title = re.sub(r"^(World|General|Politics|Business|Sports|Features)\s*:\s*", "", title)
+
+        rows.append({"title": title, "url": link, "source": source_name, "feed": key,
+                     "tier": tier, "lang": meta.get("lang", "en"), "published": pub, "body": body})
+        if pub and (newest is None or pub > newest):
+            newest = pub
+
+    health["kept"] = len(rows)
+    health["newest"] = iso(newest)
+    lg.info("%-28s %3d items, %3d kept", meta["name"], len(items), len(rows))
+    return rows, health
+
+
+# ─────────────────────────────────────────────
+#  Store, clustering, outputs
+# ─────────────────────────────────────────────
+_STOP = set("the a an of to in on for and or at by with from is are was were be as its it this that "
+            "dan yang di ke dari untuk pada dengan ini itu oleh akan bagi says said kata".split())
+
+
+def title_tokens(t: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if w not in _STOP and len(w) > 2}
+
+
+def jaccard(a: set, b: set) -> float:
+    return len(a & b) / len(a | b) if a and b else 0.0
+
+
+def load_store(path: Path) -> dict:
+    try:
+        return json.loads(path.read_text(encoding="utf-8")).get("items", {})
+    except Exception:
+        return {}
+
+
+def update_store(store: dict, rows: list[dict], now: datetime, keep_hours: int) -> dict:
+    for r in rows:
+        url = canonical_url(r["url"])
+        uid = make_id(r["title"], url)
+        summary = lead_summary(r["body"])
+        rec = store.get(uid)
+        if rec:
+            rec["last_seen"] = iso(now)
+            if summary and not rec.get("summary"):
+                rec["summary"] = summary
+            continue
+        store[uid] = {
+            "id": uid, "title": r["title"], "url": url, "source": r["source"], "feed": r["feed"],
+            "tier": r["tier"], "lang": r["lang"],
+            "publishedAt": iso(r["published"]),
+            "timeAssumed": r["published"] is None,
+            "first_seen": iso(now), "last_seen": iso(now),
+            "summary": summary,
+        }
+    cutoff = now - timedelta(hours=keep_hours)
+    return {k: v for k, v in store.items()
+            if (parse_dt(v["publishedAt"]) or parse_dt(v["first_seen"]) or now) >= cutoff}
+
+
+def effective_time(rec: dict) -> datetime:
+    return parse_dt(rec["publishedAt"]) or parse_dt(rec["first_seen"])
+
+
+def build_brief_feed(store: dict, health: list[dict], now: datetime, args) -> dict:
+    start = now - timedelta(hours=args.window_hours)
+    window = [dict(v) for v in store.values() if start <= effective_time(v) <= now + timedelta(minutes=10)]
+    for rec in window:
+        rec.update(tag(rec["title"], rec.get("summary", ""), rec["tier"]))
+        rec["_tok"] = title_tokens(rec["title"])
+        rec["_lead"] = title_tokens(rec["title"] + " " + rec.get("summary", "")[:250])
+
+    # cluster near-duplicates: best tier first, then earliest
+    window.sort(key=lambda r: (r["tier"], effective_time(r)))
+    clusters: list[dict] = []
+    for rec in window:
+        for c in clusters:
+            if (jaccard(rec["_tok"], c["_tok"]) >= args.cluster_threshold
+                    or jaccard(rec["_lead"], c["_lead"]) >= args.lead_threshold):
+                c["_merged"] += 1
+                # only a different outlet counts as corroboration
+                if rec["source"] != c["source"] and rec["source"] not in {x["source"] for x in c["corroboration"]}:
+                    c["corroboration"].append({"source": rec["source"], "url": rec["url"], "title": rec["title"]})
+                c["relevance"] = max(c["relevance"], rec["relevance"])
+                c["anchored"] = c["anchored"] or rec["anchored"]
+                c["signals"] = sorted(set(c["signals"]) | set(rec["signals"]))
+                if not c.get("summary") and rec.get("summary"):
+                    c["summary"] = rec["summary"]
+                break
+        else:
+            rec["corroboration"] = []
+            rec["_merged"] = 0
+            clusters.append(rec)
+
+    total_merged = sum(c["_merged"] for c in clusters)
+
+    # developing stories: similar coverage 24–72h ago (from the rolling store)
+    earlier = [title_tokens(v["title"]) for v in store.values() if effective_time(v) < start]
+    for c in clusters:
+        n_prev = sum(1 for t in earlier if jaccard(c["_tok"], t) >= args.developing_threshold)
+        c["earlier_coverage"] = n_prev
+        c["developing"] = n_prev > 0
+
+    for c in clusters:
+        conf = TIER_BASE_CONFIDENCE[c["tier"]]
+        if c["corroboration"]:
+            conf += 0.05
+        if not c.get("summary"):
+            conf -= 0.08
+        c["confidence_prelim"] = round(max(0.0, min(1.0, conf)), 2)
+        c["new_since_last_run"] = c["first_seen"] == iso(now)
+        for k in ("_tok", "_lead", "_merged"):
+            c.pop(k, None)
+        c.pop("feed", None)
+        c.pop("last_seen", None)
+
+    # Anchored stories (UTM / HE sector / HEI students / university rankings) first, then by score.
+    clusters.sort(key=lambda c: (not c["anchored"], -c["relevance"], -effective_time(c).timestamp()))
+    relevant = [c for c in clusters if c["relevance"] > 0]
+    background = [c for c in clusters if c["relevance"] == 0]
+    keep = relevant[: args.max_items]
+    room = max(0, args.max_items - len(keep))
+    keep += background[: min(room, args.max_background)]
+    # anchored items always make the cut, even past max_items (they're rare: ~4% of stories)
+    keep += [c for c in relevant[args.max_items:] if c["anchored"]]
+    for c in keep:
+        if c["relevance"] < 20 and c.get("summary"):
+            c["summary"] = lead_summary(c["summary"], max_chars=200, max_sentences=1)
+
+    failed = [h["name"] for h in health if not h["ok"]]
+    return {
+        "schema": SCHEMA_VERSION,
+        "asOf": iso(now),
+        "window": {"hours": args.window_hours, "start": iso(start), "end": iso(now)},
+        "stats": {
+            "stories_in_window": len(clusters),
+            "duplicates_merged": total_merged,
+            "relevant": len(relevant),
+            "returned": len(keep),
+            "omitted_no_signal": len(background) - min(room, args.max_background) if background else 0,
+            "utm_named": sum(1 for c in clusters if "utm_named" in c["signals"]),
+            "anchored": sum(1 for c in clusters if c["anchored"]),
+            "time_assumed": sum(1 for c in keep if c["timeAssumed"]),
+            "developing": sum(1 for c in keep if c["developing"]),
+        },
+        "health": {"feeds_ok": sum(h["ok"] for h in health), "feeds_total": len(health),
+                   "failed": failed, "feeds": health},
+        "items": keep,
+    }
+
+
+def build_v1(store: dict, now: datetime, max_items: int) -> dict:
+    """Same shape as v1 latest_news.json so the existing Custom GPT keeps working."""
+    recs = sorted(store.values(), key=lambda r: effective_time(r), reverse=True)[:max_items]
+    return {"asOf": iso(now), "totalItems": len(recs),
+            "items": [{"id": r["id"], "title": r["title"], "url": r["url"], "source": r["source"],
+                       "publishedAt": r["publishedAt"] or r["first_seen"], "summary": r["summary"]}
+                      for r in recs]}
+
+
+def build_markdown(brief: dict) -> str:
+    """Same content as brief_feed.json, as Markdown. Chat browsing tools read this more
+    reliably than long JSON. The AI should still prefer the JSON when it can fetch it."""
+    st, h, w = brief["stats"], brief["health"], brief["window"]
+    lines = [
+        "# UTM risk brief feed",
+        "",
+        f"- As of: {brief['asOf']} (MYT). Window: last {w['hours']} hours, from {w['start']}.",
+        f"- Stories in window: {st['stories_in_window']}. Relevant: {st['relevant']}. Listed below: {st['returned']}. "
+        f"Duplicates merged: {st['duplicates_merged']}. UTM named: {st['utm_named']}. UTM/HE-linked: {st['anchored']}.",
+        f"- Feeds OK: {h['feeds_ok']} of {h['feeds_total']}."
+        + (f" Failed: {', '.join(h['failed'])}." if h["failed"] else ""),
+        f"- Schema {brief['schema']}. Same-language duplicates are merged here; the same story in BM and English "
+        "may still appear twice and should be merged when writing the brief.",
+        "",
+        "## Stories (UTM/HE-linked first, then by relevance)",
+        "",
+    ]
+    for i, c in enumerate(brief["items"], 1):
+        flags = []
+        if c.get("anchored"):
+            flags.append("UTM/HE link")
+        if c.get("developing"):
+            flags.append("developing")
+        if c.get("new_since_last_run"):
+            flags.append("new this run")
+        if c.get("timeAssumed"):
+            flags.append("time assumed")
+        when = c.get("publishedAt") or c.get("first_seen")
+        lines.append(f"### {i}. {c['title']}")
+        lines.append("")
+        lines.append(f"- {c['source']} (tier {c['tier']}, {c['lang']}), {when}. Relevance {c['relevance']}, "
+                     f"confidence {c['confidence_prelim']}." + (f" {', '.join(flags).capitalize()}." if flags else ""))
+        if c.get("signals"):
+            lines.append(f"- Signals: {', '.join(c['signals'])}")
+        lines.append(f"- Link: {c['url']}")
+        if c.get("corroboration"):
+            lines.append("- Also reported by: " + "; ".join(f"{x['source']} ({x['url']})" for x in c["corroboration"]))
+        if c.get("summary"):
+            lines.append(f"- Lead: {c['summary']}")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def rows_from_v1_csv(path: Path) -> list[dict]:
+    rows = []
+    with open(path, encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            rows.append({"title": clean(r["Title"]), "url": r["Link"], "source": r["Source"],
+                         "feed": "csv", "tier": outlet_tier(r["Source"]), "lang": "en",
+                         "published": parse_dt(r["Date"]), "body": r["Article"]})
     return rows
 
 
 # ─────────────────────────────────────────────
-#  Output builders
+#  CLI
 # ─────────────────────────────────────────────
-
-def build_json(articles: list[dict], args: argparse.Namespace,
-               logger: logging.Logger) -> dict:
-    MYT = timezone(timedelta(hours=8))
-    now_iso = datetime.now(MYT).strftime("%Y-%m-%dT%H:%M:%S+08:00")
-    items: list[dict] = []
-    seen: set[str] = set()
-
-    for a in articles:
-        title = clean_text(a.get("Title"))
-        url = canonical_url(a.get("Link"))
-        uid = make_id(title, url)
-        if uid in seen:
-            continue
-        seen.add(uid)
-
-        summary_text = "" if args.no_summary else summarize(
-            clean_text(a.get("Article", "")),
-            max_chars=args.summary_chars,
-            max_sentences=args.summary_sentences,
-            logger=logger,
-        )
-
-        item: dict = {
-            "id": uid,
-            "title": title,
-            "url": url,
-            "source": clean_text(a.get("Source")),
-            "publishedAt": safe_iso(a.get("Date")),
-            "summary": summary_text,
-        }
-        if args.include_content:
-            item["content"] = clean_text(a.get("Article"))
-        items.append(item)
-
-    items = sorted(items, key=lambda x: x["publishedAt"] or "", reverse=True)
-    items = items[:args.max_items]
-    return {"asOf": now_iso, "totalItems": len(items), "items": items}
-
-
-def build_csv(articles: list[dict]) -> str:
-    import csv
-    buf = StringIO()
-    fieldnames = ["Source", "Title", "Link", "Date", "Article"]
-    writer = csv.DictWriter(buf, fieldnames=fieldnames, extrasaction="ignore",
-                            lineterminator="\n")
-    writer.writeheader()
-    writer.writerows(articles)
-    return buf.getvalue()
-
-
-# ─────────────────────────────────────────────
-#  Argument parser
-# ─────────────────────────────────────────────
-
-def build_parser() -> argparse.ArgumentParser:
-    all_keys = list(FEED_REGISTRY.keys())
-
-    parser = argparse.ArgumentParser(
-        prog="scraper.py",
-        description="Malaysian News Scraper — CLI / cron-friendly",
-        formatter_class=argparse.ArgumentDefaultsHelpFormatter,
-    )
-
-    # Source selection
-    parser.add_argument(
-        "--sources", nargs="+", metavar="SOURCE",
-        default=all_keys,
-        choices=all_keys,
-        help=f"Feed keys to scrape. Available: {', '.join(all_keys)}",
-    )
-    parser.add_argument(
-        "--list-sources", action="store_true",
-        help="Print available source keys and exit.",
-    )
-    parser.add_argument(
-        "--exclude-paths", nargs="+", metavar="PATH", default=[],
-        help=(
-            "Extra URL path substrings to skip for ALL sources, "
-            "e.g. --exclude-paths /opinion /video. "
-            "Per-source exclusions are defined in FEED_REGISTRY."
-        ),
-    )
-
-    # Output
-    parser.add_argument(
-        "--output-dir", metavar="DIR", default=".",
-        help="Directory to write output files.",
-    )
-    parser.add_argument(
-        "--json", dest="write_json", action="store_true", default=True,
-        help="Write JSON output (default: on).",
-    )
-    parser.add_argument(
-        "--no-json", dest="write_json", action="store_false",
-        help="Disable JSON output.",
-    )
-    parser.add_argument(
-        "--csv", dest="write_csv", action="store_true", default=False,
-        help="Write CSV output.",
-    )
-    parser.add_argument(
-        "--no-csv", dest="write_csv", action="store_false",
-        help="Disable CSV output (default: off).",
-    )
-    parser.add_argument(
-        "--filename-prefix", metavar="PREFIX", default="news",
-        help="Prefix for output filenames, e.g. 'news' → news_20240101T120000Z.json",
-    )
-    parser.add_argument(
-        "--no-timestamp", action="store_true", default=False,
-        help="Use fixed filenames (latest_news.json) instead of timestamped ones.",
-    )
-
-    # Scraping behaviour
-    parser.add_argument(
-        "--delay", type=float, default=2.0, metavar="SEC",
-        help="Seconds to wait between article fetches.",
-    )
-
-    # JSON content options
-    parser.add_argument(
-        "--max-items", type=int, default=80, metavar="N",
-        help="Maximum articles in JSON output (applied after scraping).",
-    )
-    parser.add_argument(
-        "--max-fetch", type=int, default=0, metavar="N",
-        help="Stop fetching after N articles per feed (0 = no limit). "
-             "Limits actual HTTP requests, unlike --max-items which only "
-             "trims the final JSON.",
-    )
-    parser.add_argument(
-        "--include-content", action="store_true", default=False,
-        help="Include full article text in JSON (makes file larger).",
-    )
-    parser.add_argument(
-        "--no-summary", action="store_true", default=False,
-        help="Omit the NLTK summary field from JSON.",
-    )
-    parser.add_argument(
-        "--summary-chars", type=int, default=600, metavar="N",
-        help="Max characters per summary (only applies to the except/fallback path).",
-    )
-    parser.add_argument(
-        "--summary-sentences", type=int, default=3, metavar="N",
-        help="Max sentences per summary.",
-    )
-
-    # Verbosity
-    parser.add_argument(
-        "--quiet", "-q", action="store_true", default=False,
-        help="Suppress info output (warnings/errors only). Ideal for cron.",
-    )
-    parser.add_argument(
-        "--verbose", "-v", action="store_true", default=False,
-        help="Enable debug-level output.",
-    )
-
-    return parser
-
-
-# ─────────────────────────────────────────────
-#  Main
-# ─────────────────────────────────────────────
-
 def main() -> int:
-    parser = build_parser()
-    args = parser.parse_args()
+    ap = argparse.ArgumentParser(description="UTM Risk Brief news scraper v2")
+    ap.add_argument("--sources", nargs="+", choices=list(FEED_REGISTRY), default=list(FEED_REGISTRY))
+    ap.add_argument("--list-sources", action="store_true")
+    ap.add_argument("--exclude-paths", nargs="+", default=[])
+    ap.add_argument("--output-dir", default="data")
+    ap.add_argument("--store-path", help="Rolling store file (default: <output-dir>/store.json). "
+                    "CI keeps it outside the published folder, on its own branch.")
+    ap.add_argument("--window-hours", type=int, default=24, help="Brief window (daily brief = 24)")
+    ap.add_argument("--keep-hours", type=int, default=72, help="Rolling store retention")
+    ap.add_argument("--max-fetch", type=int, default=50, help="Max items read per feed")
+    ap.add_argument("--max-items", type=int, default=70, help="Max stories in brief_feed.json")
+    ap.add_argument("--max-background", type=int, default=15, help="No-signal stories kept for context")
+    ap.add_argument("--v1-max-items", type=int, default=60)
+    ap.add_argument("--cluster-threshold", type=float, default=0.55)
+    ap.add_argument("--lead-threshold", type=float, default=0.4)
+    ap.add_argument("--developing-threshold", type=float, default=0.4)
+    ap.add_argument("--fetch-bodies", action="store_true", help="Fetch article page when feed text is thin")
+    ap.add_argument("--delay", type=float, default=1.0)
+    ap.add_argument("--offline-csv", help="Build outputs from a v1 latest_news.csv (testing)")
+    ap.add_argument("--now", help="Override current time (ISO, testing)")
+    ap.add_argument("--quiet", "-q", action="store_true")
+    ap.add_argument("--verbose", "-v", action="store_true")
+    args = ap.parse_args()
+    lg = log_setup(args.quiet, args.verbose)
 
-    logger = setup_logging(args.quiet, args.verbose)
-
-    # --list-sources shortcut
     if args.list_sources:
-        print("\nAvailable sources:")
-        for key, meta in FEED_REGISTRY.items():
-            print(f"  {key:<20} {meta['name']}")
-            print(f"  {'':20} {meta['url']}")
+        for k, m in FEED_REGISTRY.items():
+            print(f"{k:<15} tier {m['tier']}  {'✓' if m.get('verified') else '?'}  {m['name']}")
         return 0
 
-    # Validate output dir
-    out_dir = Path(args.output_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
+    now = datetime.fromisoformat(args.now).astimezone(MYT) if args.now else now_myt()
+    out = Path(args.output_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    store_path = Path(args.store_path) if args.store_path else out / "store.json"
+    store_path.parent.mkdir(parents=True, exist_ok=True)
 
-    # Timestamp for filenames
-    ts = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    def make_path(ext: str) -> Path:
-        if args.no_timestamp:
-            return out_dir / f"latest_{args.filename_prefix}.{ext}"
-        return out_dir / f"{args.filename_prefix}_{ts}.{ext}"
+    rows, health = [], []
+    if args.offline_csv:
+        rows = rows_from_v1_csv(Path(args.offline_csv))
+        health = [{"key": "csv", "name": "offline CSV", "ok": True, "items": len(rows), "kept": len(rows),
+                   "error": None, "newest": None, "verified": True}]
+    else:
+        for k in args.sources:
+            r, h = scrape_feed(k, FEED_REGISTRY[k], args, lg)
+            rows += r
+            health.append(h)
+            # Space out Google News searches; it rate-limits quick bursts (HTTP 429).
+            sleep(4 if FEED_REGISTRY[k]["kind"] == "gnews" else 0.5)
 
-    # Scrape all selected feeds
-    all_articles: list[dict] = []
-    sources = {k: FEED_REGISTRY[k] for k in args.sources}
+    store = update_store(load_store(store_path), rows, now, args.keep_hours)
+    brief = build_brief_feed(store, health, now, args)
+    v1 = build_v1(store, now, args.v1_max_items)
 
-    for i, (key, meta) in enumerate(sources.items(), 1):
-        logger.info("── Feed %d/%d: %s", i, len(sources), meta["name"])
-        rows = scrape_feed(key, meta, args, logger)
-        all_articles.extend(rows)
-        if i < len(sources):
-            sleep(0.5)
+    def dump(name: str, obj: dict) -> int:
+        b = json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        (out / name).write_bytes(b)
+        return len(b)
 
-    if not all_articles:
-        logger.warning("No articles scraped. Exiting.")
+    store_path.write_bytes(json.dumps({"schema": SCHEMA_VERSION, "updated": iso(now), "items": store},
+                                      ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+    size = dump("brief_feed.json", brief)
+    dump("latest_news.json", v1)
+    (out / "brief_feed.md").write_text(build_markdown(brief), encoding="utf-8")
+    lg.info("brief_feed.json: %d stories, %.1f KB | feeds ok %d/%d",
+            brief["stats"]["returned"], size / 1024, brief["health"]["feeds_ok"], brief["health"]["feeds_total"])
+    if brief["health"]["feeds_ok"] == 0:
+        lg.error("All feeds failed.")
         return 1
-
-    logger.info("Total raw articles: %d", len(all_articles))
-
-    # Write outputs
-    written: list[Path] = []
-
-    if args.write_json:
-        payload = build_json(all_articles, args, logger)
-        path = make_path("json")
-        path.write_bytes(
-            json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-        )
-        logger.info("JSON written → %s  (%d items)", path, payload["totalItems"])
-        written.append(path)
-
-    if args.write_csv:
-        path = make_path("csv")
-        path.write_text(build_csv(all_articles), encoding="utf-8-sig")
-        logger.info("CSV  written → %s  (%d rows)", path, len(all_articles))
-        written.append(path)
-
-    if not written:
-        logger.warning("No output format selected (use --json / --csv).")
-
     return 0
 
 
