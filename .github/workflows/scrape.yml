@@ -1,64 +1,73 @@
-name: News Scraper
+name: News Scraper v2
 
 on:
   schedule:
-    # Runs every 6 hours — edit to taste (UTC time)
-    # Tip: https://crontab.guru to build cron expressions
-    - cron: "30 23 * * *"
-    - cron: "30 4 * * *"
-    - cron: "30 8 * * *"
-    
-  # Allow manual trigger from the Actions tab
+    # Hourly, at minute 17. GitHub cron is UTC and best effort: runs are often late,
+    # and the top of the hour is the busiest time, so we avoid minute 00.
+    # The 72-hour store on the `state` branch means a late or dropped run loses nothing,
+    # as long as each feed is read before its items scroll off (NST and BH: about 4 hours).
+    - cron: "17 * * * *"
   workflow_dispatch:
+
+concurrency:
+  group: scraper
+  cancel-in-progress: false
 
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
-      contents: write   # needed to git-push the output back
+      contents: write
 
     steps:
-      # ── 1. Checkout ───────────────────────────────────────────
-      - name: Checkout repository
-        uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v4.2.2
 
-      # ── 2. Set up Python ──────────────────────────────────────
-      - name: Set up Python
-        uses: actions/setup-python@v5.4.0
+      - uses: actions/setup-python@v5.4.0
         with:
           python-version: "3.11"
+          cache: pip
 
-      # ── 3. Install dependencies ───────────────────────────────
-      # Using pip directly (faster than full conda on CI)
       - name: Install dependencies
-        run: |
-          pip install requests beautifulsoup4 lxml nltk
+        run: pip install -r requirements.txt
 
-      # ── 4. Pre-download NLTK data ─────────────────────────────
-      - name: Download NLTK resources
+      # The rolling store lives on its own `state` branch, overwritten every run with no
+      # history, so committing it hourly doesn't grow the repository.
+      - name: Restore rolling store
         run: |
-          python -c "import nltk; nltk.download('punkt'); nltk.download('punkt_tab'); nltk.download('stopwords')"
+          mkdir -p state
+          if git fetch --depth 1 origin state 2>/dev/null; then
+            git show FETCH_HEAD:store.json > state/store.json || rm -f state/store.json
+          else
+            echo "No state branch yet; starting with an empty store."
+          fi
 
-      # ── 5. Run scraper ────────────────────────────────────────
       - name: Run scraper
-        run: |
-          python scraper.py \
-            --sources nst malay_mail \
-            --output-dir data \
-            --no-timestamp \
-            --filename-prefix news \
-            --json \
-            --csv \
-            --max-fetch 30 \
-            --max-items 60 \
-            --quiet
+        run: python scraper.py --output-dir data --store-path state/store.json --window-hours 24 --quiet
 
-      # ── 6. Commit & push output ───────────────────────────────
-      - name: Commit output
+      - name: Show feed health
+        if: always()
+        run: |
+          python -c "import json;h=json.load(open('data/brief_feed.json'))['health'];print('feeds ok', h['feeds_ok'], '/', h['feeds_total']);[print(' FAIL', f['name'], f['error']) for f in h['feeds'] if not f['ok']]"
+
+      - name: Save rolling store
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd state
+          git init -q
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b state
+          git add store.json
+          git commit -qm "state $(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" state
+
+      - name: Commit outputs
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
-          # Only commit if there are actual changes
           git diff --cached --quiet || git commit -m "chore: scrape $(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+          git pull --rebase --autostash || true
           git push
