@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2026-12-24T00:35:12+08:00 (MYT). Window: last 24 hours, from 2026-12-23T00:35:12+08:00.
-- Stories in window: 232. Relevant: 103. Listed below: 70. Duplicates merged: 21. UTM named: 1. UTM/HE-linked: 18.
+- As of: 2026-12-24T05:55:36+08:00 (MYT). Window: last 24 hours, from 2026-12-23T05:55:36+08:00.
+- Stories in window: 229. Relevant: 101. Listed below: 70. Duplicates merged: 21. UTM named: 1. UTM/HE-linked: 18.
 - Feeds OK: 11 of 14. Failed: New Straits Times, Berita Harian, Harian Metro.
 - Schema 2.2. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 
@@ -16,7 +16,7 @@
 
 ### 2. 5,903 pelajar IPTA ditawarkan BAeK PTPTN sehingga Disember 2026
 
-- MalaysiaGazette (tier 3, ms), 2026-12-23T19:11:28+08:00. Relevance 30, confidence 0.62. Utm/he link, new this run.
+- MalaysiaGazette (tier 3, ms), 2026-12-23T19:11:28+08:00. Relevance 30, confidence 0.62. Utm/he link.
 - Signals: he_sector, students
 - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ1pNUTVsanJmdjFSUm5CMnQ1NGpFc1pvUWF4OUpBemp6TlNTTUUwbVhlYUtLZy1HTmRDUkNtaTgwS05BSUtpaldKaFBESVNOMlZlVFk3SXlFakpLM0ZmelFHeVFvcGxSOXlBNzBHLVlHWmRjTkU4Y2w1aUJaQlZCTy1uc0NvLV8zMjlYWmd0MEJhTG83dGlVdTJtSWY4elZGeEF3WA?oc=5
 
@@ -29,13 +29,13 @@
 
 ### 4. PM Anwar Called To Intervene On The Dismissal Of Five UTeM Lecturers
 
-- BusinessToday Malaysia (tier 3, en), 2026-12-23T18:28:05+08:00. Relevance 20, confidence 0.62. Utm/he link, new this run.
+- BusinessToday Malaysia (tier 3, en), 2026-12-23T18:28:05+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOanVDMTZENFFnbk5CUWtyZEFEM3dqQjItbnJNMG5leVV6SjFzSkVCYUgyYWpaQmtiYjJWUXI3M01qV0FNWktURWNCMEc2X1VEaXhRQUJOQ3dvRUxNQmlmb2JLRmJrbURDdnRkSkVRU04wWGlwYVdwNXI1cl9RVFZKVk5ERTVYWFpWSHl3ZWgxOWE5UWRLYWFOOFBobUpvRUpydUxucW9CZDd0SzlFMkRjcW5fRQ?oc=5
 
 ### 5. Dua lelaki ditahan samun pengawal keselamatan warga Nepal
 
-- Sinar Harian (tier 1, ms), 2026-12-23T17:45:00+08:00. Relevance 20, confidence 0.9. Utm/he link, new this run.
+- Sinar Harian (tier 1, ms), 2026-12-23T17:45:00+08:00. Relevance 20, confidence 0.9. Utm/he link.
 - Signals: students, campus_geo
 - Link: https://www.sinarharian.com.my/article/809803/berita/semasa/dua-lelaki-ditahan-samun-pengawal-keselamatan-warga-nepal
 - Lead: Dua lelaki tempatan ditahan selepas dipercayai terbabit dalam kejadian samun terhadap seorang pengawal keselamatan warga Nepal di sebuah hostel pekerja di Kampung Baru Teluk Ramunia, Pengerang di sini pada 14 Disember lalu.Ketua Polis Daerah Kota Tinggi, Superintenden Yusof Othman berkata, kedua-dua suspek berusia 25 dan 26 tahun itu ditahan secara berasingan di sekitar Johor Bahru pada Isnin.Menurutnya, tangkapan…
@@ -95,7 +95,7 @@
 
 ### 14. Rafizi gesa tubuh jawatankuasa bebas siasat pemecatan lima pensyarah UTeM
 
-- Berita Harian (tier 1, ms), 2026-12-23T15:14:44+08:00. Relevance 20, confidence 0.82. Utm/he link, new this run.
+- Berita Harian (tier 1, ms), 2026-12-23T15:14:44+08:00. Relevance 20, confidence 0.82. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1F4aXM0Q1NYbzhhMlAzUmFrNUxTMU5Ucl96WHF6bjFZMmpZUnNyS19peW5reE41Z1BpbkRHMEZURTBzeU9uV3pZVU1pR1VDT1QtbThPVmR3b0tqZ3A5eDNpZ0dMQldxdHVZUlZCOEttNlBiUEh2Z1J0bTQ2R3JqaGZBTk1Fc0FDTWtGNy15dXBmeVpzd0FGbENsRHVPUW45ZjdDbk0wZWloaEpSQ3B2Vms5endvRGdqS2Z1bkhRdU1IaUZBVXN2OEVZMNIBywFBVV95cUxPS1F4aXM0Q1NYbzhhMlAzUmFrNUxTMU5Ucl96WHF6bjFZMmpZUnNyS19peW5reE41Z1BpbkRHMEZURTBzeU9uV3pZVU1pR1VDT1QtbThPVmR3b0tqZ3A5eDNpZ0dMQldxdHVZUlZCOEttNlBiUEh2Z1J0bTQ2R3JqaGZBTk1Fc0FDTWtGNy15dXBmeVpzd0FGbENsRHVPUW45ZjdDbk0wZWloaEpSQ3B2Vms5endvRGdqS2Z1bkhRdU1IaUZBVXN2OEVZMA?oc=5
 
@@ -107,7 +107,7 @@
 
 ### 16. Beri kuasa kepada mahasiswa, warga universiti pilih naib canselor, rektor
 
-- Berita Harian (tier 1, ms), 2026-12-23T13:22:26+08:00. Relevance 20, confidence 0.87. Utm/he link, new this run.
+- Berita Harian (tier 1, ms), 2026-12-23T13:22:26+08:00. Relevance 20, confidence 0.87. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWFIa2Rab3c4QmtSRWNnbGRvd1pIQ184emNWWUZkZlZaSUhBZFlCa2hiYWtDdjQ4T1JCcVRFOXlRWmwwaVQ5bXhiVU90Vnhna2lhc3VmR1l6TS1PaHg0QjlkS3RCZ3JfblIyRl9SVmNlQ3hjYkhVS2kyTUxPb3RjLUwteVIzMVgzZFVrNlJaQXlXVC11eWZXWkVDMzJseUVZWlEtV2lBWE4wS2JwX2JqcUxiYmJlS0JXSWx6VUpWaUtQdVXSAcgBQVVfeXFMUHpxdERsaTFrS1hKS1VoRjJWZ2JBM3NSSnFoTVNoelFJRnhqY0xsdmdtRmtaUnVVNUdpcUNXTWpqOFVEZ1ludHFnYzA0WnpuMC16eUhlMkkwck1aTGZ5SERMbFpIejNXSzZubEZtMTRxQ1RtMXBBSFhaY3pMMTBiQ2J5dEpGa2d6ZnZrMnE0Q0lvY0JGR3JTYWRXbGY2ZWZnNU42QnJqTFlHaG1pWUNhYWFJYTRjNmxueUVpWTJRQnFZVVc2Yzd4Tzc?oc=5
 - Also reported by: Harian Metro (https://news.google.com/rss/articles/CBMivwFBVV95cUxPS01iUktieU85b0JaZmhjczNvOFhQZlk4UEx4R0NTejVkbUNhSkluZ2EtVmFyWi1BdG5ieFlGVTlveXhRSGswRVI4VkNpdEljY18xX285R240SEt5LXdQSDBJNXdGNF83c3BBVXdtSk8xcGVNOWJxTmJBT3pDYmY3eVJQUU5xLVZodEZDRTA0dy01WWVRM3BRTDh5VnJrTzgwMVAtYWVJZy1CS1ZZcEJvTlJyUVhEa1hiWmtJV2lhQdIBxAFBVV95cUxQaWtzaVlXM0VicVNRRWp6UVVVd1doOHZ5MVdjLTE5Q0pScFhuUGpVNlNqbWJaQW9Wc0lteTdpOUtjZzkzdDNhdDVVS0g0SEtGcjcxQXJCOHpacm9YWm5Peko3V1cyWkJvVjNKRWNIdWczUVUyaFBQYlVETUZTSGtLREh5c0cwLXBwWFI1d1Z2Mm0zck9RZGNYVXBaZ3d4dHJLb0lDNUFCdmhvX0JLNDFDNmt4TTh3UnIzel9LbFkzbktDaFI3?oc=5)
@@ -147,14 +147,14 @@
 
 ### 22. Wanita Orang Asli maut dalam kebakaran
 
-- Sinar Harian (tier 1, ms), 2026-12-23T17:58:00+08:00. Relevance 27, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-23T17:58:00+08:00. Relevance 27, confidence 0.9.
 - Signals: ops, safety_death
 - Link: https://www.sinarharian.com.my/article/809807/berita/semasa/wanita-orang-asli-maut-dalam-kebakaran
 - Lead: Seorang wanita Orang Asli ditemukan meninggal dunia dalam kebakaran sebuah rumah di Kampung Kepayang berhampiran Sekolah Kebangsaan (SK) Pos Raya, Jalan Simpang Pulai menghala ke Cameron Highlands pada Rabu.Penolong Pengarah Bahagian Operasi Jabatan Bomba dan Penyelamat Malaysia (JBPM) Perak, Sabarodzi Nor Ahmad berkata, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 6.29 pagi.Menurutnya,…
 
 ### 23. Di sebalik pergolakan politik, Arthur tetap utamakan amanah negara
 
-- Sinar Harian (tier 1, ms), 2026-12-23T16:57:00+08:00. Relevance 27, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-23T16:57:00+08:00. Relevance 27, confidence 0.9.
 - Signals: safety_death, policy
 - Link: https://www.sinarharian.com.my/article/809794/berita/nasional/di-sebalik-pergolakan-politik-arthur-tetap-utamakan-amanah-negara
 - Lead: Di tengah-tengah kehangatan politik negara termasuk dakwaan Parti Bersatu Rakyat Sabah (PBRS) bakal meninggalkan Barisan Nasional (BN), presidennya, Datuk Arthur Joseph Kurup tetap meneruskan tanggungjawabnya sebagai anggota Kabinet.Menteri Sumber Asli dan Kelestarian Alam itu menerusi satu perkongsian menegaskan komitmennya untuk terus melaksanakan amanah yang diberikan kepada beliau."Tanggungjawab dan amanah…
@@ -175,7 +175,7 @@
 
 ### 26. Malaysia perkenal dua sistem baharu perkukuh amaran awal jerebu kepada negara ASEAN
 
-- Sinar Harian (tier 1, ms), 2026-12-23T19:06:00+08:00. Relevance 24, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-23T19:06:00+08:00. Relevance 24, confidence 0.9.
 - Signals: env_health, ops
 - Link: https://www.sinarharian.com.my/article/809817/berita/nasional/malaysia-perkenal-dua-sistem-baharu-perkukuh-amaran-awal-jerebu-kepada-negara-asean
 - Lead: Malaysia memperkenalkan dua sistem baharu bagi memperkukuh amaran awal risiko kebakaran hutan dan tanah serta meningkatkan ketepatan ramalan pencemaran jerebu rentas sempadan kepada negara ASEAN.Menteri Sumber Asli dan Kelestarian Alam, Datuk Seri Arthur Joseph Kurup berkata, kedua-dua sistem yang dibangunkan Jabatan Meteorologi Malaysia (MetMalaysia) itu ialah Sistem Pemantauan Risiko Kebakaran Hutan Asia Tenggara…
@@ -197,7 +197,7 @@
 
 ### 29. Kerajaan Madani terus perkukuh tradisi keilmuan, institusi Islam - PM
 
-- Sinar Harian (tier 1, ms), 2026-12-23T20:16:00+08:00. Relevance 20, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-23T20:16:00+08:00. Relevance 20, confidence 0.9.
 - Signals: sensitivity, funding
 - Link: https://www.sinarharian.com.my/article/809823/berita/nasional/kerajaan-madani-terus-perkukuh-tradisi-keilmuan-institusi-islam---pm
 - Lead: Perdana Menteri, Datuk Seri Anwar Ibrahim berkata kerajaan Madani terus menyuburkan tradisi keilmuan dan memperkukuh institusi agama sepanjang tahun ini.Beliau berkata, kerajaan menganjurkan pelbagai majlis ilmu yang menghimpunkan para ulama dan cendekiawan dari dalam dan luar negara.Anwar berkata, peruntukan belanjawan yang besar bagi hal ehwal Islam juga mencerminkan komitmen untuk memperkukuh institusi agama dan…
@@ -217,20 +217,20 @@
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/23/fourteen-days-12-bills-and-rm460b-how-malaysias-senate-wrapped-up-2026/248161)
 - Lead: KUALA LUMPUR, Dec 23 (Bernama) -- Policy reforms affecting the lives of Malaysians, ranging from wider access to education and greater protection for working mothers to giving former offenders a second chance, marked the latest Dewan Negara sitting.
 
-### 32. Cyber alert level up: MCMC and NACSA issue a practical checklist
+### 32. Anwar prays for Takiyuddin's speedy recovery after accident
+
+- New Straits Times (tier 1, en), 2026-12-23T09:06:08+08:00. Relevance 20, confidence 0.95. Developing.
+- Signals: funding, policy
+- Link: https://www.nst.com.my/news/nation/2026/12/1604501/anwar-prays-takiyuddins-speedy-recovery-after-accident
+- Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/23/may-allah-grant-him-strength-anwar-reaches-across-political-divide-after-takiyuddins-motorcycle-crash/248162)
+- Lead: Prime Minister Datuk Seri Anwar Ibrahim has wished Kota Baru member of parliament Datuk Seri Takiyuddin Hassan a speedy recovery following a motorcycle accident. In a post on X, Anwar also prayed for Takiyuddin to be granted good health and strength, and for his medical treatment to proceed smoothly.
+
+### 33. Cyber alert level up: MCMC and NACSA issue a practical checklist
 
 - Malay Mail (tier 2, en), 2026-12-23T08:59:00+08:00. Relevance 20, confidence 0.8.
 - Signals: cyber, scam
 - Link: https://www.malaymail.com/news/malaysia/2026/12/23/cyber-alert-level-up-mcmc-and-nacsa-issue-a-practical-checklist/248164
 - Lead: The Malaysian Communications and Multimedia Commission (MCMC) and the National Cyber Security Agency (NACSA) have urged the public and public and private sector organisations to strengthen their preparedness against cyber threats following the elevation of the National Cyber Threat Level (NCTL) from Moderate to Alert, effective Dec 24.
-
-### 33. Anwar Prays For Takiyuddin's Speedy Recovery After Accident
-
-- Bernama (tier 1, en), 2026-12-23T04:50:47+08:00. Relevance 20, confidence 0.95. Time assumed.
-- Signals: funding, policy
-- Link: http://www.bernama.com/en/news.php?id=2651031
-- Also reported by: New Straits Times (https://www.nst.com.my/news/nation/2026/12/1604501/anwar-prays-takiyuddins-speedy-recovery-after-accident); Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/23/may-allah-grant-him-strength-anwar-reaches-across-political-divide-after-takiyuddins-motorcycle-crash/248162)
-- Lead: KUALA LUMPUR, Dec 23 (Bernama) -- Prime Minister Datuk Seri Anwar Ibrahim has wished Kota Bharu Member of Parliament Datuk Seri Takiyuddin Hassan a speedy recovery following a motorcycle accident.
 
 ### 34. North Korea threatens to target Japan over military buildup
 
@@ -241,7 +241,7 @@
 
 ### 35. Cyberattacks Disrupt Public Services In Czech Cities
 
-- Bernama (tier 1, en), 2026-12-24T00:35:12+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-24T00:35:12+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2651396
 - Lead: PRAGUE, Dec 23 (Bernama-Xinhua) -- Several cities in the Czech Republic have been forced to temporarily shut down their web servers following a series of cyberattacks, which disrupted municipal…
@@ -347,77 +347,77 @@
 
 ### 50. Malaysia Urges ASEAN To Expedite Ratification Of Transboundary Haze Centre Agreement
 
-- Bernama (tier 1, en), 2026-12-24T00:35:12+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-24T00:35:12+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: env_health
 - Link: http://www.bernama.com/en/news.php?id=2651365
 - Lead: PUTRAJAYA, Dec 23 (Bernama) -- Malaysia has urged ASEAN member states to expedite ratification of the Agreement on the Establishment of the ASEAN Coordinating Centre for Transboundary Haze Pollution…
 
 ### 51. SPRM tahan pegawai diplomatik Malaysia di Nepal
 
-- Sinar Harian (tier 1, ms), 2026-12-24T00:13:00+08:00. Relevance 12, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-24T00:13:00+08:00. Relevance 12, confidence 0.9.
 - Signals: integrity
 - Link: https://www.sinarharian.com.my/article/809834/berita/semasa/sprm-tahan-pegawai-diplomatik-malaysia-di-nepal
 - Lead: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) menahan seorang pegawai diplomatik Malaysia berusia lingkungan 40-an kerana disyaki menerima wang rasuah daripada dua syarikat sebagai balasan membantu…
 
 ### 52. PN wants Bersatu to explain support for Anwar, PH
 
-- Free Malaysia Today (tier 2, en), 2026-12-24T00:09:01+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-24T00:09:01+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/24/pn-wants-bersatu-to-explain-support-for-anwar-ph
 - Lead: PN deputy chairman Tuan Ibrahim Tuan Man (left) questioned Bersatu president Muhyiddin Yassin's 'apparent contradiction' in declaring support for the unity government until the end of its…
 
 ### 53. Tujuh menteri, lima timbalan menteri BN serah surat letak jawatan kepada PM
 
-- Sinar Harian (tier 1, ms), 2026-12-23T23:02:00+08:00. Relevance 12, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-23T23:02:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/809829/berita/politik/tujuh-menteri-lima-timbalan-menteri-bn-serah-surat-letak-jawatan-kepada-pm
 - Lead: Kesemua tujuh menteri Kabinet dan lima timbalan menteri yang mewakili UMNO dan Barisan Nasional (BN) telah menyerahkan surat peletakan jawatan masing-masing kepada Perdana Menteri, Datuk Seri Anwar…
 
 ### 54. SPRM terima aduan dakwaan salah guna kuasa pengambilalihan Boustead Plantations
 
-- Sinar Harian (tier 1, ms), 2026-12-23T22:54:00+08:00. Relevance 12, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-23T22:54:00+08:00. Relevance 12, confidence 0.9.
 - Signals: integrity
 - Link: https://www.sinarharian.com.my/article/809828/berita/semasa/sprm-terima-aduan-dakwaan-salah-guna-kuasa-pengambilalihan-boustead-plantations
 - Lead: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) menerima aduan berhubung dakwaan salah guna kuasa dalam urus niaga pengambilalihan Boustead Plantations Bhd.Ketua Pesuruhjaya SPRM, Datuk Seri Abd Halim…
 
 ### 55. MACC receives complaint over LTAT’s proposed sale of BPlant stake
 
-- Free Malaysia Today (tier 2, en), 2026-12-23T22:18:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-23T22:18:00+08:00. Relevance 12, confidence 0.8.
 - Signals: integrity
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/23/macc-receives-complaint-over-ltat-s-proposed-sale-of-bplant-stake
 - Lead: MACC chief Abd Halim Aman said the agency will examine the complaint by Muafakat Nasional supreme council member Khairuddin Abu Hassan before deciding on further action.
 
 ### 56. All BN Cabinet members have tendered resignations, says Asyraf
 
-- Free Malaysia Today (tier 2, en), 2026-12-23T21:47:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-23T21:47:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/23/all-bn-cabinet-members-have-tendered-resignations-says-asyraf
 - Lead: Umno secretary-general Asyraf Wajdi Dusuki also confirmed receiving a copy of Umno vice-president Khaled Nordin’s resignation letter as defence minister, which takes effect tomorrow.
 
 ### 57. Kerajaan Madani mampu mentadbir hingga tamat penggal - BBC
 
-- Sinar Harian (tier 1, ms), 2026-12-23T19:17:00+08:00. Relevance 12, confidence 0.9. Developing, new this run.
+- Sinar Harian (tier 1, ms), 2026-12-23T19:17:00+08:00. Relevance 12, confidence 0.9. Developing.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/809818/berita/nasional/kerajaan-madani-mampu-mentadbir-hingga-tamat-penggal---bbc
 - Lead: Kerajaan Madani masih mempunyai majoriti yang jelas di Dewan Rakyat untuk terus mentadbir sehingga tamat penggal Parlimen ke-15 susulan penarikan sokongan UMNO dan Barisan Nasional (BN), menurut…
 
 ### 58. SPRM sedia bantu JPSM aspek intipan, risikan
 
-- Sinar Harian (tier 1, ms), 2026-12-23T19:15:00+08:00. Relevance 12, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-23T19:15:00+08:00. Relevance 12, confidence 0.9.
 - Signals: integrity
 - Link: https://www.sinarharian.com.my/article/809820/berita/semasa/sprm-sedia-bantu-jpsm-aspek-intipan-risikan
 - Lead: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) bersedia membantu Jabatan Perhutanan Semenanjung Malaysia (JPSM) dalam aspek intipan dan risikan bagi memperkukuh usaha membanteras rasuah serta salah…
 
 ### 59. Bekas menteri, timbalan menteri dibenar masuk pejabat ambil barang peribadi
 
-- Sinar Harian (tier 1, ms), 2026-12-23T18:32:00+08:00. Relevance 12, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-23T18:32:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/809811/berita/nasional/bekas-menteri-timbalan-menteri-dibenar-masuk-pejabat-ambil-barang-peribadi
 - Lead: Menteri dan Timbalan Menteri yang meletakkan jawatan dibenarkan memasuki pejabat masing-masing bagi mengemas dan mengambil barangan peribadi namun tertakluk kepada prosedur kawalan keselamatan…
 
 ### 60. Former ministers, deputies allowed into offices to collect belongings, says PM’s dept
 
-- Free Malaysia Today (tier 2, en), 2026-12-23T18:09:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-23T18:09:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/23/former-ministers-deputies-allowed-into-offices-to-collect-belongings-says-pm-s-dept
 - Lead: The Prime Minister’s Department said the guidelines were based on the Official Secrets Act 1972 and the Security Instructions (Review and Amendment 2017).
@@ -464,29 +464,29 @@
 - Link: https://www.malaymail.com/news/malaysia/2026/12/23/from-billions-lost-to-leaked-exams-what-happened-in-malaysias-biggest-court-trials-of-2026/248177
 - Lead: High-profile court cases involving politicians, senior government officials and military personnel-from alleged financial misconduct at Lembaga Tabung Haji (TH) to military procurement probes and the…
 
-### 67. Umno ministers defying Zahid risk sacking from party, say analysts
+### 67. GOV'T INSTITUTIONS TO PRIORITISE LOCAL PRODUCE FROM JAN 1, 2027
+
+- Malay Mail (tier 2, en), 2026-12-23T09:08:00+08:00. Relevance 12, confidence 0.8. Developing.
+- Signals: policy
+- Link: https://www.malaymail.com/news/malaysia/2026/12/23/govt-institutions-to-prioritise-local-produce-from-jan-1-2027/248166
+- Lead: KUALA LUMPUR, Dec 22 (Bernama) -- A policy initiative to prioritise local agricultural produce in government institution procurement will begin in stages from Jan 1 next year.
+
+### 68. Umno ministers defying Zahid risk sacking from party, say analysts
 
 - Free Malaysia Today (tier 2, en), 2026-12-23T08:30:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/23/umno-ministers-defying-zahid-risk-sacking-from-party-say-analysts
 - Lead: On Monday, Umno's supreme council unanimously agreed to reject all Cabinet posts and political appointments and quit the unity government.
 
-### 68. Menteri Umno ingkar arahan Zahid berisiko dipecat, kata penganalisis
+### 69. Menteri Umno ingkar arahan Zahid berisiko dipecat, kata penganalisis
 
-- Free Malaysia Today (tier 2, ms), 2026-12-23T08:30:00+08:00. Relevance 12, confidence 0.72. New this run.
+- Free Malaysia Today (tier 2, ms), 2026-12-23T08:30:00+08:00. Relevance 12, confidence 0.72.
 - Signals: policy
 - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQblZ2bTZCY3Y0NmVVOFMwTlotLW1UY1lYWjlMN2hMZDI0aTVWZFhMT0hCZ1VIekVrbFhtYWR5X2NZTHJNOWpxaHd6a1NBVWZfMmcwQzdlUFoyLWdvemFGMGFtV0xWVXZ5TVl1UzlfOHVmOTkwX0N5djdTMkxIYXBVaTVkNUFRcEF1LVlWSTJUR0Nuekp5bFNEOXdjaFlvdjdDSmluY2VDcko4clA4NEtZcERLQWY3X0cwYjl1eVBkT1QyVFNxYlREc2xzUzczdlFpdG9B?oc=5
 
-### 69. Kestabilan politik, Perlembagaan jangan dipertaruhkan
+### 70. Kestabilan politik, Perlembagaan jangan dipertaruhkan
 
 - Berita Harian (tier 1, ms), 2026-12-23T08:00:24+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.bharian.com.my/berita/nasional/2026/12/1772353/kestabilan-politik-perlembagaan-jangan-dipertaruhkan
 - Lead: EPISOD rombakan Kabinet memasuki babak baharu di sebalik pelantikan terkini bagi jawatan Menteri Kewangan dan Menteri di Jabatan Perdana Menteri.
-
-### 70. Ministerial vacancies may delay policy execution, says analyst
-
-- New Straits Times (tier 1, en), 2026-12-23T07:15:11+08:00. Relevance 12, confidence 0.9.
-- Signals: policy
-- Link: https://www.nst.com.my/news/nation/2026/12/1604429/ministerial-vacancies-may-delay-policy-execution-says-analyst
-- Lead: Ministries previously helmed by Barisan Nasional ministers could face delays in policy execution following Umno's decision to stay out of the administration.
