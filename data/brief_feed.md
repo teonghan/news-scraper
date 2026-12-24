@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2026-12-25T01:17:44+08:00 (MYT). Window: last 24 hours, from 2026-12-24T01:17:44+08:00.
-- Stories in window: 214. Relevant: 104. Listed below: 70. Duplicates merged: 21. UTM named: 0. UTM/HE-linked: 21.
+- As of: 2026-12-25T06:50:09+08:00 (MYT). Window: last 24 hours, from 2026-12-24T06:50:09+08:00.
+- Stories in window: 212. Relevant: 104. Listed below: 70. Duplicates merged: 22. UTM named: 0. UTM/HE-linked: 21.
 - Feeds OK: 11 of 14. Failed: New Straits Times, Berita Harian, Harian Metro.
 - Schema 2.2. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 
@@ -63,7 +63,7 @@
 
 ### 9. Ponteng, ubah markah pelajar antara sebab 5 pensyarah dipecat, kata UTeM
 
-- Free Malaysia Today (tier 2, ms), 2026-12-24T11:20:00+08:00. Relevance 30, confidence 0.72. Utm/he link, new this run.
+- Free Malaysia Today (tier 2, ms), 2026-12-24T11:20:00+08:00. Relevance 30, confidence 0.72. Utm/he link.
 - Signals: he_sector, students
 - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT0hzVDJtZUROSG1CY3NaNGdaNzhYV05GTUJZMWJTRUdxZEtLU1Z1OXpVSjdEbUNWU2tvd1JyZ2tjenVvcDJ2S0p0aGdZS3N0RUdJSjFnNVNyQzl3RXByZm9ETW5yR3Bicm5EcjVaeDNxWHhSYmZzdVF5ZjQ2ckZlUkkwSkZJTmlNRV9mYmpIZmgteVFUQ0ZJbk90ckFNS3RrcjZuck1iam5uTFl1eng0cGd5RnBmc1QzdVZSY0FJcjZhS3AwbXZqNmRFVWJ4aWJSZDB0Z1dxcw?oc=5
 
@@ -75,7 +75,7 @@
 
 ### 11. Bekas pensyarah terima pulangan RM10,000 sebelum rugi lebih RM445,000
 
-- Sinar Harian (tier 1, ms), 2026-12-24T19:11:00+08:00. Relevance 25, confidence 0.9. Utm/he link, new this run.
+- Sinar Harian (tier 1, ms), 2026-12-24T19:11:00+08:00. Relevance 25, confidence 0.9. Utm/he link.
 - Signals: he_sector, scam
 - Link: https://www.sinarharian.com.my/article/809933/berita/semasa/bekas-pensyarah-terima-pulangan-rm10000-sebelum-rugi-lebih-rm445000
 - Lead: Hasrat bekas pensyarah menikmati wang RM2.2 juta hasil keuntungan pelaburan saham disertai lebur selepas mendapati wang yang dipaparkan melalui aplikasi hanya umpan sindiket penipuan.Lebih malang, warga emas berusia 71 tahun itu turut berputih mata apabila wang lebih RM445,000 hasil simpanan dan pinjaman daripada ahli keluarga yang dilaburkan lesap apabila pelaburan tersebut sebenarnya tidak wujud.Ketua Polis…
@@ -103,7 +103,7 @@
 
 ### 15. PTPTN tawar penangguhan bayaran balik, ansuran minimum RM50 sebulan
 
-- Harian Metro (tier 2, ms), 2026-12-24T18:25:14+08:00. Relevance 20, confidence 0.72. Utm/he link, new this run.
+- Harian Metro (tier 2, ms), 2026-12-24T18:25:14+08:00. Relevance 20, confidence 0.72. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDAzb3RGNm04N1N6SDVKMFB0RXBqbExXcE1IZk40cWxlcUZKeWxWOVZRek83VmlYREF3QUVjbXc4VzRiZExmNUF2clAydHdESHB3MGV0dVplZDhQUUIzN1dockEtYldxR1lSN1N5WlYyMTB6NnlVMC1aMklCa1NIdUlfSnVwc0EwanEyNy1yUUtXMnJJaE1RUW1yazJ5U1pmUV9SWVFWZnRVTDVzOHN1YW9WOTRnck160gG-AUFVX3lxTE1Hc3d2aERDS1JDLUp3TUZicDltSVhONjJ3ODdBcmhyU0k3dGtQMEZJcGFrODVUcjVtdFBEVjRreDhDUllHZUR6YzNoQTJaOXZWM0VlZDByejNRWi1QeEFzYmwtcDIxSFd3UlVVdDJFM0gzSENIQUhYLXhHWkF1UE43SEx3THNXdnVXbUp3bFJhYVdxVHFYWWI1WHE1RjdWOXJJbGFGVjBfSExGQVQ3N2Nac1ZVOXo2ZmNJR1BDRnc?oc=5
 
@@ -155,55 +155,55 @@
 
 ### 23. Fire breaks out at 2 factories, warehouse in Kepong Baru
 
-- Free Malaysia Today (tier 2, en), 2026-12-24T20:42:00+08:00. Relevance 22, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-24T20:42:00+08:00. Relevance 22, confidence 0.8.
 - Signals: ops, reputation
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/24/fire-breaks-out-at-2-factories-warehouse-in-kepong-baru
 - Lead: Videos and photos of the fire in Kepong Baru, Kuala Lumpur, went viral on social media earlier today. (Threads pics) PETALING JAYA: Two factories and a warehouse caught fire in Kepong Baru, Kuala Lumpur, this afternoon. The Kuala Lumpur fire and rescue department’s operations commander, Hamizal Ainuddin, said the first factory was destroyed by the fire while the second sustained 30% structural damage.
 
 ### 24. Seorang lelaki tempatan berusia 26 tahun dan wanita warga Indonesia berusia 27 tahun ditahan di sebuah hotel di Kulai kerana disyaki berkhalwat, menurut JAINJ. Pasangan itu ditemukan dalam pemeriksaan rutin sekitar 11.40 malam. Menurut kenyataan JAINJ, semakan mendapati mereka mendaftar masuk kira-kira dua jam sebelum pemeriksaan. Agensi itu memaklumkan kedua-duanya bakal berdepan pendakwaan di Mahkamah Syariah berhubung kes berkenaan. berita lanjut layari www.malaysiagazette.com #malaysiagazette #JAINJ #Kulai #Johor
 
-- Facebook (tier 3, ms), 2026-12-24T14:15:21+08:00. Relevance 18, confidence 0.62. New this run.
+- Facebook (tier 3, ms), 2026-12-24T14:15:21+08:00. Relevance 18, confidence 0.62.
 - Signals: campus_geo, intl
 - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTmtkRHZ4Q0x4UEZ5SzlRaFpsc2duQ2RBVFZnQm9Ha3pWRENTWlZLN2hBSGlmLWhPQndWR0ZwMGpVRjdWV0s2ZlVUR1E5WVI5RUh2OGI1WGYxRWh5ejJQRk5PcVZ0N1d1ckF5WVRMb2tyRDRsTHlBWjVDdlU1SmU0THcwbnZwSlZZMDZvR0VSNWFVUERfUzJ5V29aYjE5dmd2cFNYT1R4YkJOcF9hSkp3eGROZFB6TlRZRVFZSFJQUU81RU1BTVJLbnVJeF9nczFuTlZiZWpzTFFmZUNwQmpZ?oc=5
 
 ### 25. Eurostar Passengers Targeted With Fake Cancellation Emails After Cyberattack
 
-- Bernama (tier 1, en), 2026-12-25T01:17:44+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-25T01:17:44+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2651737
 - Lead: BRUSSELS, Dec 24 (Bernama-Anadolu) -- Around 1,800 Eurostar passengers have received fraudulent emails falsely informing them that their train bookings had been cancelled due to a technical problem,…
 
 ### 26. Pemergian Dr Hamid Arshat: 'Terlalu banyak jasanya buat saya dan Maryam' - Mawar Karim
 
-- Sinar Harian (tier 1, ms), 2026-12-24T22:58:00+08:00. Relevance 15, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-24T22:58:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/809942/berita/semasa/pemergian-dr-hamid-arshat-mawar-karim-luah-sayu-terlalu-banyak-jasanya-buat-saya-dan-maryam
 - Lead: PEMERGIAN pakar Obstetrik dan Ginekologi (O&G) tersohor negara, Datuk Dr Hamid Arshat, bukan sahaja meninggalkan kesedihan kepada dunia perubatan, malah turut dirasai bekas pesakit yang pernah…
 
 ### 27. RHB, Maybank report digital banking disruptions amid heightened cyber threat
 
-- Free Malaysia Today (tier 2, en), 2026-12-24T22:31:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-24T22:31:00+08:00. Relevance 15, confidence 0.8.
 - Signals: cyber
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/24/rhb-maybank-report-digital-banking-disruptions-amid-heightened-cyber-threat
 - Lead: RHB Bank Bhd had previously extended the operating hours of most branches until 7pm from Dec 20 to 24 to help customers with their banking transactions amid additional security measures.
 
 ### 28. Hasrat bawa pulang suami tidak kesampaian, Nordin Muhammad meninggal dunia di Madinah
 
-- Sinar Harian (tier 1, ms), 2026-12-24T22:11:00+08:00. Relevance 15, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-24T22:11:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/809941/berita/semasa/hasrat-bawa-pulang-suami-tidak-kesampaian-nordin-muhammad-meninggal-dunia-di-madinah
 - Lead: Hasrat seorang isteri membawa pulang suaminya ke tanah air selepas hampir sebulan bertarung nyawa di bumi Madinah tidak kesampaian apabila lelaki itu menghembuskan nafas terakhir pada…
 
 ### 29. Myvi masuk laluan bertentangan, bapa dan anak maut
 
-- Sinar Harian (tier 1, ms), 2026-12-24T18:29:00+08:00. Relevance 15, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-24T18:29:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/809931/berita/semasa/myvi-masuk-laluan-bertentangan-bapa-dan-anak-maut
 - Lead: Dua mangsa yang maut dalam kemalangan membabitkan dua kenderaan di Kilometer 76, Jalan Kuantan-Segamat di sini pada Khamis, dikenal pasti sebagai bapa dan anak perempuannya.Ketua Polis Daerah Pekan,…
 
 ### 30. Lelaki dilapor hilang, hanya motosikal ditemui
 
-- Sinar Harian (tier 1, ms), 2026-12-24T18:21:00+08:00. Relevance 15, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-24T18:21:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/809929/berita/semasa/lelaki-dilapor-hilang-hanya-motosikal-ditemui
 - Lead: Seorang lelaki berusia 37 tahun dilaporkan hilang selepas keluar dari rumahnya di Kampung Jongok Batu di sini pada 7.15 malam Selasa lepas.Ketua Polis Daerah Dungun Superintenden Nik Ab Halim Nik Mat…
@@ -315,49 +315,49 @@
 
 ### 46. PRABN Forecasts Possible Flooding In Kuantan From Saturday
 
-- Bernama (tier 1, en), 2026-12-25T01:17:44+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-25T01:17:44+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: env_health
 - Link: http://www.bernama.com/en/news.php?id=2651745
 - Lead: KUANTAN, Dec 24 (Bernama) -- The National Flood Forecasting and Warning Centre (PRABN) of the Department of Irrigation and Drainage (DID) has forecast possible flooding in Kuantan, particularly in…
 
 ### 47. Christmas: Fadillah Urges Malaysians To Preserve Unity, Respect Differences
 
-- Bernama (tier 1, en), 2026-12-25T01:17:44+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-25T01:17:44+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: sensitivity
 - Link: http://www.bernama.com/en/news.php?id=2651735
 - Lead: KUALA LUMPUR, Dec 24 (Bernama) -- Deputy Prime Minister Datuk Seri Fadillah Yusof has called on Malaysians to use festive celebrations as a platform to instil values of humanity, compassion, care and…
 
 ### 48. Cabinet Ministers Extend Christmas Greetings, Call For Unity, Harmony
 
-- Bernama (tier 1, en), 2026-12-25T01:17:44+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-25T01:17:44+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: policy
 - Link: http://www.bernama.com/en/news.php?id=2651720
 - Lead: KUALA LUMPUR, Dec 24 (Bernama) -- Cabinet ministers today extended Christmas greetings to the Christian community, while emphasising the importance of unity, mutual respect and shared human values in…
 
 ### 49. PAS calls for continued mutual understanding in Christmas message
 
-- Free Malaysia Today (tier 2, en), 2026-12-24T22:41:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-24T22:41:00+08:00. Relevance 12, confidence 0.8.
 - Signals: sensitivity
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/24/pas-calls-for-continued-mutual-understanding-in-christmas-message
 - Lead: PAS secretary-general Takiyuddin Hassan said in a multiracial society, harmony and unity must continue to be strengthened by embracing differences and rejecting all forms of prejudice and hostility.
 
 ### 50. Umno special assembly litmus test for party leadership, say division chiefs
 
-- Free Malaysia Today (tier 2, en), 2026-12-24T22:00:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-24T22:00:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/24/umno-special-assembly-litmus-test-for-party-leadership-say-division-chiefs
 - Lead: Umno division leaders said they were getting the views of grassroots members and would voice them out at the Jan 9 special assembly.
 
 ### 51. Umno’s special meeting aimed at sparing Zahid the blushes, says Puad
 
-- Free Malaysia Today (tier 2, en), 2026-12-24T19:15:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-24T19:15:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/24/umno-s-special-meeting-aimed-at-sparing-zahid-the-blushes-says-puad
 - Lead: Former Umno supreme council member Puad Zarkashi (left) said Umno president Ahmad Zahid Hamidi was driven by emotion when he withdrew BN's support for the government, adding that the party should…
 
 ### 52. Follow Johari’s lead in heeding king’s order, PKR man tells Umno
 
-- Free Malaysia Today (tier 2, en), 2026-12-24T17:42:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-24T17:42:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/24/follow-johari-s-lead-in-heeding-king-s-order-pkr-man-tells-umno
 - Lead: Earlier today, Umno vice-president Johari Ghani said he would heed the king’s order and continue serving as investment, trade and industry minister until the end of the government’s term.
