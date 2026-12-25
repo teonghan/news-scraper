@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2026-12-26T01:42:46+08:00 (MYT). Window: last 24 hours, from 2026-12-25T01:42:46+08:00.
-- Stories in window: 137. Relevant: 61. Listed below: 70. Duplicates merged: 10. UTM named: 1. UTM/HE-linked: 4.
+- As of: 2026-12-26T06:50:08+08:00 (MYT). Window: last 24 hours, from 2026-12-25T06:50:08+08:00.
+- Stories in window: 138. Relevant: 61. Listed below: 70. Duplicates merged: 10. UTM named: 1. UTM/HE-linked: 4.
 - Feeds OK: 11 of 14. Failed: New Straits Times, Berita Harian, Harian Metro.
 - Schema 2.2. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 
@@ -9,14 +9,14 @@
 
 ### 1. Perhimpunan Agung Khas: UMNO perlu bersedia Pas jadi PM selepas PRU16 – Penganalisis
 
-- Sinar Harian (tier 1, ms), 2026-12-25T16:04:00+08:00. Relevance 80, confidence 0.9. Utm/he link, new this run.
+- Sinar Harian (tier 1, ms), 2026-12-25T16:04:00+08:00. Relevance 80, confidence 0.9. Utm/he link.
 - Signals: he_sector, utm_named
 - Link: https://www.sinarharian.com.my/article/810018/berita/politik/perhimpunan-agung-khas-umno-perlu-bersedia-pas-jadi-pm-selepas-pru16-ndash-penganalisis
 - Lead: UMNO perlu bersedia menerima kemungkinan jawatan Perdana Menteri selepas Pilihan Raya Umum Ke-16 (PRU16) disandang pemimpin Pas sekiranya Perikatan Nasional (PN) memperoleh jumlah kerusi Parlimen lebih banyak berbanding Barisan Nasional (BN).Pensyarah Pusat Perdana, Fakulti Sains Sosial dan Kemanusiaan, Universiti Teknologi Malaysia (UTM), Prof. Madya Dr.
 
 ### 2. Gandingan Anwar-Johari terbaik pacu ekonomi, tarik pelaburan negara – Penganalisis
 
-- Sinar Harian (tier 1, ms), 2026-12-25T16:17:00+08:00. Relevance 20, confidence 0.9. Utm/he link, new this run.
+- Sinar Harian (tier 1, ms), 2026-12-25T16:17:00+08:00. Relevance 20, confidence 0.9. Utm/he link.
 - Signals: he_sector
 - Link: https://www.sinarharian.com.my/article/810022/berita/politik/gandingan-anwar-johari-terbaik-pacu-ekonomi-tarik-pelaburan-negara-ndash-penganalisis
 - Lead: Gandingan Perdana Menteri Datuk Seri Anwar Ibrahim dan Menteri Pelaburan, Perdagangan dan Industri (MITI) Datuk Seri Johari Abdul Ghani, kombinasi terbaik untuk memperkukuh kedudukan ekonomi negara serta meningkatkan keyakinan pelabur antarabangsa.Pensyarah Kanan Ekonomi, Fakulti Pengurusan Perniagaan, Universiti Teknologi Mara (UiTM) Cawangan Negeri Sembilan, Kampus Seremban, Dr.
@@ -35,7 +35,7 @@
 
 ### 5. GazaÃ¢ÂÂs Displaced Children Face Deadly Winter As Humanitarian Crisis Deepens
 
-- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 35, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 35, confidence 0.9. Time assumed.
 - Signals: env_health, safety_death, intl
 - Link: http://www.bernama.com/en/news.php?id=2651943
 - Lead: KUALA LUMPUR, Dec 25 (Bernama) -- Five Palestinian children in Gaza have died from the cold as heavy rains and flooding further deteriorate living conditions for nearly two million displaced Palestinians, a Palestinian journalist said.
@@ -49,14 +49,14 @@
 
 ### 7. Johor police classify soldier’s fall into Sungai Sedili as missing person case
 
-- Malay Mail (tier 2, en), 2026-12-25T20:13:00+08:00. Relevance 25, confidence 0.8. New this run.
+- Malay Mail (tier 2, en), 2026-12-25T20:13:00+08:00. Relevance 25, confidence 0.8.
 - Signals: campus_geo, safety_death
 - Link: https://www.malaymail.com/news/malaysia/2026/12/25/johor-police-classify-soldiers-fall-into-sungai-sedili-as-missing-person-case/248489
 - Lead: Police have classified the incident involving a soldier who fell into Sungai Sedili while patrolling a guard post at the Malaysian Maritime Enforcement Agency (MMEA) jetty in Tanjung Sedili, Kota Tinggi, early today as a missing person case. Kota Tinggi police chief Supt Yusof Othman said the Kota Tinggi District Control Centre received information about the incident at about 2.58am.
 
 ### 8. Soldier reported missing after falling into river in Johor
 
-- Free Malaysia Today (tier 2, en), 2026-12-25T17:50:00+08:00. Relevance 25, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-25T17:50:00+08:00. Relevance 25, confidence 0.8.
 - Signals: campus_geo, safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/25/soldier-reported-missing-after-falling-into-river-in-johor
 - Lead: The army urged the public not to speculate on the incident and said the search for the missing soldier was ongoing. PETALING JAYA: A soldier has been reported missing after falling into Sungai Sedili in Tanjung Sedili, Johor, today. He was reported to be on guard duty during a military exercise at about 1.30am when the incident occurred, Bernama reported.
@@ -84,7 +84,7 @@
 
 ### 12. A Fixed-Term Parliament Act will curb excessive politicking, says group
 
-- Free Malaysia Today (tier 2, en), 2026-12-25T18:03:00+08:00. Relevance 22, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-25T18:03:00+08:00. Relevance 22, confidence 0.8.
 - Signals: campus_geo, policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/25/a-fixed-term-parliament-act-will-curb-excessive-politicking-says-group
 - Lead: REACH chief coordinator Iskandar Abdul Samad noted that under a Fixed-Term Parliament Act, Parliament cannot be dissolved early, except under certain circumstances.
@@ -98,63 +98,63 @@
 
 ### 14. Kaspersky Launches Free Cybersecurity Risk Heat Map For Firms
 
-- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2651958
 - Lead: ISTANBUL, Dec 25 (Bernama-Anadolu) -- Russian cybersecurity company Kaspersky has launched a free risk assessment tool to help businesses identify potential vulnerabilities across six key areas,…
 
 ### 15. Swiss Railway Subsidiary Hit By Data Breach Affecting 31,000 Customers
 
-- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2651944
 - Lead: ISTANBUL, Dec 25 (Bernama-Anadolu) -- A data breach at RailAway, a subsidiary of Swiss Federal Railways (SBB), has affected around 31,000 customers, Anadolu Ajansi reported, citing local media.
 
 ### 16. Asyraf Wajdi minta ahli UMNO jangan serang Johari
 
-- Sinar Harian (tier 1, ms), 2026-12-25T23:16:00+08:00. Relevance 15, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-25T23:16:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810029/berita/politik/asyraf-wajdi-minta-ahli-umno-jangan-serang-johari
 - Lead: Semua ahli UMNO diminta supaya tidak menyerang Naib Presiden parti, Datuk Seri Johari Abdul Ghani susulan keputusan beliau menjunjung titah Yang di-Pertuan Agong.Setiausaha Agung UMNO, Datuk Dr…
 
 ### 17. Firemen rescue injured hiker at Cherok Tok Kun
 
-- Free Malaysia Today (tier 2, en), 2026-12-25T22:43:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-25T22:43:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/25/firemen-rescue-injured-hiker-at-cherok-tok-kun
 - Lead: Firemen with the injured hiker strapped onto a stretcher in the Cherok Tok Kun forest in Bukit Mertajam today.
 
 ### 18. Sabah fisherman who went missing found dead in mangrove swamp
 
-- Free Malaysia Today (tier 2, en), 2026-12-25T22:10:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-25T22:10:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/25/sabah-fisherman-who-went-missing-found-dead-in-mangrove-swamp
 - Lead: The body of Syed Idrus Syed Umarali was discovered 13km from where he was last seen.
 
 ### 19. First chief syarie judge Ghazali dies at 87
 
-- Free Malaysia Today (tier 2, en), 2026-12-25T19:52:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-25T19:52:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/25/first-chief-syarie-judge-ghazali-dies-at-87
 - Lead: After the shariah judiciary department was established in 1998, Sheikh Ghazali Abdul Rahman was appointed its first director-general and chief syarie judge.
 
 ### 20. Pos kawalan dibuka, puluhan anggota digerakkan cari tentera hilang
 
-- Sinar Harian (tier 1, ms), 2026-12-25T19:25:00+08:00. Relevance 15, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-25T19:25:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810016/berita/semasa/pos-kawalan-dibuka-puluhan-anggota-digerakkan-cari-tentera-hilang
 - Lead: Pos Kawalan Tempat Kejadian (PKTK) dibuka bagi menyelaras operasi mencari dan menyelamat (SAR) seorang anggota tentera yang dikhuatiri lemas selepas terjatuh ke sungai ketika menjalankan rondaan di…
 
 ### 21. Police widen search for missing 84-year-old man to Pengkalan Hulu in Perak
 
-- Malay Mail (tier 2, en), 2026-12-25T19:19:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Malay Mail (tier 2, en), 2026-12-25T19:19:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.malaymail.com/news/malaysia/2026/12/25/police-widen-search-for-missing-84-year-old-man-to-pengkalan-hulu-in-perak/248484
 - Lead: Police have extended the search for an elderly man, Yusoff Said, 84, who was reported missing on December 20 to Pengkalan Hulu.
 
 ### 22. Fisherman missing after boat capsizes in Wallace Bay found dead in Sungai Gagasan mangroves in Tawau
 
-- Malay Mail (tier 2, en), 2026-12-25T19:06:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Malay Mail (tier 2, en), 2026-12-25T19:06:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.malaymail.com/news/malaysia/2026/12/25/fisherman-missing-after-boat-capsizes-in-wallace-bay-found-dead-in-sungai-gagasan-mangroves-in-tawau/248482
 - Lead: A man who went missing after his boat capsized in local waters yesterday was found dead by a search and rescue team at 1.48pm today as the tide receded.
@@ -224,42 +224,42 @@
 
 ### 32. Flu, Covid-19 Hospital Admissions Rise Sharply In Greece
 
-- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: env_health
 - Link: http://www.bernama.com/en/news.php?id=2651963
 - Lead: ISTANBUL, Dec 25 (Bernama-Anadolu) -- Hospital admissions linked to influenza and COVID-19 have risen sharply in Greece, putting additional pressure on the country’s healthcare system as the year…
 
 ### 33. Thailand's Buddhist Community Embraces Christmas As Major Festive Attraction
 
-- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: sensitivity
 - Link: http://www.bernama.com/en/news.php?id=2651962
 - Lead: By Kenny Teng SAKON NAKHON (Thailand), Dec 25 (Bernama) -- Despite Thailand being predominantly Buddhist, Christmas has become a major festive attraction, drawing thousands of local and international…
 
 ### 34. Maldives Ratifies Laws To Advance Digital Transformation, Protect Personal Data
 
-- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: policy
 - Link: http://www.bernama.com/en/news.php?id=2651957
 - Lead: MALE (Maldives), Dec 25 (Bernama-Xinhua) -- The Maldives has ratified three laws to accelerate digital transformation, introducing a national digital identity system and strengthening personal data…
 
 ### 35. Two Tankers Catch Fire In Strait Of Hormuz, North Of Ghanam Island: IRGC
 
-- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: ops
 - Link: http://www.bernama.com/en/news.php?id=2651942
 - Lead: TEHRAN, Dec 25 (Bernama-IRNA) -- The Islamic Revolution Guards Corps (IRGC) Navy on Friday announced that two oil tankers caught fire following two separate explosions in waters east of the Strait of…
 
 ### 36. Firefighting efforts at Kayu Madang landfill in Kota Kinabalu enter 10th day
 
-- Free Malaysia Today (tier 2, en), 2026-12-25T22:55:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-25T22:55:00+08:00. Relevance 12, confidence 0.8.
 - Signals: env_health
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/25/firefighting-efforts-at-kayu-madang-landfill-in-kota-kinabalu-enter-10th-day
 - Lead: The fire has affected air quality in the vicinity of Kota Kinabalu Polytechnic, where the air pollutant index stood at 158, categorised as unhealthy.
 
 ### 37. Johari has chosen to put national interests above party politics, says Salleh
 
-- Free Malaysia Today (tier 2, en), 2026-12-25T20:29:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-25T20:29:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/25/johari-has-chosen-to-put-national-interests-above-party-politics-says-salleh
 - Lead: Salleh Said Keruak emphasised that respect for constitutional monarchy, parliamentary democracy and the rule of law must remain the foundation of Malaysian political culture.
@@ -323,7 +323,7 @@
 
 ### 46. Umno division leader hits back at Puad for mocking Umno-PAS unity efforts
 
-- Free Malaysia Today (tier 2, en), 2026-12-25T20:00:00+08:00. Relevance 10, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-25T20:00:00+08:00. Relevance 10, confidence 0.8.
 - Signals: reputation
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/25/umno-division-leader-hits-back-at-puad-for-mocking-umno-pas-unity-efforts
 - Lead: Segamat Umno deputy chief Bastien Onn (left) has criticised former supreme council member Puad Zarkashi for mocking efforts to unite the ummah.
@@ -432,55 +432,54 @@
 - Link: https://www.sinarharian.com.my/article/809972/berita/semasa/pesara-rugi-rm493996-ditipu-polis-palsu
 - Lead: Seorang warga emas mengalami kerugian sebanyak RM493,996.24 setelah menjadi mangsa phone scam oleh suspek yang menyamar sebagai 'pegawai polis'.Ketua Polis Daerah Batu Pahat, Asisten Komisioner…
 
-### 62. Sabah's Sovereignty As Part Of Malaysia Non-Negotiable - Mustapha
+### 62. 68.1 per cent of graduates work in their fields of study – Zambry
 
-- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 0, confidence 0.9. New this run, time assumed.
+- The Sun Malaysia (tier 2, en), 2026-12-26T01:46:38+08:00. Relevance 0, confidence 0.72. New this run.
+- Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNNms3VHVOSHFhRFBMTFB4VXlXMHEtSFRzalk0YXl1MU5LT1lkXzlOYnZLVWtaaTV2RXRmVU1WNmU4UUpWNlNWaDFqaGwxTk01cTE2SU90eFc5ZXU0ZmJzVjV5N0hhdHhVc3pSN1NqQkZ5VlZJZjlJa2NRQklKZ3VzQ280NEFsekVvMVNCS1NPMUk?oc=5
+
+### 63. Sabah's Sovereignty As Part Of Malaysia Non-Negotiable - Mustapha
+
+- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 0, confidence 0.9. Time assumed.
 - Link: http://www.bernama.com/en/news.php?id=2651965
 - Lead: KOTA KINABALU, Dec 25 (Bernama) -- Sabah's sovereignty as part of Malaysia is final and non-negotiable, as it has been since the formation of the Federation of Malaysia on Sept 16, 1963, said…
 
-### 63. Putin Orders Conscription Of 286,000 Russians In 2027
+### 64. Putin Orders Conscription Of 286,000 Russians In 2027
 
-- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 0, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 0, confidence 0.9. Time assumed.
 - Link: http://www.bernama.com/en/news.php?id=2651950
 - Lead: ISTANBUL, Dec 25 (Bernama-Anadolu) -- Russian President Vladimir Putin on Friday signed a decree ordering the conscription of 286,000 citizens aged 18-30 for compulsory military service in 2027 as…
 
-### 64. Pope Leo XIV To Give Christmas Blessing From St Peter's Balcony
+### 65. Pope Leo XIV To Give Christmas Blessing From St Peter's Balcony
 
-- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 0, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-26T01:42:46+08:00. Relevance 0, confidence 0.9. Time assumed.
 - Link: http://www.bernama.com/en/news.php?id=2651941
 - Lead: ROME, Dec 25 (Bernama-dpa) -- Pope Leo XIV is set to deliver the traditional Christmas message on Christmas Day, which falls on Friday this year, reported German news agency dpa.
 
-### 65. Ku Nan’s son joins Selangor Wawasan
+### 66. Ku Nan’s son joins Selangor Wawasan
 
-- Free Malaysia Today (tier 2, en), 2026-12-26T00:14:10+08:00. Relevance 0, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-26T00:14:10+08:00. Relevance 0, confidence 0.8.
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/ku-nan-s-son-joins-selangor-wawasan
 - Lead: Tengku Daud Shah Tengku Adnan (second from right) after registering as a Wawasan member today.
 
-### 66. Asyraf Wajdi pertahan keputusan Johari
+### 67. Asyraf Wajdi pertahan keputusan Johari
 
-- Harian Metro (tier 2, ms), 2026-12-26T00:12:43+08:00. Relevance 0, confidence 0.72. New this run.
+- Harian Metro (tier 2, ms), 2026-12-26T00:12:43+08:00. Relevance 0, confidence 0.72.
 - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxPanhZSUFwNndRV3o0ZnE3c3hKbW5KUmJoa1Q1M0w4cjBwRXoxRWZDR1hDN3lZRUhxR3ZTX3JGbzZlTkJnT0NqS0F6MDAwQWdTOTU1UHJyMmxiRjdjcWxpemdoMHhMLS1fYzVFV3c1OTFpdkk5eHRfQlpacEQtQV9Xb0R4UmdfV2dmLWc0dW5xRVFGRXfSAZgBQVVfeXFMT200T0IxeHJkdS0yLVRPdndZV2FwUzVGcTAzTjE0MTdkTGU3Wk1MVDBJdXBMXzdlTzJfZTlSVXc2WEdSd2swUFVnaENHSXlNNFB4cnhkbnNzM0pIUEpFUDRJbFBJNDJtWE94MVN4aVlNSUpQcWFYcW9uVm1fUlJRaE5kR3VYWjgxOE5zcmRMX3dDM2lfQkRjR1A?oc=5
 
-### 67. Don’t attack Johari for his decision, remain united, Umno members told
+### 68. Don’t attack Johari for his decision, remain united, Umno members told
 
-- Free Malaysia Today (tier 2, en), 2026-12-25T23:10:00+08:00. Relevance 0, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-25T23:10:00+08:00. Relevance 0, confidence 0.8.
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/25/don-t-attack-johari-for-his-decision-remain-united-umno-members-told
 - Lead: Asyraf Wajdi Dusuki said Umno would never turn its back on the Yang di-Pertuan Agong, as its constitution explicitly states that the basis of its struggle includes defending and protecting the…
 
-### 68. All PLUS lanes near Menora Tunnel reopen after six-hour operation to clear two trailers
+### 69. All PLUS lanes near Menora Tunnel reopen after six-hour operation to clear two trailers
 
-- Malay Mail (tier 2, en), 2026-12-25T20:01:00+08:00. Relevance 0, confidence 0.8. New this run.
+- Malay Mail (tier 2, en), 2026-12-25T20:01:00+08:00. Relevance 0, confidence 0.8.
 - Link: https://www.malaymail.com/news/malaysia/2026/12/25/all-plus-lanes-near-menora-tunnel-reopen-after-six-hour-operation-to-clear-two-trailers/248488
 - Lead: All lanes at Kilometre (KM) 265.7 of the North-South Expressway (PLUS), near the Menora Tunnel towards Ipoh, have been fully reopened to highway users following the completion of recovery and cleanup…
 
-### 69. Semua lorong di KM 265.7 PLUS dibuka semula
+### 70. Semua lorong di KM 265.7 PLUS dibuka semula
 
-- Sinar Harian (tier 1, ms), 2026-12-25T19:43:00+08:00. Relevance 0, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-25T19:43:00+08:00. Relevance 0, confidence 0.9.
 - Link: https://www.sinarharian.com.my/article/810017/berita/semasa/semua-lorong-di-km-265-7-plus-dibuka-semula
 - Lead: Semua lorong di Kilometer (KM) 265.7 Lebuhraya Utara-Selatan berhampiran Terowong Menora ke Ipoh kembali dibuka sepenuhnya kepada pengguna lebuh raya selepas kerja pengalihan dan pembersihan lokasi…
-
-### 70. ‘Okay, tapi gaji kena potong 20 peratus ya’ - Anwar
-
-- Sinar Harian (tier 1, ms), 2026-12-25T19:09:00+08:00. Relevance 0, confidence 0.9. New this run.
-- Link: https://www.sinarharian.com.my/article/810013/berita/semasa/okay-tapi-gaji-kena-potong-20-peratus-ya---anwar
-- Lead: Gurauan seorang wanita yang menawarkan diri untuk mengisi jawatan Timbalan Perdana Menteri sekiranya masih terdapat kekosongan menarik perhatian Perdana Menteri, Datuk Seri Anwar Ibrahim.Menerusi…
