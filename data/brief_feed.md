@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2026-12-28T03:43:00+08:00 (MYT). Window: last 24 hours, from 2026-12-27T03:43:00+08:00.
-- Stories in window: 178. Relevant: 111. Listed below: 70. Duplicates merged: 26. UTM named: 3. UTM/HE-linked: 23.
+- As of: 2026-12-28T07:48:44+08:00 (MYT). Window: last 24 hours, from 2026-12-27T07:48:44+08:00.
+- Stories in window: 182. Relevant: 111. Listed below: 70. Duplicates merged: 27. UTM named: 2. UTM/HE-linked: 23.
 - Feeds OK: 11 of 14. Failed: New Straits Times, Berita Harian, Harian Metro.
 - Schema 2.2. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 
@@ -15,81 +15,81 @@
 
 ### 2. Inovasi UTM Beri Harapan Baharu kepada Kanak-Kanak Palestin
 
-- One Tiger Arena (tier 3, ms), 2026-12-28T02:20:43+08:00. Relevance 60, confidence 0.62. Utm/he link, new this run.
+- One Tiger Arena (tier 3, ms), 2026-12-28T02:20:43+08:00. Relevance 60, confidence 0.62. Utm/he link.
 - Signals: utm_named, utm_bare
 - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckhoT05jUnJJc2lhejJsbndlSkZvYzdwb3JsYVFLaEJuaVktcWd0bWlDelBMcmdSUDhRU1VOM2ItVi1HRlpVUnhNSi13UlQtUVotU1pvVUNxMXFpRGlJaHpqdUJLeUxTT2dEdFRNcklXSEhDVHVNSkFpRGIwTEViM2N4NzBFcm80?oc=5
 
-### 3. UTM cipta prototaip tangan prostetik cetakan 3D untuk kanak-kanak Palestin
-
-- Astro Awani (tier 1, ms), 2026-12-27T04:30:00+08:00. Relevance 60, confidence 0.82. Utm/he link, developing.
-- Signals: utm_named, utm_bare
-- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE9abC1qR0lya0xidWVHNlNLYlZaYTlQaUtuM3B4cHVXTkpuYnc4RnJNQS1BTVJIX0tMempQVnRMT0RzSk90b203NktPTThFUUhPUG9xYzFQcWNJbXpYS0lwbWhWZTdHb3FlcUhuX3JjM09yd2lmMFpLSGh3Y1JIU0I4LWZTVktGME1uZ3NYdGlnTlJ5S0J3WDRKMWlERm9OVENrXzc0elNodVR5UXM2TU9oSUtydGs5?oc=5
-
-### 4. Angkatan Belia Islam Malaysia (ABIM) menggesa agar rayuan berhubung isu pemecatan warga akademik Universiti Teknikal Malaysia Melaka (UTeM) diteliti berdasarkan merit kes tanpa pengaruh yang tidak wajar. Presidennya, Ahmad Fahmi Mohd Samsudin berkata, penilaian itu perlu merangkumi kekuatan bukti, jawapan terhadap pertuduhan dan sama ada hukuman setimpal dengan salah laku yang dibuktikan. #UTeM #MalaysiaGazette Berita lanjut layari www.malaysiagazette.com
+### 3. Angkatan Belia Islam Malaysia (ABIM) menggesa agar rayuan berhubung isu pemecatan warga akademik Universiti Teknikal Malaysia Melaka (UTeM) diteliti berdasarkan merit kes tanpa pengaruh yang tidak wajar. Presidennya, Ahmad Fahmi Mohd Samsudin berkata, penilaian itu perlu merangkumi kekuatan bukti, jawapan terhadap pertuduhan dan sama ada hukuman setimpal dengan salah laku yang dibuktikan. #UTeM #MalaysiaGazette Berita lanjut layari www.malaysiagazette.com
 
 - Facebook (tier 3, ms), 2026-12-27T11:04:24+08:00. Relevance 44, confidence 0.62. Utm/he link.
 - Signals: he_sector, integrity, sensitivity
 - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR2ZYek9iMF9fb2RNOFZKM0dXSEFjcFV4aUJWNjUzc2RxQkU3bFFuNFNBU2tnX0lyel9jNjJQUWJLVENWMzlsOENUOF9DQ3dFdUFKVTF3UExmVUdpczZSZFZwYWx4UGFPellWZHFETUlpeDdzWVhXYWhnMEliVWhGTkFraXBYQm54VVp4NUNYWngxT0hjRk5pQkhFX1hXekpsZlBnbGpqYkVoQ2l2R0c0TDBpem9tSVJ4ZWdENU90Sm1hdFBOOElBYUk0UEdLRlJqc2YyaGZkZ0dEcG9UUDhj?oc=5
 
-### 5. Over 2,000 South Korean Middle And High School Students March Against Chief Justice's Impeachment
+### 4. Over 2,000 South Korean Middle And High School Students March Against Chief Justice's Impeachment
 
 - Bernama (tier 1, en), 2026-12-27T22:30:24+08:00. Relevance 42, confidence 0.9. Utm/he link, time assumed.
 - Signals: he_sector, students, welfare
 - Link: http://www.bernama.com/en/news.php?id=2652435
 - Lead: SEOUL, Dec 27 (Bernama-Yonhap) -- More than 2,000 middle and high school students braved frigid weather in Seoul on Sunday to march against the impeachment of Supreme Court Chief Justice Jo Hee-de, organisers said, in a rare demonstration by younger students following a wave of protests on university campuses.
 
-### 6. Pekerja stesen minyak maut, motosikal rempuh belakang kereta
+### 5. Pekerja stesen minyak maut, motosikal rempuh belakang kereta
 
 - Sinar Harian (tier 1, ms), 2026-12-27T08:08:00+08:00. Relevance 37, confidence 0.9. Utm/he link.
 - Signals: campus_geo, env_health, safety_death
 - Link: https://www.sinarharian.com.my/article/810126/berita/semasa/pekerja-stesen-minyak-maut-motosikal-rempuh-belakang-kereta
 - Lead: Seorang pekerja stesen minyak maut selepas motosikal ditunggang merempuh belakang sebuah kereta di Kilometer 136.3 Jalan Kuantan-Johor Bahru berhampiran Taman Exora di sini pada Sabtu.Dalam kemalangan kira-kira jam 9.10 malam itu, mangsa, Nur Ainaa Maisarah Ahmad Jais, 19, beralamat dari Rumah Banjir, Simpang Sepayang, Kuala Rompin disahkan meninggal dunia di tempat kejadian.Ketua Polis Daerah Rompin, Superintenden…
 
-### 7. Hacking, threats among offences leading to dismissal of six UTeM staff
+### 6. Hacking, threats among offences leading to dismissal of six UTeM staff
 
-- The Sun Malaysia (tier 2, en), 2026-12-27T23:52:51+08:00. Relevance 35, confidence 0.72. Utm/he link, new this run.
+- The Sun Malaysia (tier 2, en), 2026-12-27T23:52:51+08:00. Relevance 35, confidence 0.72. Utm/he link.
 - Signals: he_sector, cyber
 - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxOM2hSODlkem5EVHRkQ2YxR25BZ3B4Yl9senBtQTVEcHRVajlyeXF3UnRESTZuZ216a0UwWDBiV1dlckkyRk0tZE03bXJxODhSdWtzWTJCVWRIUHhQTzlmbVhrTXRPMTdxNHY1dkN1c0N6ZGItNjVubDJDS3dPNm8xWg?oc=5
 
-### 8. UKM team screens 74 Esscom personnel for sports injuries
+### 7. UKM team screens 74 Esscom personnel for sports injuries
 
 - Daily Express Malaysia (tier 3, en), 2026-12-27T12:52:46+08:00. Relevance 35, confidence 0.62. Utm/he link.
 - Signals: he_sector, safety_death
 - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPRXBuMzJsbGRnNWZhZS00SkpRRUliS1VRSGg3SnRWVzFHYmxwOE0xYkNYOEpiakJMZjNDaWZMWlF5SmxjX1NWUDYyWC1nV1lYNjB6SW40MU0xVGZCbzRvZGFBSVBaYlEyMG5Yd1RDWnI1VnVrbWo0VXo1TWRDVTdGU01Gd2ZSR1AxRDF1Tm44MlRNcGtRNXFETVpzZm44dVpEU0pV?oc=5
 
-### 9. Pemecatan lima ahli akademik UTeM: ABIM gesa proses rayuan adil, telus
+### 8. Pemecatan lima ahli akademik UTeM: ABIM gesa proses rayuan adil, telus
 
 - Sinar Harian (tier 1, ms), 2026-12-27T11:19:00+08:00. Relevance 32, confidence 0.9. Utm/he link.
 - Signals: he_sector, sensitivity
 - Link: https://www.sinarharian.com.my/article/810139/berita/semasa/pemecatan-lima-ahli-akademik-utem-abim-gesa-proses-rayuan-adil-telus
 - Lead: Angkatan Belia Islam Malaysia (ABIM) menggesa proses rayuan lima warga akademik Universiti Teknikal Malaysia Melaka (UTeM) yang dipecat diteliti secara adil dan telus tanpa dipengaruhi kepentingan mana-mana pihak.Presidennya, Ahmad Fahmi Mohd Samsudin berkata, setiap kes perlu dinilai berdasarkan merit masing-masing termasuk kekuatan bukti, pembelaan individu terbabit serta kewajaran hukuman yang dikenakan."Setiap…
 
-### 10. Pemecatan lima ahli akademik UTeM: Permim gesa perbincangan segera
+### 9. Pemecatan lima ahli akademik UTeM: Permim gesa perbincangan segera
 
 - Sinar Harian (tier 1, ms), 2026-12-27T16:16:00+08:00. Relevance 30, confidence 0.9. Utm/he link.
 - Signals: he_sector, reputation
 - Link: https://www.sinarharian.com.my/article/810172/berita/nasional/pemecatan-lima-ahli-akademik-utem-permim-gesa-perbincangan-segera
 - Lead: Persekutuan Pertubuhan India Muslim Malaysia (Permim) menggesa perbincangan segera diadakan antara pengurusan Universiti Teknikal Malaysia Melaka (UTeM), kakitangan akademik yang terjejas dan Kementerian Pendidikan Tinggi (KPT) bagi meredakan kontroversi pemecatan lima kakitangan akademik universiti berkenaan.Presidennya, Mohamed Azman Shah Mohd Shahul Hameed berkata, langkah itu penting bagi memastikan kemelut…
 
-### 11. Boy, 14, killed after motorcycle collides with car at Kuala Langat junction, schoolmate in hospital
+### 10. Boy, 14, killed after motorcycle collides with car at Kuala Langat junction, schoolmate in hospital
 
 - Malay Mail (tier 2, en), 2026-12-27T14:28:00+08:00. Relevance 25, confidence 0.8. Utm/he link.
 - Signals: students, safety_death
 - Link: https://www.malaymail.com/news/malaysia/2026/12/27/boy-14-killed-after-motorcycle-collides-with-car-at-kuala-langat-junction-schoolmate-in-hospital/248636
 - Lead: A 14-year-old student was killed when the motorcycle he was riding collided with a car at KM31 of Jalan Klang-Banting-Port Dickson in Kuala Langat shortly after midnight today. Kuala Langat police chief Supt Mohd Akmalrizal Radzi said the 12.30 am accident involved the victim and his 15-year-old schoolmate, who was riding pillion.
 
-### 12. Banjir di Johor: 2 pusat pemindahan sementara dibuka di Mersing, Jalan Johor Bahru-Kuantan ditutup sementara
+### 11. Banjir di Johor: 2 pusat pemindahan sementara dibuka di Mersing, Jalan Johor Bahru-Kuantan ditutup sementara
 
 - BERITA Mediacorp (tier 3, ms), 2026-12-27T19:53:00+08:00. Relevance 22, confidence 0.62. Utm/he link.
 - Signals: campus_geo, env_health
 - Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb0VDLTRTOHJzXzE4T3dWWFhnbkg4MGRyYUR2cWtZaXdadEYyXzZvVkpHLVd5ay1hLXM3MDJ2RkxsN0VoOFJ5bG11dG5jWXZrZjY3dHNqYlZJeG13S0U3N0VNQURfeXNMbjh3YVNKR3Z0TEo2M19wcmRERFpHemtBdXM2UnJNYnVwZ0ZJbjdEcWh3SXBCRGs4N01aOU1vb21KWkdmU2w1bkUzRlVoSXBHY2VndjhsWUlIYmNiQmZvUTRtZWRRbTI3Mk5hb1Bid2FFMGRNd0ZOcTFDd2NMWjVwOU5n?oc=5
 
-### 13. Banjir di Johor, 2 PPS dibuka di Mersing
+### 12. Banjir di Johor, 2 PPS dibuka di Mersing
 
 - Berita Harian (tier 1, ms), 2026-12-27T17:37:56+08:00. Relevance 22, confidence 0.87. Utm/he link.
 - Signals: campus_geo, env_health
 - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxQd1hMOXpXc242bFA3bjR2VVVGR2hNQTlDY2JRRVJ1dmdpb0pOVXp5NWcxZ015N2NuN0FFSGljdjI3b09MM2lKWndpNk1CdTRWZktZLWNVN3BDTGNMNldzT0x0Tm5Uc1FVSVZ4cE9jWFV0SlVZWk9uZ0s4MTMxY1NHcGdoVHJZMl9IZDcwYXNBUXZvWlFXYS1ONThzRnpnVEMxWF840gGjAUFVX3lxTFB3WEw5eldzbjZsUDduNHZVVUZHaE1BOUNjYlFFUnV2Z2lvSk5Venk1ZzFnTXk3Y243QUVIaWN2MjdvT0wzaUpad2k2TUJ1NFZmS1ktY1U3cENMY0w2V3NPTHROblRzUVVJVnhwT2NYVXRKVVlaT25nSzgxMzFjU0dwZ2hUclkyX0hkNzBhc0FRdm9aUVdhLU41OHNGemdUQzFYXzg?oc=5
 - Also reported by: Bernama (https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0UlBlQm5POWVyd04wTVM0ZmZWMC01VFVXbU8xdm81bnZKRTUzaFgyZEVKR3BLQ25YQTBfTV9lN1J4SlVBQ1NwVkNnaHcwc2w0Y2UzRUQwV0xGdw?oc=5); Astro Awani (https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHNGNklES2VVVXpya0dBRXFjUXNDYXYyR3kzUExDT1pTMlNMZmFZblQxOTNVeE9fcjdZTG91TTduUTROeVNWRlhvMDl2NzNsYlR6NzVtX2lzRUg3Q09HUmdlUVdyQUlKZGItUkNpYlZmRVVmQ2EzMC0yS2ZTcGZmZzAtTVJyWWF0and2X3F6Z1VTMjJjSmV6WGhrbUQ1cWFTd29xeFRacFhIMEswN0NEd2FmNUlIQWRoRF9F?oc=5); Harian Metro (https://news.google.com/rss/articles/CBMilAFBVV95cUxQaU1XUHhaZEJTM3lwSWwxWXZWVVdPanoxWVp6MDVrcTJOUUlFUHVEcU9jbmt6Nnkxd0FmUHY1M0dIWEsyWURaUHZLWGJpNEdxcHd1OGZad3NhZWpIbHZFVVdadzNISXJJcDRXYVAyWVc0ZC1raXJXbHJ4ckJkNnFibHJQc3dOTXdldWVYWWVrVHlYTWps0gGaAUFVX3lxTFBlbUp1Wm43WWNHTlhoQkM4bk9FQ2xSTjBvN21sd3U1TW9Kb0tFVzQ1UXJ5MnVuQ2lCMnphc0txYUpyQ3duV19VbnN0V1FwclB2MS1Cc0FNWC1Ta1VlODRISFhZNl90dFFmYThCZ1FCQVd3UEY2TDdQdkJUdTBFc1JnRTlCWm8tci01dUZDMjFRM0JGQ2ttLWgtcXc?oc=5); Kosmo Online (https://news.google.com/rss/articles/CBMikgFBVV95cUxQQWpDWFJXMFExSFBGdVdYOFUwak0yMS05MTYzeTBnN05VQU1QMUZTbUt1eS1FM3BDX25vX1pfb19YaGNWUWI2YS1Hb1NybE96OHdleDhVOU00MkNmS0REcFREdjBwMjVsTGRwMGstNlFuTTJOdkxKNThMYndrZlpMZXR5TXVpZ0ZvSVdMb2hqLUVYUQ?oc=5); MalaysiaGazette (https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUIwNGxMYlZWNkFzaTlwYnpmUFl0aDlQTlVWa0ZRYzBENUF2U0NZdkg4NmVqenVyN0VMV3lvLVczcVpDQTh4TlhfQVh4VEN2T3g2WFI1MGVjMU5tc3ZhTk91eW1xOWppR0E2bVVMa0RWdlhGS2YyWmxyRWpmemlXUDhNLXhMVERhU2RfZkxrY1UxYm5mdzhkR1dLdmZXTmZJYmxnT1RBMHA0QXVLOTNtOWU2aGY?oc=5); media digital johor (https://news.google.com/rss/articles/CBMif0FVX3lxTE14UXB6T3BCYjdjb1kzV2ptS3pnYjFVRTRCZFNhcEFEdWhja1BEaVdXWEIzVmFLXzRMSGo4ZXRXUXJoMXZCeEpLczBLdjFkSjZpZjRFOVRQUmhMeDJ0bFJVTEI1aEc5aEI0WVhZcHVCaGx6bU5Na1l1VTBiZ19jdUk?oc=5); Newswav (https://news.google.com/rss/articles/CBMimgFBVV95cUxOalpJSlF5MU93T0owNkNmY2JSaWw5Q0YtMndRX0lYbjNwNXR1bjYzY2VMcHJFTHAxY2h4eEs5a2VaZ0ZXZ3RJM19DUEl2MkR3N3ZlRzAyTkhPa3dzQ1V2Ul9yd3BNbk15SEtaQXJpSWg3SVFrLVhPVHFqeGpYQWdqVkY3eFZNaGVpMXI2OFV2NDVpQlRLNklhVW1B?oc=5)
+
+### 13. Sunway University’s solution in an ever-evolving world
+
+- KLSE Screener (tier 3, en), 2026-12-28T07:00:00+08:00. Relevance 20, confidence 0.62. Utm/he link, new this run.
+- Signals: he_sector
+- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGF3eW1YT1FhOGt6R0xyWDlhRnRhT1VBWVd4X280SkdOMXhITmcwQVV4djI4ZTM1VmVfUXBDX0k5Y1JHTHJkVnRTeW0teUJVcHJPOE9ta29RMjQzcFlkcTQwX3JvdnNqRWNSOGt0eWxuZnBNZzZCLWR0ZE1SanZpWTV5ZVotZV82TFBSbm9yMzEzZ1M0cHR5LTJGY0I1TzlYRlBjN1Mtaw?oc=5
 
 ### 14. Siena University for Foreigners: Inspection Call
 
@@ -155,7 +155,7 @@
 
 ### 24. 2 killed in motorcycle collision, including Singaporean woman
 
-- Free Malaysia Today (tier 2, en), 2026-12-27T21:56:00+08:00. Relevance 25, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-27T21:56:00+08:00. Relevance 25, confidence 0.8.
 - Signals: campus_geo, safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/2-killed-in-motorcycle-collision-including-singaporean-woman
 - Lead: One of the wrecked motorcycles involved in the accident in Kota Tinggi, Johor, today. (PDRM pic) PETALING JAYA: Two motorcyclists were killed and a pillion rider sustained serious injuries when two motorcycles collided on the Senai-Desaru Expressway in Johor today. Kota Tinggi police chief Yusof Othman said police received a report from a member of the public about the incident at 10am.
@@ -225,14 +225,14 @@
 
 ### 34. Cargo Train Locomotive Catches Fire On Kampar-Tapah Road Route
 
-- Bernama (tier 1, en), 2026-12-28T03:43:00+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-28T03:43:00+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2652457
 - Lead: KUALA LUMPUR, Dec 27 (Bernama) -- A cargo train locomotive caught fire at Kilometer 227.377 on the route between Kampar and Tapah Road, Perak, at about 8.40 pm today, but no injuries were reported.
 
 ### 35. Cybersecurity Incident At Springer Nature Disrupts Access To Scientific Publications Worldwide
 
-- Bernama (tier 1, en), 2026-12-28T03:43:00+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-28T03:43:00+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2652438
 - Lead: ANKARA, Dec 27 (Bernama-Anadolu) -- Academic publishing giant Springer Nature has suspended access to several digital platforms following a cybersecurity incident, disrupting access to scientific…
@@ -314,167 +314,168 @@
 - Link: https://www.malaymail.com/news/malaysia/2026/12/27/toddler-dies-after-being-found-unconscious-in-drain-near-bagan-serai-home/248586
 - Lead: A young girl died after being found unconscious in a drain near the Taman Pongsu Mawar housing area, Alor Pongsu near Bagan Serai yesterday.
 
-### 47. ECRL Cherating Station Shut Temporarily After Flooding Affects Access
+### 47. Malaysia is lowering its adoption age limit from 21 to 18: What prospective parents need to know
 
-- Bernama (tier 1, en), 2026-12-28T03:43:00+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Malay Mail (tier 2, en), 2026-12-28T07:00:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Signals: policy
+- Link: https://www.malaymail.com/news/malaysia/2026/12/28/malaysia-is-lowering-its-adoption-age-limit-from-21-to-18-what-prospective-parents-need-to-know/247468
+- Lead: Prospective adoptive parents seeking a court order in Peninsular Malaysia will need to file their applications before the child turns 18 once amendments to the Adoption Act 1952 come into force.
+
+### 48. Ticking time bomb: Dense development, unstable slopes threaten residents in Penang, Klang Valley and beyond, warns geologist
+
+- Malay Mail (tier 2, en), 2026-12-28T07:00:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Signals: env_health
+- Link: https://www.malaymail.com/news/malaysia/2026/12/28/ticking-time-bomb-dense-development-unstable-slopes-threaten-residents-in-penang-klang-valley-and-beyond-warns-geologist/248634
+- Lead: The growing threat of landslides and land subsidence in rapidly developing areas is putting urban residents’ safety at risk, particularly as prolonged rainfall places increasing pressure on soil and…
+
+### 49. ECRL Cherating Station Shut Temporarily After Flooding Affects Access
+
+- Bernama (tier 1, en), 2026-12-28T03:43:00+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: env_health
 - Link: http://www.bernama.com/en/news.php?id=2652455
 - Lead: KUANTAN, Dec 27 (Bernama) -- The Cherating station on the East Coast Rail Link (ECRL) has been temporarily closed to passengers after flooding disrupted access to the station.
 
-### 48. Parliamentary Dissolution Must Follow Constitutional Process - Shad Saleem
+### 50. Parliamentary Dissolution Must Follow Constitutional Process - Shad Saleem
 
-- Bernama (tier 1, en), 2026-12-28T03:43:00+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-28T03:43:00+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: policy
 - Link: http://www.bernama.com/en/news.php?id=2652442
 - Lead: By Nabilah Saleh & Muhammad Faiz Baharin KUALA LUMPUR, Dec 27 (Bernama) -- Parliament can serve its full five-year term until December 2027, with the Federal Constitution providing a clear mechanism…
 
-### 49. Stesen ECRL Cherating ditutup sementara susulan banjir di laluan masuk
+### 51. Stesen ECRL Cherating ditutup sementara susulan banjir di laluan masuk
 
-- Sinar Harian (tier 1, ms), 2026-12-28T00:32:00+08:00. Relevance 12, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-28T00:32:00+08:00. Relevance 12, confidence 0.95.
 - Signals: env_health
 - Link: https://www.sinarharian.com.my/article/810206/berita/semasa/stesen-ecrl-cherating-ditutup-sementara-susulan-banjir-di-laluan-masuk
+- Also reported by: Malaysia Dateline (https://news.google.com/rss/articles/CBMizwFBVV95cUxNOEtqOTFBaEVCQ3AzQmFVZVQta3lLYjVldS1HWGJNaDlkb1BlNU1YR3hzSTRRdGhuTVVaeU5FRHk2YzR5QTZsb1FYWDdKZGpWdE01ZnpNSkdzWGFrbFloRm9UdkxyLUJqS3VRdkI3UnZDWGhRU1NHYXJXdkk0dUFGSkNUTXIyNUZTcEtKQUtic2hjRWgxQ05NbHpKY05zNzN1YldRdzgtbm5mbVhid2FIV3F3SE05UklIaDdBb2lMS2RjRXRYaXdwODNCcVoyX0U?oc=5)
 - Lead: Stesen Laluan Rel Pantai Timur (ECRL) Cherating di sini ditutup sementara kepada penumpang berikutan kejadian banjir yang menjejaskan laluan masuk ke stesen berkenaan.Malaysia Rail Link Sdn Bhd…
 
-### 50. Sultan Of Pahang Visits Flood Victims In Kuantan
+### 52. Sultan Of Pahang Visits Flood Victims In Kuantan
 
 - Bernama (tier 1, en), 2026-12-27T22:30:24+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: env_health
 - Link: http://www.bernama.com/en/news.php?id=2652432
 - Lead: KUANTAN, Dec 27 (Bernama) -- The Sultan of Pahang, Al-Sultan Abdullah Ri'ayatuddin Al-Mustafa Billah Shah, visited Kuantan residents affected by floods at temporary relief centres here today.
 
-### 51. Fadillah: Sarawak Cabinet Line-Up To Enhance Administration, Accelerate Development
+### 53. Fadillah: Sarawak Cabinet Line-Up To Enhance Administration, Accelerate Development
 
 - Bernama (tier 1, en), 2026-12-27T22:30:24+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: policy
 - Link: http://www.bernama.com/en/news.php?id=2652431
 - Lead: SIBU, Dec 27 (Bernama) -- Deputy Prime Minister Datuk Seri Fadillah Yusof has described the newly announced Sarawak Cabinet reshuffle as a strategic move to ensure leadership continuity, enhance…
 
-### 52. Appointment Of Ministers, Deputy Ministers, Dissolution Of Parliament Are On The Advice Of PM - AGC
+### 54. Appointment Of Ministers, Deputy Ministers, Dissolution Of Parliament Are On The Advice Of PM - AGC
 
 - Bernama (tier 1, en), 2026-12-27T22:30:24+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: policy
 - Link: http://www.bernama.com/en/news.php?id=2652410
 - Lead: PUTRAJAYA, Dec 27 (Bernama) -- The Attorney General's Chambers (AGC) today clarified that the appointment of ministers and deputy ministers by His Majesty, Sultan Ibrahim, King of Malaysia, is made…
 
-### 53. 2 PPS tempatkan 139 mangsa banjir di Mersing
+### 55. 2 PPS tempatkan 139 mangsa banjir di Mersing
 
 - Harian Metro (tier 2, ms), 2026-12-27T21:35:22+08:00. Relevance 12, confidence 0.77.
 - Signals: env_health
 - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGpBVVQycFNuX2lBS05reUpMSGZMWFVZT1FvbGlTeE1ENmpTSWl0TkRmTVRROV9QVGZqVkFTN0dPX2hXTnNiSzB2cmJWVDEwTmJjc0pHYXRZTFVOeEhfZ1JXbjNXMnJNQUZuMV90bGpEREpFY3pnVDlSYmw0R1RZQnFWSWdYU3BTVGVKRFAyZDE1Mzd3a0N0V09ZQdIBoAFBVV95cUxNS2FEZFUxWDF1QW40SDQ0MFZuUkV0anRscjZKMFJWSkhXTkdTaXgxUU54NWpPTF81dHdlX1JHZ244Z0d2cl9qdzN3S1l1RWlqdWthN2lNSmhTTWFIcnQzbmMxWlJac20zdV9CUzQtS0xHV1BjUnYyT2czUFM2Rm5aMkJqajlfcDl5MWwzOGdhVlBxQVNoSUtVb0FabUVqaHR1?oc=5
 - Also reported by: Buletin TV3 (https://news.google.com/rss/articles/CBMijAFBVV95cUxQM1pWelh0UHlNcVF1dFM4QTY0YjFjMlZLdWR5R1prSnZ6aE5zdnZhQVVYMXdXRW1kcUxENHkyQ2p5Q1d2VlZJTkdQT0hjVlY1ZENKdGJfZ1RSdnRMVXJJZE44U0w3clRtREFGMFhXMXVGb25mMmZwWGhKckFCaXRoaUk3aTA2S2c0NzNHQw?oc=5)
 
-### 54. Kerajaan pastikan hasil negara mesti kembali kepada rakyat – Anwar
+### 56. Kerajaan pastikan hasil negara mesti kembali kepada rakyat – Anwar
 
 - Sinar Harian (tier 1, ms), 2026-12-27T21:10:00+08:00. Relevance 12, confidence 0.9.
 - Signals: integrity
 - Link: https://www.sinarharian.com.my/article/810200/berita/nasional/kerajaan-pastikan-hasil-negara-mesti-kembali-kepada-rakyat-ndash-anwar
 - Lead: Kerajaan akan sentiasa mengambil pendekatan yang memastikan sebanyak mungkin hasil negara dikembalikan kepada rakyat.Perdana Menteri, Datuk Seri Anwar Ibrahim berkata, sejak menggalas amanah…
 
-### 55. Sri Muda tragedy in 2021 a stark lesson in flood risk management, expert says after court ruling
+### 57. Sri Muda tragedy in 2021 a stark lesson in flood risk management, expert says after court ruling
 
 - Malay Mail (tier 2, en), 2026-12-27T21:00:00+08:00. Relevance 12, confidence 0.8.
 - Signals: env_health
 - Link: https://www.malaymail.com/news/malaysia/2026/12/27/sri-muda-tragedy-in-2021-a-stark-lesson-in-flood-risk-management-expert-says-after-court-ruling/248632
 - Lead: Weaknesses in development planning and infrastructure management, along with climate change, are increasing the risk of flash floods in rapidly developing areas.
 
-### 56. Mangsa banjir di Terengganu, Pahang naik; amaran hujan lebat bagi 3 negeri
+### 58. Mangsa banjir di Terengganu, Pahang naik; amaran hujan lebat bagi 3 negeri
 
 - www.beritaharian.sg (tier 3, ms), 2026-12-27T20:24:10+08:00. Relevance 12, confidence 0.62.
 - Signals: env_health
 - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxQenVrSUNpWF9mNUFWMGw3WTRCZk1KU3dDYk81WlpSZ1ZGQ3VYTTdKLUFmb1N3eThuVzQwSVV5enUzazFWTmFMcGhLZXltUHUyRXdnNzMyVE9YZmtuVjFQRHQtUjRoVzlKLVRscE9jYmJMaUNmSXZRWkNXeTBEVGhCMEZfa09wNXA1M01PMk9wWVlmNnJMc3k4RDlOWTlYV195aWFVYWNPSDhDNWlpVHc?oc=5
 
-### 57. Kayu Madang landfill fire drags into day 12 as Kota Kinabalu launches 24-hour crisis hotline
+### 59. Kayu Madang landfill fire drags into day 12 as Kota Kinabalu launches 24-hour crisis hotline
 
 - Malay Mail (tier 2, en), 2026-12-27T20:03:00+08:00. Relevance 12, confidence 0.8.
 - Signals: env_health
 - Link: https://www.malaymail.com/news/malaysia/2026/12/27/kayu-madang-landfill-fire-drags-into-day-12-as-kota-kinabalu-launches-24-hour-crisis-hotline/248678
 - Lead: Kota Kinabalu City Hall (DBKK) has established the Kayu Madang Crisis Communication and Caring Service (KM-Care) team following the fire and continuing haze in Kayu Madang, Telipok.
 
-### 58. King appoints, PM advises: AGC lays down the law amid political turmoil
+### 60. King appoints, PM advises: AGC lays down the law amid political turmoil
 
 - Malay Mail (tier 2, en), 2026-12-27T19:26:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/27/king-appoints-pm-advises-agc-lays-down-the-law-amid-political-turmoil/248674
 - Lead: The King appoints ministers and deputy ministers on the prime minister’s advice, while the prime minister also has the prerogative to seek Parliament’s dissolution and propose when a general election…
 
-### 59. More flee rising floodwaters in Terengganu and Pahang as Perak faces fresh flooding
+### 61. More flee rising floodwaters in Terengganu and Pahang as Perak faces fresh flooding
 
 - Malay Mail (tier 2, en), 2026-12-27T19:01:00+08:00. Relevance 12, confidence 0.8.
 - Signals: env_health
 - Link: https://www.malaymail.com/news/malaysia/2026/12/27/more-flee-rising-floodwaters-in-terengganu-and-pahang-as-perak-faces-fresh-flooding/248672
 - Lead: Flooding in Terengganu and Pahang worsened this afternoon as more people were evacuated, while floods returned to Perak.
 
-### 60. BANJIR LANDA KELANTAN, TIGA PPS DIBUKA DI KUALA KRAI
+### 62. BANJIR LANDA KELANTAN, TIGA PPS DIBUKA DI KUALA KRAI
 
 - Bernama (tier 1, ms), 2026-12-27T18:54:00+08:00. Relevance 12, confidence 0.82.
 - Signals: env_health
 - Link: https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EYUwzUnpabEhMRjVYblFVRHp1bVNyVy1aM2NnbTJfRk5CSXZnc0o4Z2NqSElVbkxhMGttOXgxcXY3c05XQkV0YWdSaW5ha3VhMjJfMUVPTU5McWdPYXc?oc=5
 
-### 61. Floods hit Kelantan, 3 evacuation centres open in Kuala Krai
+### 63. Floods hit Kelantan, 3 evacuation centres open in Kuala Krai
 
 - Free Malaysia Today (tier 2, en), 2026-12-27T18:53:00+08:00. Relevance 12, confidence 0.8.
 - Signals: env_health
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/floods-hit-kelantan-3-evacuation-centres-open-in-kuala-krai
 - Lead: Flood victims evacuate their homes with their belongings in Kampung Shukor in Dungun today.
 
-### 62. Agong appoints ministers, dissolves Parliament on PM’s advice, says AGC
+### 64. Agong appoints ministers, dissolves Parliament on PM’s advice, says AGC
 
 - Free Malaysia Today (tier 2, en), 2026-12-27T18:40:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/agong-appoints-ministers-dissolves-parliament-on-pm-s-advice-says-agc
 - Lead: The prime minister has the prerogative to request Parliament's dissolution and determine a suitable date for a general election, said the AGC.
 
-### 63. Sarawak’s Henry Harry Jinep quits PDP deputy president post on day of Cabinet reshuffle
+### 65. Sarawak’s Henry Harry Jinep quits PDP deputy president post on day of Cabinet reshuffle
 
 - Malay Mail (tier 2, en), 2026-12-27T18:27:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/27/sarawaks-henry-harry-jinep-quits-pdp-deputy-president-post-on-day-of-cabinet-reshuffle/248667
 - Lead: Datuk Henry Harry Jinep has resigned as deputy president of the Progressive Democratic Party (PDP), with immediate effect.
 
-### 64. Flood threat hangs over Pahang’s Jerantut, Maran and Bera as heavy rain warning stretches to Tuesday
+### 66. Flood threat hangs over Pahang’s Jerantut, Maran and Bera as heavy rain warning stretches to Tuesday
 
 - Malay Mail (tier 2, en), 2026-12-27T18:18:00+08:00. Relevance 12, confidence 0.8.
 - Signals: env_health
 - Link: https://www.malaymail.com/news/malaysia/2026/12/27/flood-threat-hangs-over-pahangs-jerantut-maran-and-bera-as-heavy-rain-warning-stretches-to-tuesday/248666
 - Lead: The Department of Irrigation and Drainage’s National Flood Forecasting and Warning Centre (PRABN) has forecast flooding in Jerantut, Maran and Bera through Tuesday, particularly in low-lying and…
 
-### 65. Muhyiddin’s ex-aide doubts Zahid’s claim Agong wants GE16 held by June
+### 67. Muhyiddin’s ex-aide doubts Zahid’s claim Agong wants GE16 held by June
 
 - Free Malaysia Today (tier 2, en), 2026-12-27T17:30:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/muhyiddin-s-ex-aide-doubts-zahid-s-claim-king-wants-ge16-held-by-june
 - Lead: Marzuki Mohamad said a general election will only take place after the prime minister advises the king to dissolve Parliament.
 
-### 66. Empat lokasi terjejas banjir kilat di Mersing, dua ditutup | Sinar Harian
+### 68. Empat lokasi terjejas banjir kilat di Mersing, dua ditutup | Sinar Harian
 
 - Sinar Harian (tier 1, ms), 2026-12-27T17:09:00+08:00. Relevance 12, confidence 0.82.
 - Signals: env_health
 - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXVRZTJxU25GU0xLNlFwNTFqZ2kzVE13eFZtN29rNmtjVW8xb0t5dklLMGxzckEzdjJxaGVSN0tuOS1ETHlwWThlNk9CdGZHSVo0cXBaakdZOWJ3c3F1XzZBRDJTeXYtbEVJTTFScHU4YmJMbkNYOElLXzExSVhHNVJCMTBtUDA5eUxkdFJVQXJtNkJuU09LWkd6QUs0M1VRTnZ4RGlJZVBBNFljd2VZZDBYTnJjUdIBXEFVX3lxTE9OYW1HTDJMdFZrcE5HNFhUU3ZqZkt2ZjBoM0prMnFNODA5UHZCbkF4WjdNWHdzTTU1aFRmUVRxeHlhT1d3X01QNXFicmRnYkh6Zm80NGl5ZDJYbi0y?oc=5
 
-### 67. PM perlu nasihat Agong sebelum Zahid kembali ke Kabinet - Marzuki
+### 69. PM perlu nasihat Agong sebelum Zahid kembali ke Kabinet - Marzuki
 
 - Sinar Harian (tier 1, ms), 2026-12-27T17:07:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810180/berita/nasional/pm-perlu-nasihat-agong-sebelum-zahid-kembali-ke-kabinet---marzuki
 - Lead: Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi tidak boleh kembali memegang jawatan Timbalan Perdana Menteri dan menteri tanpa nasihat Perdana Menteri kepada Yang di-Pertuan Agong.Bekas Ketua…
 
-### 68. Who is Zahid to speak for Agong, says PKR MP
+### 70. Who is Zahid to speak for Agong, says PKR MP
 
 - Free Malaysia Today (tier 2, en), 2026-12-27T16:52:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/who-is-zahid-to-speak-for-agong-says-pkr-mp
 - Lead: PKR's Hassan Karim said BN chairman Ahmad Zahid Hamidi should not preempt the palace by claiming to speak for the Yang di-Pertuan Agong.
-
-### 69. Anwar to meet King tomorrow, says polls and Cabinet picks hinge on PM’s advice
-
-- Malay Mail (tier 2, en), 2026-12-27T16:29:00+08:00. Relevance 12, confidence 0.8.
-- Signals: policy
-- Link: https://www.malaymail.com/news/malaysia/2026/12/27/anwar-to-meet-king-tomorrow-says-polls-and-cabinet-picks-hinge-on-pms-advice/248655
-- Lead: Prime Minister Datuk Seri Anwar Ibrahim will have an audience with His Majesty Sultan Ibrahim, King of Malaysia, tomorrow, as questions swirl over the timing of the next general election and Barisan…
-
-### 70. GPS ready for bigger role in federal Cabinet, but no formal offer from Anwar yet, says Abang Johari
-
-- Malay Mail (tier 2, en), 2026-12-27T16:12:00+08:00. Relevance 12, confidence 0.8.
-- Signals: policy
-- Link: https://www.malaymail.com/news/malaysia/2026/12/27/gps-ready-for-bigger-role-in-federal-cabinet-but-no-formal-offer-from-anwar-yet-says-abang-johari/248653
-- Lead: Gabungan Parti Sarawak (GPS) is open to accepting additional federal Cabinet appointments for its MPs if Prime Minister Datuk Seri Anwar Ibrahim offers them.
