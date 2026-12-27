@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2026-12-27T08:42:31+08:00 (MYT). Window: last 24 hours, from 2026-12-26T08:42:31+08:00.
-- Stories in window: 156. Relevant: 89. Listed below: 70. Duplicates merged: 33. UTM named: 2. UTM/HE-linked: 20.
+- As of: 2026-12-27T15:09:23+08:00 (MYT). Window: last 24 hours, from 2026-12-26T15:09:23+08:00.
+- Stories in window: 157. Relevant: 106. Listed below: 70. Duplicates merged: 26. UTM named: 2. UTM/HE-linked: 24.
 - Feeds OK: 11 of 14. Failed: New Straits Times, Berita Harian, Harian Metro.
 - Schema 2.2. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 
@@ -22,467 +22,464 @@
 - Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaTVdoSXhMYXJFaG84Tlk4c0dDbDUwdk9vRDBFNFNYX0NRQk5wbUJUbjBFa0otUFZjRW1WR0JPSDB3dXFyVGowcUoxWmtoRDhOV1FZNzFBaVpPdw?oc=5
 - Also reported by: Astro Awani (https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE9abC1qR0lya0xidWVHNlNLYlZaYTlQaUtuM3B4cHVXTkpuYnc4RnJNQS1BTVJIX0tMempQVnRMT0RzSk90b203NktPTThFUUhPUG9xYzFQcWNJbXpYS0lwbWhWZTdHb3FlcUhuX3JjM09yd2lmMFpLSGh3Y1JIU0I4LWZTVktGME1uZ3NYdGlnTlJ5S0J3WDRKMWlERm9OVENrXzc0elNodVR5UXM2TU9oSUtydGs5?oc=5)
 
-### 3. Pekerja stesen minyak maut, motosikal rempuh belakang kereta
+### 3. Angkatan Belia Islam Malaysia (ABIM) menggesa agar rayuan berhubung isu pemecatan warga akademik Universiti Teknikal Malaysia Melaka (UTeM) diteliti berdasarkan merit kes tanpa pengaruh yang tidak wajar. Presidennya, Ahmad Fahmi Mohd Samsudin berkata, penilaian itu perlu merangkumi kekuatan bukti, jawapan terhadap pertuduhan dan sama ada hukuman setimpal dengan salah laku yang dibuktikan. #UTeM #MalaysiaGazette Berita lanjut layari www.malaysiagazette.com
 
-- Sinar Harian (tier 1, ms), 2026-12-27T08:08:00+08:00. Relevance 37, confidence 0.9. Utm/he link, new this run.
+- Facebook (tier 3, ms), 2026-12-27T11:04:24+08:00. Relevance 44, confidence 0.62. Utm/he link, new this run.
+- Signals: he_sector, integrity, sensitivity
+- Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR2ZYek9iMF9fb2RNOFZKM0dXSEFjcFV4aUJWNjUzc2RxQkU3bFFuNFNBU2tnX0lyel9jNjJQUWJLVENWMzlsOENUOF9DQ3dFdUFKVTF3UExmVUdpczZSZFZwYWx4UGFPellWZHFETUlpeDdzWVhXYWhnMEliVWhGTkFraXBYQm54VVp4NUNYWngxT0hjRk5pQkhFX1hXekpsZlBnbGpqYkVoQ2l2R0c0TDBpem9tSVJ4ZWdENU90Sm1hdFBOOElBYUk0UEdLRlJqc2YyaGZkZ0dEcG9UUDhj?oc=5
+
+### 4. Pekerja stesen minyak maut, motosikal rempuh belakang kereta
+
+- Sinar Harian (tier 1, ms), 2026-12-27T08:08:00+08:00. Relevance 37, confidence 0.9. Utm/he link.
 - Signals: campus_geo, env_health, safety_death
 - Link: https://www.sinarharian.com.my/article/810126/berita/semasa/pekerja-stesen-minyak-maut-motosikal-rempuh-belakang-kereta
 - Lead: Seorang pekerja stesen minyak maut selepas motosikal ditunggang merempuh belakang sebuah kereta di Kilometer 136.3 Jalan Kuantan-Johor Bahru berhampiran Taman Exora di sini pada Sabtu.Dalam kemalangan kira-kira jam 9.10 malam itu, mangsa, Nur Ainaa Maisarah Ahmad Jais, 19, beralamat dari Rumah Banjir, Simpang Sepayang, Kuala Rompin disahkan meninggal dunia di tempat kejadian.Ketua Polis Daerah Rompin, Superintenden…
 
-### 4. RM400 juta berpotensi jana RM20 juta setahun
+### 5. UKM team screens 74 Esscom personnel for sports injuries
 
-- Sinar Harian (tier 1, ms), 2026-12-27T08:30:00+08:00. Relevance 20, confidence 0.9. Utm/he link, new this run.
+- Daily Express Malaysia (tier 3, en), 2026-12-27T12:52:46+08:00. Relevance 35, confidence 0.62. Utm/he link, new this run.
+- Signals: he_sector, safety_death
+- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPRXBuMzJsbGRnNWZhZS00SkpRRUliS1VRSGg3SnRWVzFHYmxwOE0xYkNYOEpiakJMZjNDaWZMWlF5SmxjX1NWUDYyWC1nV1lYNjB6SW40MU0xVGZCbzRvZGFBSVBaYlEyMG5Yd1RDWnI1VnVrbWo0VXo1TWRDVTdGU01Gd2ZSR1AxRDF1Tm44MlRNcGtRNXFETVpzZm44dVpEU0pV?oc=5
+
+### 6. Pemecatan lima ahli akademik UTeM: ABIM gesa proses rayuan adil, telus
+
+- Sinar Harian (tier 1, ms), 2026-12-27T11:19:00+08:00. Relevance 32, confidence 0.9. Utm/he link, new this run.
+- Signals: he_sector, sensitivity
+- Link: https://www.sinarharian.com.my/article/810139/berita/semasa/pemecatan-lima-ahli-akademik-utem-abim-gesa-proses-rayuan-adil-telus
+- Lead: Angkatan Belia Islam Malaysia (ABIM) menggesa proses rayuan lima warga akademik Universiti Teknikal Malaysia Melaka (UTeM) yang dipecat diteliti secara adil dan telus tanpa dipengaruhi kepentingan mana-mana pihak.Presidennya, Ahmad Fahmi Mohd Samsudin berkata, setiap kes perlu dinilai berdasarkan merit masing-masing termasuk kekuatan bukti, pembelaan individu terbabit serta kewajaran hukuman yang dikenakan."Setiap…
+
+### 7. Boy, 14, killed after motorcycle collides with car at Kuala Langat junction, schoolmate in hospital
+
+- Malay Mail (tier 2, en), 2026-12-27T14:28:00+08:00. Relevance 25, confidence 0.8. Utm/he link, new this run.
+- Signals: students, safety_death
+- Link: https://www.malaymail.com/news/malaysia/2026/12/27/boy-14-killed-after-motorcycle-collides-with-car-at-kuala-langat-junction-schoolmate-in-hospital/248636
+- Lead: A 14-year-old student was killed when the motorcycle he was riding collided with a car at KM31 of Jalan Klang-Banting-Port Dickson in Kuala Langat shortly after midnight today. Kuala Langat police chief Supt Mohd Akmalrizal Radzi said the 12.30 am accident involved the victim and his 15-year-old schoolmate, who was riding pillion.
+
+### 8. Siena University for Foreigners: Inspection Call
+
+- CASRAI (tier 3, en), 2026-12-27T14:35:02+08:00. Relevance 20, confidence 0.62. Utm/he link, new this run.
+- Signals: he_sector
+- Link: https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUFZEZmt3VElEdTE1cVZNUXJtZ3ZYVGVaUzEyRzJYUGhxYXNCNFA1bW1PRWpTZk1oOWdJTnhhb1hYWlZ1YU5YVjcyY3VhLTd2WmR1NG5pRVEzajFRWWplUjVRdTFlMHNLSkxVNW9NQWFxaXBsZ1E?oc=5
+
+### 9. Malaysia perkukuh kedudukan hab pendidikan tinggi antarabangsa
+
+- Berita Harian (tier 1, ms), 2026-12-27T13:39:38+08:00. Relevance 20, confidence 0.82. Utm/he link, new this run.
+- Signals: he_sector
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnZEb0h1TjZadUJVX2FoWXRxNnF3MDNyejByYlR3OWVuMlg2LVFJZkNDajJoMDRxWU91ZkZqNnVpQU9QcGd4Y2Z0LWJLQzlCMWRSRFQ0TXVlN0xyWm1aeUViMHV1WUVUN3lueUhTdGV2d1drMkJOVzFsa0FRTnBNUE1JWnJmQkkzdmRDVG05bC1UZ18zdEhRRGwtNnIzNHFad0dGZEtQSy01LXVvZEFuRnVnenhEUGk5TjJFejQwQVltdW_SAcMBQVVfeXFMUFp2RG9IdU42WnVCVV9haFl0cTZxdzAzcnowcmJUdzllbjJYNi1RSWZDQ2oyaDA0cVlPdWZGajZ1aUFPUHBneGNmdC1iS0M5QjFkUkRUNE11ZTdMclptWnlFYjB1dVlFVDd5bnlIU3RldndXazJCTlcxbGtBUU5wTVBNSVpyZkJJM3ZkQ1RtOWwtVGdfM3RIUURsLTZyMzRxWndHRmRLUEstNS11b2RBbkZ1Z3p4RFBpOU4yRXo0MEFZbXVv?oc=5
+
+### 10. Penuntut IPT ditangkap khalwat di hotel
+
+- Berita Harian (tier 1, ms), 2026-12-27T13:33:24+08:00. Relevance 20, confidence 0.87. Utm/he link, new this run.
+- Signals: he_sector
+- Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPcWhZaWFxZTUwbVhtNkd4UDAtUGtacHZMV2hjQkdIbFE1dVVNc3dKS0JPaXFvVjBnVEVZYjNULTJ2aUxnWTBDWlZXckRwVVQtME5JRzdPLUdkVHJ0UGt5ZWpVYWFtVzUzQU5BWlR6YThOdUQtZ0FYLU1DOFViRGl4T3pkUjg2dUpTS1pDUG9jeE53a2RjaHY2U2dhdEhaZ9IBngFBVV95cUxPcWhZaWFxZTUwbVhtNkd4UDAtUGtacHZMV2hjQkdIbFE1dVVNc3dKS0JPaXFvVjBnVEVZYjNULTJ2aUxnWTBDWlZXckRwVVQtME5JRzdPLUdkVHJ0UGt5ZWpVYWFtVzUzQU5BWlR6YThOdUQtZ0FYLU1DOFViRGl4T3pkUjg2dUpTS1pDUG9jeE53a2RjaHY2U2dhdEhaZw?oc=5
+- Also reported by: Harian Metro (https://news.google.com/rss/articles/CBMimwFBVV95cUxNMGowWXZmMHZneUlrVzJtYnB0RGVwOVd5QUVlWnA5N1pVUFJlVW1odnRkRUV1UEViQTdER0RDdnUyRnZBekE0el9WYTBGRVhRQXNMSGFZZkdZTzZzcWotS1R5YmN3Unc0U04xcGRsbkQ4VXJBX2VnUl85MzRGbUhDTFVFc1I0ckxaeUVGc29kWVBPckpjUXZPaXNTWdIBoAFBVV95cUxQNkc0N2JHUG5sSXJZdFVnenh0cGxhNzZIQUcxMFBUaTkwZmVuV1l2ejBGVFY4U3I4OGoyWEhWcWdhMkk1TmJEZzFodU5TbG82ejAzaHEtOEhHLThIMzFtNHR3TXpVR1FDNW02MGtsTVdxclg3OG9LNVRiRUx5WXdCNDBVc3N1ZWsya29UbDZEdVRUcU95T1ZOSDJOcndMLWU4?oc=5)
+
+### 11. Lima ahli akademik UTeM dipecat, ABIM mahu rayuan dinilai secara adil
+
+- Harapan Daily (tier 3, ms), 2026-12-27T11:19:00+08:00. Relevance 20, confidence 0.62. Utm/he link, new this run.
+- Signals: he_sector
+- Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXZNRkpUMkxWYmJKamxTSVYxMkFvTmpHb1FneF91TzhLYUo4Y092VFdkbXFVM19kUjVmN3Y1Ti0xX3FlcjUtTzJPU3NjLU00d2dVWlZuZGFrSWxNTDNDTTdVTWJfaWlfMnVuWmI1NjNuNUdvSDlNVGVNQVVXSkMxQXJZOHh5VTlhTGZjT3hTZFNZWnltNll0NEtGT0o3WUVQcER3S0pncmE?oc=5
+
+### 12. Kemelut UTeM: Jangan sekadar selesaikan kes, rombak sistem
+
+- Free Malaysia Today (tier 2, ms), 2026-12-27T10:00:00+08:00. Relevance 20, confidence 0.72. Utm/he link, new this run.
+- Signals: he_sector
+- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTV3VXhsdXpoM1l1YzRNTnlYMHBLcmp2R0NRZFpXTmo4YU44M1RlNTN0VW5jeGVLMzJaRGdoMzZTTjBKRzJ4d3JNNFk3ci1sdkY4U1BUYlBNT0pibTZjTzVpeUx4ZkhKZzZuZlJvcE54aXNBemQ0VDZwRGgyUGpFWk51OTUtZEFHblZNTHM5RTNzdmFvYlFNa1RSU1I1OHVlaEtjVlNDLUFjVzJGa0RTN2xZNkU1VmFuUFhKeXNvbl93MFdPVmc?oc=5
+
+### 13. Peletakan jawatan Menteri Umno tidak jejas urusan di KPT
+
+- Suara Keadilan (tier 3, ms), 2026-12-27T09:33:25+08:00. Relevance 20, confidence 0.62. Utm/he link, new this run.
+- Signals: he_sector
+- Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUlFRkNHd2hFcjktYnNnYVQ5TldpWktMcGVfVWI5NGdDd01FbUJMR3JBRlczX1FrNnpnV0RhaVQ2clJReFZXMTVfWHFoVHpoaHBVd1VndTV2YXNYUG40dzY5WXVWS3NmZWl4MVc2ZFgwOTJRN05heWEyN3NLZExJSEpxNEZJQTRiMDRTNVRsaWtVQjRU?oc=5
+
+### 14. RM400 juta berpotensi jana RM20 juta setahun
+
+- Sinar Harian (tier 1, ms), 2026-12-27T08:30:00+08:00. Relevance 20, confidence 0.9. Utm/he link.
 - Signals: he_sector
 - Link: https://www.sinarharian.com.my/article/810119/berita/nasional/rm400-juta-berpotensi-jana-rm20-juta-setahun
 - Lead: Penjualan BPlant tidak semestinya satu keputusan yang salah sekiranya bertujuan mengurangkan hutang dan menyusun semula portfolio pelaburan LTAT.Namun pakar ekonomi dari Universiti Sains dan Teknologi Malaysia (MUST), Profesor Emeritus Dr Barjoyai Bardai berpandangan, perbezaan nilai bidaan sekitar RM400 juta perlu diteliti secara objektif kerana jumlah itu berpotensi memberikan manfaat kewangan kepada LTAT dan…
 
-### 5. Higher Education Ministry running as usual despite minister limbo
+### 15. Higher Education Ministry running as usual despite minister limbo
 
-- The Star (tier 1, en), 2026-12-27T08:23:04+08:00. Relevance 20, confidence 0.82. Utm/he link, new this run.
+- The Star (tier 1, en), 2026-12-27T08:23:04+08:00. Relevance 20, confidence 0.82. Utm/he link, developing.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQTG5tTkRpc3AyS29PNFVfNGpQMU5DU0tuTktkSFc1VWR2SktyYy0wUk9mX2ZGdFNGUWRZRnFhbzdYaUxuV0NES1o3R0xjQjFSSFF5S05WTFpUNUFFS3pPbDBMU0JON3E1R1Rod1ZMVEpIZDNtNVNDdlZrRjRTZmQwVlJoNG9MVWVRUG5qMERDUEllelN1VjdHTXRnSnk2c3NocmlOOTNuSnYzck5GRV84SXBkMTUxdw?oc=5
 
-### 6. Malaysia Gazette. . PM Digesa campurtangan, isu pemecatan 5 pensyarah UTeM - Maszlee #MGFlash Bekas Menteri Pendidikan, Dr Maszlee Malik berkata, jawatankuasa itu perlu dianggotai ahli akademik dari luar UTeM serta pakar undang-undang tanpa melibatkan mana-mana individu yang terbabit dalam keputusan asal pemecatan berkenaan. #malaysiagazette #Pendidikan #Maszlee #UTeM
+### 16. UiTM United FC - Record vs Kedah Darul Aman FC (Detailed view)
+
+- Transfermarkt (tier 3, en), 2026-12-26T21:33:31+08:00. Relevance 20, confidence 0.62. Utm/he link, new this run.
+- Signals: he_sector
+- Link: https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTmFIbW9rYnZzang1bVhSWWJfbGhSNDYxR2ltTlpnOWFiR3VYZnZvdmxJaEJsaGxoY0RiblRlX0hFRFlmYUliSDZRc1FMbXpmYm4ydUgyeXRPSE1jUGt3YVNKRXlLRXYyQnhNaDRTNW1TMWQ0dk1aVTRGUWNEM1VrNm9HT1hwb0pJVDhuWXJZS3JYVWptSFYtS19ERGh2T2sxUkU1TFJBN0tFbHQ1clVMYTlkbElBZTlGZ0ZheXFjN3p1VTFWMllYbFhmdExXYzJNNjVNUFl6UTlJUkRyVnR0V3psa0JJcl9sSTlfV2gzM283VlZsWVdCQnZrazY?oc=5
+
+### 17. Malaysia Gazette. . PM Digesa campurtangan, isu pemecatan 5 pensyarah UTeM - Maszlee #MGFlash Bekas Menteri Pendidikan, Dr Maszlee Malik berkata, jawatankuasa itu perlu dianggotai ahli akademik dari luar UTeM serta pakar undang-undang tanpa melibatkan mana-mana individu yang terbabit dalam keputusan asal pemecatan berkenaan. #malaysiagazette #Pendidikan #Maszlee #UTeM
 
 - Facebook (tier 3, ms), 2026-12-26T19:38:13+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTXI5SlRoMW1wR250NVFFUlQ2Mzh1WHBDYjY5WFJENjR3Y2UwZXhVTXJKZ3dNLTdqalFrNTVWRl9NdWhITlRia0lpV3lISzdmWGJuRk80WWlmS0RnRm1sNXU4b1V1SHMwZk4waVJrd0FYMjU2OUUyTGVGVmhodGN4UlJxSWliNlh0eW8yWHUxdDBuS21idFFvTnowMlZXWlZTUHhFRjBsdHhidjRZR3lBZDN2Sk9UYU91OVFBaXZGZ0x4aE01S0tIdmpYYkwxajAxQzRLY0Uta3VGbmVsLVI4?oc=5
 
-### 7. UTeM: GPMS gesa KPT pastikan mekanisme semakan telus, bebas
+### 18. UTeM: GPMS gesa KPT pastikan mekanisme semakan telus, bebas
 
 - MalaysiaGazette (tier 3, ms), 2026-12-26T19:01:34+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOWkpmTVdyQ0FMYzRZT2xkcHpJR0MzSEZNVnFjNDBwZFBuNzJtRkl5TXN5SV9tNnp5c21qSVhDSXUtemdDR1RBaTdVQlBzSVhhMmxudVRkUHZRT0tiZnQyN0kyNVVZVmUzSFMtdkptVHRoMGY3SmZTb0ZVT2pmVFJpQThwTkFoMjlXYi1hb2cxeGxZTHBHTk5LajlUWWZxQQ?oc=5
 
-### 8. Malaysian University-UITM - Club nemesis | Page 2
+### 19. Malaysian University-UITM - Club nemesis | Page 2
 
 - Transfermarkt (tier 3, en), 2026-12-26T18:42:48+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxQcW5wYVUxY2E0ei1uRTlac2hJMGdpbTQwRl9vblNaNzd3UjFfMXA3Ynp6V3RsZ24wOEZsbjZxWGpodWMxNVl5ODYyNzJVVF9DZlNra2REeFVqdl81RGZQTEVuNktSdG9YWE9DVVNtZkdTY2g5M0FpdmM1MTVJMEo1a0syTnBrWTlKS194RnNPVzgwQnA3WGdobGNVS2JCWXlrdThqTldKZw?oc=5
 
-### 9. Malaysia Gazette. . Jangan Politikkan Isu UTeM – Adam Adli Kementerian Pendidikan Tinggi (KPT) akan mendapatkan penjelasan daripada pengurusan UTeM dan pensyarah yang terlibat dalam isu pemecatan lima kakitangan akademik universiti itu. Timbalan Menteri Pendidikan Tinggi, Adam Adli menegaskan bahawa isu berkenaan tidak seharusnya dipolitikkan, sebaliknya ditangani mengikut prosedur dengan mengutamakan prinsip keadilan, kebebasan dan autonomi universiti. Video: Aisar Amran #malaysiagazette #AdamAdli
+### 20. Malaysia Gazette. . Jangan Politikkan Isu UTeM – Adam Adli Kementerian Pendidikan Tinggi (KPT) akan mendapatkan penjelasan daripada pengurusan UTeM dan pensyarah yang terlibat dalam isu pemecatan lima kakitangan akademik universiti itu. Timbalan Menteri Pendidikan Tinggi, Adam Adli menegaskan bahawa isu berkenaan tidak seharusnya dipolitikkan, sebaliknya ditangani mengikut prosedur dengan mengutamakan prinsip keadilan, kebebasan dan autonomi universiti. Video: Aisar Amran #malaysiagazette #AdamAdli
 
 - Facebook (tier 3, ms), 2026-12-26T16:17:17+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWhHSFJvazd5NTB6N1B5QjdGeV9vcmhmR2hOb2p5MUZMaEZieklqTnJQT1BTYjdRWmRQZWlidGVZSTd0dHhaeTFYamVUZGZyRkx4Y0YzZFNqYy13bnFhd0JvNjllSGJXU1prMjhRQmxReGstWG5qMmg2dFVIWHpMR0xUNlBoNDR3U3NMZV9uZEdWQmtyVDc5WWZsQ01ydnRDYmFoSENwand4M1FiS2pEVjV6M1hrSUFhajVkN1gwMFc1Uy15eGlXSmFaeHQ3VDAyVWNqQVV3NTdINVY1akxB?oc=5
 
-### 10. Malaysia Gazette. . Tiada Pemangku Menteri Pendidikan Tinggi, Keputusan Di Tangan PM – Adam Adli Timbalan Menteri Pendidikan Tinggi, Adam Adli menegaskan bahawa sebarang keputusan mengenai pelantikan pemangku menteri terletak di tangan Perdana Menteri. Beliau turut memberi jaminan bahawa urusan Kementerian Pendidikan Tinggi (KPT) berjalan seperti biasa susulan peletakan jawatan Datuk Seri Dr Zambry Abd Kadir. Video: Aisar Amran #malaysiagazette #Pendidikan #KPT
+### 21. Jangan Politikkan Isu UTeM – Adam Adli
+
+- MalaysiaGazette (tier 3, ms), 2026-12-26T16:16:32+08:00. Relevance 20, confidence 0.62. Utm/he link, developing.
+- Signals: he_sector
+- Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxOM3ExdjA4Wnl5bm1oaWhhZUFXd042NzY0WDJqZE5rNkRHRjJTVDMyX3pUZUU4bHBWd1owcFRib1YtQmFTSHhzQ2dhRzdESTZGV2JRb2Zac2h2b1U4aDQwMnZYYXROZUY2eWxCS1VRM2xTdDJtb01XU0E5dTB2NXhzRWhR?oc=5
+
+### 22. Tiada Pemangku Menteri Pendidikan Tinggi, Keputusan Di Tangan PM – Adam Adli
+
+- MalaysiaGazette (tier 3, ms), 2026-12-26T16:12:28+08:00. Relevance 20, confidence 0.62. Utm/he link, developing.
+- Signals: he_sector
+- Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2JYSWpZOEMtdmhQaEMwWW5sNUxvdmtRcWhYaFdMNElXaWkzdzRTSTl2YnZpWVBfYVVfTnY4bkt6d0hlQXlKY2dQYXp5VjFWQWpYcWxsUGVMNWgyMFdfeE43TWxjVWJaZHUyT3FsUWJVWVM0c0cwOHRVMkhVZlVaRERWREJWc0o0QzhHLTJtemJMOEt2RENoWGg3V1NQMlhZYzRPYl9TTzZSTTFZV2Z0UGxXOA?oc=5
+
+### 23. Malaysia Gazette. . Tiada Pemangku Menteri Pendidikan Tinggi, Keputusan Di Tangan PM – Adam Adli Timbalan Menteri Pendidikan Tinggi, Adam Adli menegaskan bahawa sebarang keputusan mengenai pelantikan pemangku menteri terletak di tangan Perdana Menteri. Beliau turut memberi jaminan bahawa urusan Kementerian Pendidikan Tinggi (KPT) berjalan seperti biasa susulan peletakan jawatan Datuk Seri Dr Zambry Abd Kadir. Video: Aisar Amran #malaysiagazette #Pendidikan #KPT
 
 - Facebook (tier 3, ms), 2026-12-26T16:12:24+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTWZyakVGUExHQ25NbktXYkFNc2hUZlhiZ21BTFBTOFRmWEwzY0hBdW1FZDB1ekh5VllPTmdvWjVvUXplekQ1bjhaeHdRdGxoV242bVc4T2Uzb1JMWmN5Rm1vVlJrZkpjWnFGaE1qUnpvVW9SSXNfa0hxM3VPc2JLZDlOZkI5Z1hrV3hib1JnRTVaVVVyU0R3c0VNbkQ5Z3JCRWoyNzdwMWROdXZOVHluNXFHdHJzN1JnU1dfRjBJSl9xVm50Tk9Ta2hrTWRIb2FoQTV3dThXV2d2MTJ1akJJ?oc=5
 
-### 11. Keep politics out of UTeM dismissal issue, says Adam Adli
+### 24. Maszlee urges PM to intervene in dismissal of 5 Utem academics
 
-- NST Online (tier 1, en), 2026-12-26T15:07:14+08:00. Relevance 20, confidence 0.82. Utm/he link.
+- Malaysiakini (tier 2, en), 2026-12-26T15:17:00+08:00. Relevance 20, confidence 0.72. Utm/he link, new this run.
 - Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFotRUhSYjYwZl8wRVBvRXpzU1ZubEtoR21VVGtoc0ZBMkd4a05CRFRzbkJfdTF4d3Z4b3QyU3daaVNVZktScG5OcHZQeDA5UmNGeWVOV2JJc3dyNU8zV1pXXzVTcGxGOHoyd05LaHM4cUNuUkctOE1lamwyRjhneHU5R0I0dkpTeXJRaVB0eXQ3SzFzWExFSWFGQVFFVGNGeFRzcVRJUdIBrAFBVV95cUxQYnQ2UTBTZFJ4RWZSWnZic1VLRHJmNmtMam5Bd0Q1cklfVm1TWVBoX0p5a3lhb3pNdEN2cUpFVzl2UF9BQkxlek9xQ3lSdEtQRkdvMy1uNy1UXzdkZ0VTUlhGNTNwVG52QVFPLTNkNVJJOVFQWU5JVUt0Y2dkdG84TWxjTGZFVzM3ZGVyakF2ejBKRDIzNUtyeTZpanU5NHh5cVIzR3kxVll6cTJT?oc=5
+- Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3F5ZFY5SjlVNkZIRVVHSXh3Mm5KMjhNNG1qNWJQc1BKTlptR29iRzN0ZTh3b25BUlFaUGxiU0dVY1FEZjNXOTFoeDJMTjFLQi01VFYxbU03LUdremt0SmVMR3pXaEwxQnZYdllfX05KMUxHLUJqV0Zla0FkRmlKQ0VycE9ISDE0ZWpBS3REX09pNEtrRVp1V3U2enNGWTJqdUlqS3l3?oc=5
 
-### 12. Tiada pemangku tugas Menteri Pendidikan Tinggi, keputusan ditangan PM
-
-- MalaysiaGazette (tier 3, ms), 2026-12-26T12:45:57+08:00. Relevance 20, confidence 0.62. Utm/he link.
-- Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQMm1RXzZ2VTdSc1k3RFM3eC1sVVlVZU50R1ZFaWJKX3hGbGhZWnlNN1Zmc25HYU9Pb0NSLW1EaElycUJPZGdFSlpYTk9xZzhxR0xuUTRIc0Y5UmFVSVF1TDRVeDNvbjA1aTVTbUpUZFQzZDFEbVhQak9BQTh4S1RNc2tMVzFiTTRtNFZwRlU0RDZHVDAxTV9uUmc3ZHBDVzMyYkpUU2JmS25XaXZF?oc=5
-
-### 13. Jangan politikkan isu pemecatan 5 pensyarah UTeM - Adam Adli
-
-- Harian Metro (tier 2, ms), 2026-12-26T12:43:34+08:00. Relevance 20, confidence 0.77. Utm/he link.
-- Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNLVdMWXJtRXA1R3VwNklNa0VHc2h2bW44cHB5WVZNZjNQVnUwZXVYbVNsZ2NJN3R6V0FGbkxfLVljdUY2NXo2RDVlalh0bnF6YjBxNVJzRnNmcVUtU2ZBNVpKMF8xNmFoelZjQndPei1rRWdOTi00U1VnbG9LRXNTZU1nV1lkRkNUMDBZZXYwaFRhQldjY2VyX01zYVNvM1pjdkNuQllnaDRIUDhaRmpuT2l4d9IBswFBVV95cUxNLVdMWXJtRXA1R3VwNklNa0VHc2h2bW44cHB5WVZNZjNQVnUwZXVYbVNsZ2NJN3R6V0FGbkxfLVljdUY2NXo2RDVlalh0bnF6YjBxNVJzRnNmcVUtU2ZBNVpKMF8xNmFoelZjQndPei1rRWdOTi00U1VnbG9LRXNTZU1nV1lkRkNUMDBZZXYwaFRhQldjY2VyX01zYVNvM1pjdkNuQllnaDRIUDhaRmpuT2l4dw?oc=5
-- Also reported by: Newswav (https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGdhNUZmOWJlWFlWUWQyRlh3OENOTHd2Y25zcFZTaDh3bmRVSUtaOGc0N0trR0Nld0hua0dJSlNzc0ZCY0E0MVprYXhJLWpvSXdYT21zZm9iUzlFMXl0YnVkMWYtVGM0Vl84bU9BVTZhbjFZNHpJWDhCNHVvNHprVmFGbzZSR3VnOUZibDVhZw?oc=5); Malaysia Tribune (https://news.google.com/rss/articles/CBMinwFBVV95cUxOVVByUTg0YTZZWEdGNW1OX0hjV0loSkdNWm5ZQzlQMjJGYWdzYlcwQ0M0dzB3SXIzSnN2ZWtjZmtnWVV4ZWwwbHQteVVPZ3ZVd0hkQTlEVGRELUpqRmRHS1ExeEpuRGl2aC11SkhFWWtMYVNOVnVPR2FyYXFGaXJ3SHhqU09NQlZEb01jMXdvSHZ4WTVHdmx0MThJQTd1S3c?oc=5); MalaysiaGazette (https://news.google.com/rss/articles/CBMiggFBVV95cUxOM3ExdjA4Wnl5bm1oaWhhZUFXd042NzY0WDJqZE5rNkRHRjJTVDMyX3pUZUU4bHBWd1owcFRib1YtQmFTSHhzQ2dhRzdESTZGV2JRb2Zac2h2b1U4aDQwMnZYYXROZUY2eWxCS1VRM2xTdDJtb01XU0E5dTB2NXhzRWhR?oc=5)
-
-### 14. Adam Adli assures higher education reforms will continue amid ministerial uncertainty
-
-- The Vibes (tier 2, en), 2026-12-26T12:37:00+08:00. Relevance 20, confidence 0.72. Utm/he link.
-- Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOVzBvMDczYTYzT3ZhQUVqZXMxVldReEZMS0xsWjBwcXYxaGNsZGF4aGd5dG5BRWl4bmp1WmVmTWtCNnU3ZXZEZUhwLXV6bkVwbWE1bE5tMEJKVTJJc2VxVjQ3d3FIZ01MSzZLSVV2LWlDSHh5RmFITTBLclpudUk1bTNMa1ZQNTJNM3NsU2NSek8wZlZTZFItczg5MEUtOG9xa2kwdE4xX0ZqQ3VqN18xaDdjb3drQzJza05ZSkROdjNudHpYaTdyZFNvMA?oc=5
-
-### 15. Uncertainty over minister’s position not affecting operations, says Adam Adli
-
-- Free Malaysia Today (tier 2, en), 2026-12-26T12:19:00+08:00. Relevance 20, confidence 0.8. Utm/he link.
-- Signals: he_sector
-- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/uncertainty-over-minister-s-position-not-affecting-operations-says-adam-adli
-- Lead: Deputy higher education minister Adam Adli said the ministry's top management held a briefing recently to ensure all its affairs and ongoing matters continued in accordance with existing policies. AYER KEROH: The higher education ministry's operations are continuing as usual despite the uncertainty surrounding its minister's position, says deputy higher education minister Adam Adli.
-
-### 16. Higher Education Ministry operations unaffected by uncertainty over minister's position — Adam Adli
-
-- The Edge Malaysia (tier 1, en), 2026-12-26T12:05:18+08:00. Relevance 20, confidence 0.95. Utm/he link.
-- Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XZkREYXNDbE1iZ0UzYWF1WWFqY3pNTzQtM2dUdEY3dTdrZzQ1N1o5a0t4LXdfTExKNzY2R0VVWXg0NjV1bmd5WlppbmZSSXJh?oc=5
-- Also reported by: NST Online (https://news.google.com/rss/articles/CBMitwFBVV95cUxNck9tOF92a3ZlcWpvYVBUZnoySlhEdXhiMFAyZE9BenJkRDRTaHV3QWI4NWZhUlBIVllXVWxBc25sX2lfRDNDQ21IY2UwNFFTYjM1UFFpY2QyMHBRdy1ITkFZSkRucXJHQVZ2Uy0welU2Vm1WYXlmc0h5RmJLMjRxZmhSX1ZpTERmS0NNSEtMLWx2bFFIdURGaFRGWEZKX0NnMDVpSUh1UGRneHJkbG05RTFiN1lrd2c?oc=5); Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/26/higher-education-ministry-running-as-usual-despite-uncertainty-over-ministers-position-says-adam-adli/248522); Free Malaysia Today (https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR0NodUNyVHpBbGdfcHJOcXFFRldsc21ydGlXX2tPN0tHVnlRY21LZ09MVXFhMmt0MTlRUzB0eE1vQ05ZcUQ1Ml9kQjhLTjFfQjAtSU5EcUk5UHF0Rll1RGZEMXh5c1kwYlNrUkhuR3hMeC1hNEk4V2pvYUFLaUtmSnFCUGdVQ2hEUzBBSVQ1ZGt2YklQdjVVUXVCb1RvbE5SU0t6VTR5TUhiREx2V1lGZzVzYlItelBkSjZRZXZZdEZQNU51el84Y25HRnNldjdFWmJn?oc=5); KLSE Screener (https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXNlQ05xTVRpRFIxYWRndXhkdU9JcXNCdC1FLTNxZnM5bEFnV0FTd285OXc2X3F4LXR1UjBDOFFxR09mR3E2Z3BaVEowNHg4WDR3dTBGdVFiRDRBeC1lSVJKM3dCdkhIbGcyeGJLUW16bGt4OHMtQWp3SF9XWWdYSHE2VjNrSkU3djJXeGw2TVZTRWgxT2RXb3ZzOUNKN0x1MkR1Sl9lZF95cTR2V1EwMmpJc2dRNk1BejVZR2NYVnVKVGdSWGFhenhzNW1DcEEyQmNrNXNndFNnaUhWSWU0eg?oc=5); BusinessToday Malaysia (https://news.google.com/rss/articles/CBMixgFBVV95cUxNUmtHX1V1Slh6dlJ4UjhoMUM3ZFJERUhTV2lCa2lhN2luZ1QwTjI0bmNRdDV0QU1iSWNhd200N0psem5sbmxwaklIZnU3YTZiMzEtSjN1SklzcU04VldKTEpYV1BpNmVka25fYm92ckN0d2dsbHV3dXpqVTdCR1gxdWhnVGVnbFk3cnhKblBrSHAwVl8xZXdveFB6aV8ybFV2eFRhYjlVZzlvYVdhS2FkTjJZM3VvZWN6MkhSSjBKUXVNLU43eFE?oc=5)
-- Lead: Higher Education Ministry (MOHE) operations are continuing as usual despite the uncertainty surrounding the minister’s position, said Deputy Higher Education Minister Adam Adli Abd Halim. He said the ministry’s top management had held a brief briefing a few days ago to ensure that all its affairs and ongoing matters continued in accordance with existing policies.
-
-### 17. Pemecatan pensyarah UTeM: Adam arah pertemuan pengurusan universiti, pihak berkaitan
-
-- Portal Berita RTM (tier 3, ms), 2026-12-26T11:55:38+08:00. Relevance 20, confidence 0.62. Utm/he link, new this run.
-- Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOHpfTFhiMFJuWHdlck9ZN3RVNW56ZGk1VjJCbmhSZTctNzhvWnY0OTlQaVNnbmtKR1RCTkhGUi1ieUxmYkpfWTY5dFRkd2FKRlViTGdBbHNuSHVzMXhsYlg2RVpXWGhPTWpaM21HcXVoMHY0a253VmlJaFdWYUNLdV9HR3F1RU1IdDBGNFhkN1dvVFlNSUd0MkdBa1UyVmtYVm1FdDZoN0F1bXZxU0VyMFdIRkxjLTBIUUJoNEhSSmMxVmFIWHZXbDNCSTdoMlJlajV6VjBOeDlsUnVLSlVyVjg1RTB3TUhsSFo4djZmbw?oc=5
-
-### 18. KPT tidak mahu Isu UTeM dipolitikkan, semua pihak akan dipanggil beri penjelasan
-
-- MalaysiaGazette (tier 3, ms), 2026-12-26T11:12:31+08:00. Relevance 20, confidence 0.62. Utm/he link.
-- Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVlFwVzhlaEtwSllJSXRzamV2LVVmV29Pd2ItbHYwSzN4RG9jbVM2aUw4NXpsU0RONWU0OW92V1Nna0dqWEVic3QzTHV0V1RobThlSWRoNUlfUlB5X2ZTbGtkWktDa0w0dVZCMUdFTk5TSWtzVnQxS3laTElGTkdHejUyUkZlWDlncTYtdkFjek1iUl95cFR6dlZ6VG9zM1lsTWxJVTFQNlQ0TlVyeDVHanNrYWRlTHZtODY4?oc=5
-
-### 19. Urusan KPT beroperasi seperti biasa – Adam Adli
-
-- MalaysiaGazette (tier 3, ms), 2026-12-26T10:56:35+08:00. Relevance 20, confidence 0.67. Utm/he link.
-- Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWJrT0JlY0VDQlg4WkZRMkNwdFliemxPLVRwSkd1UkY2MXB4dEpMSFpTdE11a3MtWkVFdlFwTGlHekY5LTYtcE5pMmNCOTJLU1MxcTIxRENIOEdGRDNyUGRHRldRemlsaGNMdE5ZVUpreUNOZmFnamI0dTBhOGJxM3lBRzd5bnlRX0o0T1d3?oc=5
-- Also reported by: Saluran 122 (https://news.google.com/rss/articles/CBMiigFBVV95cUxNdm5tUWxNTmVTazd5UlFDRVlVRkxiYXpkWVdFSUE0RW41R3BMSFZ0a2NUMHRoeDVhRVgxUF95elVsTVpRZ0lxUkxsaGg4WFVNYmdGN2szb21zLVp3OUJtMklNTVRUQ0RidTFjclJURkwtWHV6U2NOdElidE9XaER4OGFSRjQtZXdCVkE?oc=5)
-
-### 20. Isu kepimpinan tidak jejas pentadbiran KPT
-
-- Portal Berita RTM (tier 3, ms), 2026-12-26T10:49:11+08:00. Relevance 20, confidence 0.62. Utm/he link.
-- Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQbFkybEJjZm96cUUtT0l0aTg0dGZZSWR5ajdMM0R6b0c5MkVDZXFPX3dYdUE0S1lWSjJrblJhZ1ZsdDE2V2NpcUdzdUpNdTZSZXlJRFNST3NYOUI1cnFxd2U1VFV4TGZraXNNdFBXRGZOb1FPTjgzVmFyN2dlM3RqLXNJOVljNy1MVzhHRXRPLUxPeWg5NlgxUVVkWXlTOFJnYVdLR04tY0M3MWE0OGxDRUlEQkVuUlJCb1E?oc=5
-
-### 21. Police seek public’s help to locate man reported missing in Sungai Bakap
+### 25. Police seek public’s help to locate man reported missing in Sungai Bakap
 
 - Malay Mail (tier 2, en), 2026-12-26T19:28:00+08:00. Relevance 27, confidence 0.8.
 - Signals: sensitivity, safety_death
 - Link: https://www.malaymail.com/news/malaysia/2026/12/26/police-seek-publics-help-to-locate-man-reported-missing-in-sungai-bakap/248577
 - Lead: Police are searching for a local man who was reported missing after leaving his home in Sungai Bakap here on Dec 19. Seberang Perai Selatan district police chief Supt Jay January Siowou said the man was identified as Mohamad Noor Hafis Zamzuri, 27, of Malay ethnicity.
 
-### 22. King, Queen Extend Condolences To Family Of Private Muammar Thaqif
+### 26. Army private who fell into Johor river during military exercise laid to rest in Kelantan with full honours
 
-- Bernama (tier 1, en), 2026-12-27T00:20:14+08:00. Relevance 25, confidence 0.9. Time assumed.
+- Malay Mail (tier 2, en), 2026-12-27T15:00:00+08:00. Relevance 25, confidence 0.8. New this run.
+- Signals: campus_geo, safety_death
+- Link: https://www.malaymail.com/news/malaysia/2026/12/27/army-private-who-fell-into-johor-river-during-military-exercise-laid-to-rest-in-kelantan-with-full-honours/248643
+- Lead: The remains of Army private Muammar Thaqif Mohd Zawawi, 19, who was found drowned yesterday, were laid to rest at the Pulau Bunut Muslim Cemetery near Kubang Kerian here today. The remains arrived at the cemetery at 12.50 pm from Johor and were laid to rest 40 minutes later, in the presence of nearly 100 family members, relatives and friends.
+
+### 27. King, Queen Extend Condolences To Family Of Private Muammar Thaqif
+
+- Bernama (tier 1, en), 2026-12-27T00:20:14+08:00. Relevance 25, confidence 0.95. Time assumed.
 - Signals: campus_geo, safety_death
 - Link: http://www.bernama.com/en/news.php?id=2652204
+- Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/27/king-queen-send-condolences-to-family-of-soldier-found-dead-in-sungai-sedili/248589)
 - Lead: KUALA LUMPUR, Dec 26 (Bernama) -- His Majesty, Sultan Ibrahim, King of Malaysia and Her Majestiy, Raja Zarith Sofiah, Queen of Malaysia, extended their condolences to the family of Private Muammar Thaqif Mohd Zawawi, whose body was found today after he was reported missing in Sungai Sedili, Kota Tinggi, Johor, yesterday.
 
-### 23. Body of soldier who fell into Johor river recovered
+### 28. FT003 At Mersing Closed In Both Directions Due To Flooding
 
-- Free Malaysia Today (tier 2, en), 2026-12-26T13:38:00+08:00. Relevance 25, confidence 0.8.
-- Signals: campus_geo, safety_death
-- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/body-of-soldier-who-fell-into-johor-river-recovered
-- Lead: Police said the soldier had drowned and his body was found about 300m from where he was reported to have fallen into the river. KOTA TINGGI: The body of a 19-year-old soldier who fell into Sungai Sedili in Tanjung Sedili here during a military exercise yesterday was found this morning.
+- Bernama (tier 1, en), 2026-12-27T15:09:23+08:00. Relevance 24, confidence 0.95. New this run, time assumed.
+- Signals: env_health, ops
+- Link: http://www.bernama.com/en/news.php?id=2652310
+- Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/27/floods-shut-both-directions-of-ft003-at-lembah-tenusu-jemaluang-mersing/248628)
+- Lead: Ã¢ÂÂMERSING, Dec 27 (Bernama) -- Both directions of Federal Route FT003 at Lembah Tenusu Jemaluang here have been temporarily closed to all traffic due to flooding today.
 
-### 24. Baby among 10 rescued after currents cause bridge collapse in Terengganu
+### 29. Filipina perlu hormati kedaulatan Malaysia, kedudukan Sabah - Mapim
+
+- Sinar Harian (tier 1, ms), 2026-12-27T12:33:00+08:00. Relevance 24, confidence 0.9. New this run.
+- Signals: sensitivity, integrity
+- Link: https://www.sinarharian.com.my/article/810146/berita/nasional/filipina-perlu-hormati-kedaulatan-malaysia-kedudukan-sabah---mapim
+- Lead: [DIKEMAS KINI] Kerajaan Filipina digesa menghormati kedaulatan dan integriti wilayah Malaysia, termasuk Sabah sebagai sebahagian daripada Persekutuan Malaysia serta mengelak daripada menjadikan tuntutan wilayah sebagai instrumen tekanan politik.Presiden Majlis Perundingan Pertubuhan Islam Malaysia (Mapim), Mohd Azmi Abdul Hamid berkata, sebarang tuntutan baharu terhadap Sabah mesti ditangani secara bertanggungjawab…
+
+### 30. Baby among 10 rescued after currents cause bridge collapse in Terengganu
 
 - Free Malaysia Today (tier 2, en), 2026-12-26T23:25:45+08:00. Relevance 24, confidence 0.8.
 - Signals: env_health, ops
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/baby-among-10-rescued-after-currents-cause-bridge-collapse-in-terengganu
 - Lead: A firefighter rescuing a child after a bridge at Kampung Bukit Harimau Menangis in Chukai collapsed in strong flood currents today. (Terengganu JBPM pic) PETALING JAYA: Ten people from three families escaped unhurt after being trapped when a bridge over a river at Kampung Bukit Harimau Menangis near Chukai, Terengganu, collapsed in strong currents during floods today.
 
-### 25. Hamas Confirms Senior Member Killed In Israeli Airstrike On Gaza
+### 31. Hamas Confirms Senior Member Killed In Israeli Airstrike On Gaza
 
-- Bernama (tier 1, en), 2026-12-27T08:42:31+08:00. Relevance 23, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-27T08:42:31+08:00. Relevance 23, confidence 0.9. Time assumed.
 - Signals: safety_death, intl
 - Link: http://www.bernama.com/en/news.php?id=2652230
 - Lead: ISTANBUL, Dec 27 (Bernama-Anadolu) -- The Palestinian group Hamas confirmed Saturday that Shakeeb Baher al-Aweiwi, a member of its West Bank leadership office and a former prisoner, was killed in an Israeli airstrike on Gaza City, Anadolu Ajansi reported.
 
-### 26. Technical Glitch Resolved, CIQ-BSI Operations Back To Normal
+### 32. After meeting king, Zahid says he’ll return as DPM
+
+- Free Malaysia Today (tier 2, en), 2026-12-27T13:06:00+08:00. Relevance 22, confidence 0.8. New this run.
+- Signals: campus_geo, policy
+- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm
+- Lead: Yang di-Pertuan Agong Sultan Ibrahim with Umno president Ahmad Zahid Hamidi today at Istana Pasir Pelangi in Johor Bahru. (Facebook pic) PETALING JAYA: Umno president Ahmad Zahid Hamidi says he will resume his duties as deputy prime minister along with other Umno ministers in the Cabinet, after meeting Yang di-Pertuan Agong Sultan Ibrahim today.
+
+### 33. Technical Glitch Resolved, CIQ-BSI Operations Back To Normal
 
 - Bernama (tier 1, en), 2026-12-26T17:52:02+08:00. Relevance 18, confidence 0.9. Time assumed.
 - Signals: campus_geo, intl
 - Link: http://www.bernama.com/en/news.php?id=2652125
 - Lead: JOHOR BAHRU, Dec 26 (Bernama) -- The disruption to the automated gate (e-gate) system at the Sultan Iskandar Building (BSI) Customs, Immigration and Quarantine (CIQ) Complex, here, which was reported…
 
-### 27. Technical glitch affecting thousands at JB CIQ complex resolved after 2 hours
+### 34. Technical glitch affecting thousands at JB CIQ complex resolved after 2 hours
 
 - Free Malaysia Today (tier 2, en), 2026-12-26T16:39:00+08:00. Relevance 18, confidence 0.8.
 - Signals: campus_geo, intl
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/technical-glitch-affecting-thousands-at-jb-ciq-complex-resolved-after-2-hours
 - Lead: Travellers were stuck for nearly two hours after the automated gate system at the customs, immigration and quarantine complex in Johor Bahru experienced a disruption.
 
-### 28. Immigration system breakdown sparks holiday travel chaos at Johor Bahru checkpoints
+### 35. Mayat ditemukan hanya separuh badan dipercayai dibaham buaya
 
-- Malay Mail (tier 2, en), 2026-12-26T14:13:00+08:00. Relevance 18, confidence 0.8.
-- Signals: campus_geo, intl
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/immigration-system-breakdown-sparks-holiday-travel-chaos-at-johor-bahru-checkpoints/248547
-- Lead: Johor’s two land border checkpoints were hit by long queues after the immigration automated gate (e-gate) and clearance system had malfunctioned nationwide, forcing manual clearance by authorities.
+- Sinar Harian (tier 1, ms), 2026-12-27T14:59:00+08:00. Relevance 15, confidence 0.9. New this run.
+- Signals: safety_death
+- Link: https://www.sinarharian.com.my/article/810166/berita/semasa/mayat-ditemukan-hanya-separuh-badan-dipercayai-dibaham-buaya
+- Lead: Mayat seorang lelaki ditemukan dalam keadaan tidak sempurna dipercayai akibat dibaham buaya di Sungai Lasun di sini pada Ahad.Mangsa, Amir Dosa, 45, yang dilaporkan hilang sejak Khamis lalu ditemukan…
 
-### 29. NGO demands independent health checks on elephants in Japan zoo
+### 36. BN perlu bersiap sedia elak 'serangan hendap' PRU - Saarani
 
-- Free Malaysia Today (tier 2, en), 2026-12-26T11:37:22+08:00. Relevance 16, confidence 0.8.
-- Signals: intl, funding
-- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/ngo-demands-independent-health-checks-on-elephants-in-japan-zoo
-- Lead: Peka believes there was a lack of due diligence on Malaysia's side when the elephants were transferred from Taiping Zoo to Tennoji Zoo under a 25-year agreement.
+- Sinar Harian (tier 1, ms), 2026-12-27T14:47:00+08:00. Relevance 15, confidence 0.9. New this run.
+- Signals: safety_death
+- Link: https://www.sinarharian.com.my/article/810163/berita/politik/bn-perlu-bersiap-sedia-elak-serangan-hendap-pru---saarani
+- Lead: Semua parti komponen termasuk rakan-rakan dalam Barisan Nasional (BN) perlu bersiap siaga menghadapi kemungkinan pilihan raya diadakan pada bila-bila masa bagi mengelakkan parti itu berdepan serangan…
 
-### 30. At Least 20 Killed In Stampede At Christmas Gathering In Northeastern Nigeria
+### 37. Malaysia perlu perkukuh kesiapsiagaan, kesedaran keselamatan siber - Lam Thye
+
+- Sinar Harian (tier 1, ms), 2026-12-27T12:02:00+08:00. Relevance 15, confidence 0.9. New this run.
+- Signals: cyber
+- Link: https://www.sinarharian.com.my/article/810142/berita/nasional/malaysia-perlu-perkukuh-kesiapsiagaan-kesedaran-keselamatan-siber---lam-thye
+- Lead: Keputusan Malaysia untuk menaikkan Tahap Ancaman Keselamatan Siber Negara daripada Sederhana kepada Waspada berkuat kuasa 24 Disember perlu dijadikan peringatan yang tepat pada masanya kepada sektor…
+
+### 38. Remaja maut rempuh kereta selepas dipercayai langgar lampu merah
+
+- Sinar Harian (tier 1, ms), 2026-12-27T11:48:00+08:00. Relevance 15, confidence 0.9. New this run.
+- Signals: safety_death
+- Link: https://www.sinarharian.com.my/article/810141/berita/semasa/remaja-maut-rempuh-kereta-selepas-dipercayai-langgar-lampu-merah
+- Lead: Seorang remaja lelaki maut selepas motosikal ditunggangnya dipercayai melanggar lampu isyarat merah sebelum merempuh sebuah kereta di persimpangan lampu isyarat Telok Datok di sini pada Ahad.Ketua…
+
+### 39. NGO calls for police action after dog’s leg allegedly severed
+
+- Free Malaysia Today (tier 2, en), 2026-12-27T11:19:38+08:00. Relevance 15, confidence 0.8. New this run.
+- Signals: safety_death
+- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/ngo-calls-for-police-action-after-dog-s-leg-allegedly-severed
+- Lead: A nearby CCTV camera captured a man hitting the stray dog with an unidentified object before it was taken to a vet and pronounced dead.
+
+### 40. Man killed after motorcycle and Perodua Myvi collide in Terengganu
+
+- Malay Mail (tier 2, en), 2026-12-27T09:22:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Signals: safety_death
+- Link: https://www.malaymail.com/news/malaysia/2026/12/27/man-killed-after-motorcycle-and-perodua-myvi-collide-in-terengganu/248594
+- Lead: A 66-year-old senior citizen died after the motorcycle he was riding was struck by a car in an accident at Kampung Padang Landak, Jalan Kota Bharu-Kuala Terengganu, here, at noon yesterday.
+
+### 41. Toddler dies after being found unconscious in drain near Bagan Serai home
+
+- Malay Mail (tier 2, en), 2026-12-27T08:51:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Signals: safety_death
+- Link: https://www.malaymail.com/news/malaysia/2026/12/27/toddler-dies-after-being-found-unconscious-in-drain-near-bagan-serai-home/248586
+- Lead: A young girl died after being found unconscious in a drain near the Taman Pongsu Mawar housing area, Alor Pongsu near Bagan Serai yesterday.
+
+### 42. At Least 20 Killed In Stampede At Christmas Gathering In Northeastern Nigeria
 
 - Bernama (tier 1, en), 2026-12-27T00:20:14+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2652214
 - Lead: LAGOS (Nigeria), Dec 26 (Bernama-Anadolu) -- At least 20 people were killed and several others injured in a stampede during an annual Christmas gathering at the Bauchi State Government House in…
 
-### 31. Banks Face Surge In Cyberattacks Powered By Artificial Intelligence: Report
+### 43. Banks Face Surge In Cyberattacks Powered By Artificial Intelligence: Report
 
 - Bernama (tier 1, en), 2026-12-27T00:20:14+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2652187
 - Lead: HAMILTON (Canada), Dec 26 (Bernama-Anadolu) -- Banks and other financial institutions are facing an escalating wave of cyberattacks assisted by artificial intelligence (AI), raising concerns about…
 
-### 32. 14 Malaysians stranded in Kashmir after heavy snowfall grounds flights
+### 44. 14 Malaysians stranded in Kashmir after heavy snowfall grounds flights
 
 - Free Malaysia Today (tier 2, en), 2026-12-27T00:15:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/14-malaysians-stranded-in-kashmir-after-heavy-snowfall-grounds-flights
 - Lead: AFP previously reported that at least seven people had died in two separate incidents linked to heavy snowfall in Kashmir.
 
-### 33. Toddler found unconscious in drain pronounced dead at health clinic
+### 45. Toddler found unconscious in drain pronounced dead at health clinic
 
 - Free Malaysia Today (tier 2, en), 2026-12-26T23:43:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/toddler-found-unconscious-in-drain-pronounced-dead-at-health-clinic
 - Lead: Kerian police chief Jafri Zain advised parents and guardians to keep a close eye on young children’s activities.
 
-### 34. Kanak-kanak perempuan maut selepas ditemukan tidak sedarkan diri dalam longkang
+### 46. Kanak-kanak perempuan maut selepas ditemukan tidak sedarkan diri dalam longkang
 
 - Sinar Harian (tier 1, ms), 2026-12-26T23:07:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810104/berita/semasa/kanak-kanak-perempuan-maut-selepas-ditemukan-tidak-sedarkan-diri-dalam-longkang
 - Lead: Seorang kanak-kanak perempuan berusia setahun lapan bulan, yang ditemukan dalam keadaan tidak sedarkan diri di sebuah longkang berhampiran kawasan perumahan Taman Pongsu Mawar, Alor Pongsu dekat…
 
-### 35. Warga emas maut motosikal dirempuh kereta
+### 47. Warga emas maut motosikal dirempuh kereta
 
 - Sinar Harian (tier 1, ms), 2026-12-26T21:05:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810098/berita/semasa/warga-emas-maut-motosikal-dirempuh-kereta
 - Lead: Seorang lelaki warga emas maut selepas motosikal yang ditungganginya dirempuh sebuah kereta dalam kemalangan di Kampung Padang Landak, Jalan Kota Bharu-Kuala Terengganu, di sini hari ini.Dalam…
 
-### 36. 2 killed in crash involving driving school car in Kuala Selangor
+### 48. 2 killed in crash involving driving school car in Kuala Selangor
 
 - Free Malaysia Today (tier 2, en), 2026-12-26T20:49:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/2-killed-in-crash-involving-driving-school-car-in-kuala-selangor
 - Lead: The overturned Perodua Axia at Sunsuria Ixora Eco Park in Kuala Selangor today.
 
-### 37. Cyberattackers Are Logging In, Not Breaking In
+### 49. Cyberattackers Are Logging In, Not Breaking In
 
 - Bernama (tier 1, en), 2026-12-26T17:52:02+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2652129
 - Lead: KUALA LUMPUR, Dec 26 (Bernama) -- As Malaysia ramps up its cyber defences against more sophisticated attacks, organisations face a challenge that is increasingly difficult to spot: intruders entering…
 
-### 38. Body of man reported missing found floating in Klang lake
+### 50. Body of man reported missing found floating in Klang lake
 
 - Free Malaysia Today (tier 2, en), 2026-12-26T17:10:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/body-of-man-reported-missing-found-floating-in-klang-lake
 - Lead: Klang Utara deputy police chief Rahimi Zainol said a member of the public spotted the body floating in the lake in Klang at about 7.50am.
 
-### 39. Mayat lelaki warga emas ditemukan terapung di tasik
+### 51. Mayat lelaki warga emas ditemukan terapung di tasik
 
 - Sinar Harian (tier 1, ms), 2026-12-26T16:57:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810083/berita/semasa/mayat-lelaki-warga-emas-ditemukan-terapung-di-tasik
 - Lead: Mayat lelaki warga emas ditemukan terapung di sebuah tasik di Bandar Bukit Raja, Klang semalam.Timbalan Ketua Polis Daerah Klang Utara, Superintenden Mohd Rahimi Zainol berkata, hasil siasatan awal…
 
-### 40. Missing man in his 60s found dead in Klang lake two days after he was last seen
+### 52. Missing man in his 60s found dead in Klang lake two days after he was last seen
 
 - Malay Mail (tier 2, en), 2026-12-26T16:48:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.malaymail.com/news/malaysia/2026/12/26/missing-man-in-his-60s-found-dead-in-klang-lake-two-days-after-he-was-last-seen/248564
 - Lead: The body of a man, believed to be in his 60s, was found floating in a lake in Bandar Bukit Raja, Klang, yesterday.
 
-### 41. Army to convene Board of Inquiry into soldier’s death in Kota Tinggi
+### 53. Army to convene Board of Inquiry into soldier’s death in Kota Tinggi
 
 - Malay Mail (tier 2, en), 2026-12-26T15:11:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.malaymail.com/news/malaysia/2026/12/26/army-to-convene-board-of-inquiry-into-soldiers-death-in-kota-tinggi/248554
 - Lead: The Malaysian Army (TDM) will convene a special Board of Inquiry (BOI) to investigate the incident that claimed the life of a young soldier in Sungai Sedili, Tanjung Sedili here yesterday.
 
-### 42. Kematian Prebet Muammar Thaqif, TDM tubuh lembaga siasatan
+### 54. Ministers Must Go To The Ground, Not Just Sit In Offices - Abang Johari
 
-- Sinar Harian (tier 1, ms), 2026-12-26T14:19:00+08:00. Relevance 15, confidence 0.9.
-- Signals: safety_death
-- Link: https://www.sinarharian.com.my/article/810069/berita/semasa/kematian-prebet-muammar-thaqif-tdm-tubuh-lembaga-siasatan
-- Lead: Tentera Darat Malaysia (TDM) akan menubuhkan sebuah Lembaga Siasatan bagi mengenal pasti punca kejadian yang mengorbankan seorang anggota tentera selepas ditemukan meninggal dunia di Sungai Sedili,…
-
-### 43. Higher cyber threat alert doesn’t mean Malaysia’s financial system is paralysed, says cyber security group
-
-- Malay Mail (tier 2, en), 2026-12-26T13:21:00+08:00. Relevance 15, confidence 0.8.
-- Signals: cyber
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/higher-cyber-threat-alert-doesnt-mean-malaysias-financial-system-is-paralysed-says-cyber-security-group/248542
-- Lead: The nation’s cyber resilience is not solely the responsibility of government agencies and financial institutions.
-
-### 44. Body of missing soldier, 19, found in Sungai Sedili on second day of search in Kota Tinggi
-
-- Malay Mail (tier 2, en), 2026-12-26T12:35:00+08:00. Relevance 15, confidence 0.8.
-- Signals: safety_death
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/body-of-missing-soldier-19-found-in-sungai-sedili-on-second-day-of-search-in-kota-tinggi/248529
-- Lead: The body of a Malaysian Army soldier who was reported to have fallen into Sungai Sedili near here yesterday was recovered this morning.
-
-### 45. Anggota tentera hilang di laut ketika latihan ditemukan lemas
-
-- Sinar Harian (tier 1, ms), 2026-12-26T12:31:00+08:00. Relevance 15, confidence 0.9. Developing.
-- Signals: safety_death
-- Link: https://www.sinarharian.com.my/article/810057/berita/semasa/anggota-tentera-hilang-di-laut-ketika-latihan-ditemukan-lemas
-- Lead: Anggota Tentera Darat Malaysia (TDM) yang dilaporkan hilang ketika menjalani latihan di kawasan perairan Sedili ditemukan lemas pada hari kedua operasi mencari dan menyelamat (SAR), pagi Sabtu.Mayat…
-
-### 46. Ketahanan siber negara bermula dengan kematangan masyarakat, elak panik - MCCO
-
-- Sinar Harian (tier 1, ms), 2026-12-26T12:29:00+08:00. Relevance 15, confidence 0.9.
-- Signals: cyber
-- Link: https://www.sinarharian.com.my/article/810056/berita/semasa/ketahanan-siber-negara-bermula-dengan-kematangan-masyarakat-elak-panik---mcco
-- Lead: Ketahanan siber negara bukan sekadar tanggungjawab agensi kerajaan dan institusi kewangan, sebaliknya bermula dengan kematangan masyarakat dalam membezakan antara amaran kesiapsiagaan dengan…
-
-### 47. Bekas ADUN Rim, Ghazale Muhamad meninggal dunia selepas solat Subuh
-
-- Sinar Harian (tier 1, ms), 2026-12-26T11:24:00+08:00. Relevance 15, confidence 0.9.
-- Signals: safety_death
-- Link: https://www.sinarharian.com.my/article/810051/berita/semasa/bekas-adun-rim-ghazale-muhamad-meninggal-dunia
-- Lead: Bekas Ahli Dewan Undangan Negeri (ADUN) Rim yang juga bekas Timbalan Speaker Dewan Undangan Negeri (DUN) Melaka Datuk Ghazale Muhamad meninggal dunia selepas menunaikan solat Subuh pada Sabtu.Perkara…
-
-### 48. Ex-Rim rep Ghazale dies
-
-- Free Malaysia Today (tier 2, en), 2026-12-26T11:20:37+08:00. Relevance 15, confidence 0.8.
-- Signals: safety_death
-- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/ex-rim-rep-ghazale-dies
-- Lead: Ghazale Muhamad was elected the Serkam assemblyman in the 12th general election (GE12) before contesting the Rim seat in GE13 and GE14.
-
-### 49. Former Melaka deputy speaker Datuk Ghazale Muhamad dies after Subuh prayers
-
-- Malay Mail (tier 2, en), 2026-12-26T11:15:00+08:00. Relevance 15, confidence 0.8.
-- Signals: safety_death
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/former-melaka-deputy-speaker-datuk-ghazale-muhamad-dies-after-subuh-prayers/248514
-- Lead: Former Rim assemblyman and former Melaka State Legislative Assembly Deputy Speaker Datuk Ghazale Muhamad died this morning after performing the Subuh prayers.
-
-### 50. Adik temui abang meninggal dunia sudah tiga hari dalam bilik
-
-- Sinar Harian (tier 1, ms), 2026-12-26T10:11:00+08:00. Relevance 15, confidence 0.9.
-- Signals: safety_death
-- Link: https://www.sinarharian.com.my/article/810045/berita/semasa/adik-temui-abang-meninggal-dunia-sudah-tiga-hari-dalam-bilik
-- Lead: Seorang lelaki berusia 44 tahun ditemui meninggal dunia di rumahnya di Kupang di sini dipercayai sudah tiga hari menghembuskan nafas terakhir.Mayat mangsa ditemui adik lelakinya pada Jumaat yang baru…
-
-### 51. Penang Island City Council plans to use AI for early warnings of landslides, sinkholes
-
-- Malay Mail (tier 2, en), 2026-12-27T07:00:00+08:00. Relevance 12, confidence 0.8. New this run.
-- Signals: env_health
-- Link: https://www.malaymail.com/news/malaysia/2026/12/27/penang-island-city-council-plans-to-use-ai-for-early-warnings-of-landslides-sinkholes/248119
-- Lead: The Penang Island City Council (MBPP) is planning to use artificial intelligence (AI) to potentially provide early warnings of landslides and sinkholes on the island.
-
-### 52. Amaran hujan berterusan di Mersing, Kota Tinggi | Sinar Harian
-
-- Sinar Harian (tier 1, ms), 2026-12-26T20:46:00+08:00. Relevance 12, confidence 0.87.
-- Signals: env_health
-- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxPbU4ybG5lRFlZM1VQaURiNGlFZDY3aXhqdzVOUWlRSF9va3RSWDBmRThqMkJQaEExdkw1b2dvd2ZZbGJWVzNvZFhTSXRpOVQ2cllNS1N1cExJSFVFb3VOMkdZb3JVLW94a3pXUzFWT25tRHdab3dvTTZrVjkzNHBEa0RDWmFEaXFkV2Ewa2s4MExlWnNFRDZ5N3h5V2daZlBkZXZhV2RkY9IBXEFVX3lxTE9oTnVqSmxDUU9KNzFtdjRBcU9KZmlmLU5DMHJGZFMxT05NYS1SZEw1UTI2c2pyaW1ySVlvOV91U1ZHSUZLb09HeXhQVFFBY1FDOHo5aGtrSmk3SWI0?oc=5
-- Also reported by: Kosmo Online (https://news.google.com/rss/articles/CBMingFBVV95cUxOSkxiX1JLYnUzaVBLbWhDaDAzNERENWpRZlM0bnNqY19VZkRrYlN4dy1mQTZrOUVvczIwc1o0S3N4bHA3MDRJSEtyN2R2OHNPNFJPQ1BfdHdLMmNvSjJCa3NIa1c4bnp1V2tZNlg2Vlc2NWxMSVhiRW0zaGhpbG1xZFRPTWJGSG5UTTI2cktFWFJmQUNfUjhFQlRTcC1lQQ?oc=5)
-
-### 53. PKR’s Hassan Karim appeals to Zahid as an old friend: Abide by King’s decree, retract BN resignations
-
-- Malay Mail (tier 2, en), 2026-12-26T20:37:00+08:00. Relevance 12, confidence 0.8.
+- Bernama (tier 1, en), 2026-12-27T15:09:23+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
 - Signals: policy
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/pkrs-hassan-karim-appeals-to-zahid-as-an-old-friend-abide-by-kings-decree-retract-bn-resignations/248583
-- Lead: PKR activist Hassan Abdul Karim reached out to Barisan Nasional (BN) chairman and Umno president Datuk Seri Ahmad Zahid Hamidi, appealing for him to show magnanimity by heeding the decree of His…
+- Link: http://www.bernama.com/en/news.php?id=2652314
+- Lead: KUCHING, Dec 27 (Bernama) -- Being a minister is no excuse to stay in the office, said Premier Tan Sri Abang Johari Tun Openg, stressing that every representative entrusted with a place in Sarawak's…
 
-### 54. Heeding Agong’s decree, Arthur Kurup says ready to continue serving in Cabinet
+### 55. Keep A Close Eye On Children During Floods, APM Advises
 
-- Malay Mail (tier 2, en), 2026-12-26T18:51:00+08:00. Relevance 12, confidence 0.8.
+- Bernama (tier 1, en), 2026-12-27T15:09:23+08:00. Relevance 12, confidence 0.95. New this run, time assumed.
+- Signals: env_health
+- Link: http://www.bernama.com/en/news.php?id=2652308
+- Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/27/keep-a-close-eye-kuantan-civil-defence-force-urges-parents-to-stop-children-from-playing-or-wading-in-floodwaters/248629)
+- Lead: KUANTAN, Dec 27 (Bernama) -- Adults have been advised to keep a close eye on children and stop them from playing or wading in floodwaters.
+
+### 56. Floods: ECRL Services Unaffected, Passengers Urged To Use Alternative Stations
+
+- Bernama (tier 1, en), 2026-12-27T15:09:23+08:00. Relevance 12, confidence 0.95. New this run, time assumed.
+- Signals: env_health
+- Link: http://www.bernama.com/en/news.php?id=2652306
+- Also reported by: Free Malaysia Today (https://www.freemalaysiatoday.com/category/nation/2026/12/27/ecrl-services-operating-as-usual-amid-east-coast-floods); Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/27/ecrl-services-normal-despite-flooding-near-cherating-station-passengers-told-to-use-kotasas-or-chukai/248630)
+- Lead: KUANTAN, Dec 27 (Bernama) -- East Coast Rail Link (ECRL) train services are operating as usual despite flooding affecting the access road to the Cherating ECRL station here.
+
+### 57. UMNO ‘U-turn’: Bukti isu DAP hanya alasan untuk jawatan – Armada
+
+- Sinar Harian (tier 1, ms), 2026-12-27T15:04:00+08:00. Relevance 12, confidence 0.9. New this run.
 - Signals: policy
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/heeding-agongs-decree-arthur-kurup-says-ready-to-continue-serving-in-cabinet/248575
-- Lead: Natural Resources and Environmental Sustainability Minister Datuk Seri Arthur Joseph Kurup has formally told Prime Minister Datuk Seri Anwar Ibrahim that he is willing to remain in the federal…
+- Link: https://www.sinarharian.com.my/article/810165/berita/politik/umno-u-turn-bukti-isu-dap-hanya-alasan-untuk-jawatan-ndash-armada
+- Lead: Pengumuman bahawa menteri dan timbalan menteri Barisan Nasional (BN) akan kembali bertugas dalam kerajaan Persekutuan didakwa membuktikan isu DAP hanya dijadikan alasan oleh UMNO untuk menutup…
 
-### 55. Banjir: 280 penduduk terjejas berlindung di 13 PPS di tiga negeri
+### 58. Agong titah Ahmad Zahid, pemimpin BN teruskan tugas dalam Kabinet
 
-- Portal Berita RTM (tier 3, ms), 2026-12-26T18:33:41+08:00. Relevance 12, confidence 0.62.
-- Signals: env_health
-- Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY05weHM4SXlOdzBlb1ZMRV9aWWpvcTE3U1d1MmpBa0RNV1hKekR4dDdLNzRmNGMtRXpFclBHNHZsZ3RRM2JyVTFwVzF1ZHA1VGRQOVlLT0F4REVoZndTMWotb1FWX3BjOXpFZmg1NlBycGtzbENJWWU1UUR0Vjk5OThyQ0pET1dnbDNubXg1eGNhYUt3VENOdVpGaldPX2FBSGFINjkzekFCQWpVdWVWa3d1MHJJQVEyRktqLTNGVkZQSndZXzB5TkRkbF9wbnZYU3BLdFRVMA?oc=5
-
-### 56. Kuala Krai villages begin flooding, residents warned to stay alert
-
-- Malay Mail (tier 2, en), 2026-12-26T18:26:00+08:00. Relevance 12, confidence 0.8.
-- Signals: env_health
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/kuala-krai-villages-begin-flooding-residents-warned-to-stay-alert/248573
-- Lead: More than five villages in low-lying areas, including Kampung Chenulang, Kampung Bedal and Kuala Pertang here, began to flood from 4 pm today after heavy rain.
-
-### 57. Kuantan flood evacuee numbers more than triple to 142
-
-- Malay Mail (tier 2, en), 2026-12-26T18:26:00+08:00. Relevance 12, confidence 0.8.
-- Signals: env_health
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/kuantan-flood-evacuee-numbers-more-than-triple-to-142/248572
-- Lead: The number of flood evacuees in the district has increased, with 142 people, from 43 families, housed at three temporary relief centres (PPS) as of 5pm today, compared with 42 people, from 11…
-
-### 58. Surat terbuka Hassan kepada Zahid: Tarik balik peletakan jawatan, patuhi titah Agong
-
-- Sinar Harian (tier 1, ms), 2026-12-26T18:11:00+08:00. Relevance 12, confidence 0.9.
+- Utusan Malaysia (tier 1, ms), 2026-12-27T13:16:00+08:00. Relevance 12, confidence 0.82. New this run.
 - Signals: policy
-- Link: https://www.sinarharian.com.my/article/810088/berita/politik/surat-terbuka-hassan-kepada-zahid-tarik-balik-peletakan-jawatan-patuhi-titah-agong
-- Lead: Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi diminta menarik balik keputusan peletakan jawatan anggota parti yang menganggotai Kabinet dan kembali menjalankan tugas dalam Kerajaan Perpaduan…
+- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQemtQdFhKQ3p4VlZndnlNMlN4YmdkQ05RaGFVb3dzbjlGNjBBNF9ESTlhV0I0WjVxbndWR29Nb0tVVExaN0JvSEZZbGV1bUo1NE1jZHpCTFFRaVFTMEx2a1d3TEdwTDRwNXQwdTRFdmhIWmphQW9jUG42Zjd6cHZ4cFZMejJxdldaZVhETWtjMkgxYVhMS2t0Tlo0TkR5YnFIc0t3dkFFek9Eamd0?oc=5
 
-### 59. Kota Kinabalu Air Quality Very Unhealthy, API At 235
+### 59. Fatimah, Lee Kim Shin dropped from Sarawak Cabinet in reshuffle, to serve as advisers
 
-- Bernama (tier 1, en), 2026-12-26T17:52:02+08:00. Relevance 12, confidence 0.95. Time assumed.
-- Signals: env_health
-- Link: http://www.bernama.com/en/news.php?id=2652142
-- Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/26/kota-kinabalu-air-very-unhealthy-as-landfill-fire-burns-into-11th-day/248569)
-- Lead: KOTA KINABALU, Dec 26 (Bernama) -- Air quality in Kota Kinabalu district reached a very unhealthy level, with an Air Pollutant Index (API) reading of 235 recorded at the Politeknik Kota Kinabalu…
-
-### 60. Kota Kinabalu air quality very unhealthy, landfill fire enters 11th day
-
-- Free Malaysia Today (tier 2, en), 2026-12-26T17:49:00+08:00. Relevance 12, confidence 0.8.
-- Signals: env_health
-- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/26/kota-kinabalu-air-quality-very-unhealthy-landfill-fire-enters-11th-day
-- Lead: The fire at the Kayu Madang landfill in Telipok near Kota Kinabalu has been contributing to the air pollution.
-
-### 61. MACC gets three more days to hold Malaysian diplomatic officer in Nepal worker fees graft probe
-
-- Malay Mail (tier 2, en), 2026-12-26T15:31:00+08:00. Relevance 12, confidence 0.8.
-- Signals: integrity
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/macc-gets-three-more-days-to-hold-malaysian-diplomatic-officer-in-nepal-worker-fees-graft-probe/248558
-- Lead: A Malaysian diplomatic officer serving in Nepal has had his remand extended by three more days, until Dec 29, to assist investigations into a corruption case involving the collection of Bio-Medical…
-
-### 62. Respect King’s decree, put national interest first, Amanah’s Khalid tells Umno and BN
-
-- Malay Mail (tier 2, en), 2026-12-26T15:16:00+08:00. Relevance 12, confidence 0.8.
+- Malay Mail (tier 2, en), 2026-12-27T12:58:00+08:00. Relevance 12, confidence 0.8. New this run.
 - Signals: policy
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/respect-kings-decree-put-national-interest-first-amanahs-khalid-tells-umno-and-bn/248556
-- Lead: Amanah communications director Khalid Abdul Samad has urged UMNO and Barisan Nasional (BN) to respect the royal institution and consider the national interest in deciding their position on…
+- Link: https://www.malaymail.com/news/malaysia/2026/12/27/fatimah-lee-kim-shin-dropped-from-sarawak-cabinet-in-reshuffle-to-serve-as-advisers/248624
+- Lead: Datuk Seri Fatimah Abdullah and Datuk Seri Lee Kim Shin have not been included in the new Sarawak Cabinet line-up.
 
-### 63. Pegawai diplomatik dilanjut reman kes rasuah kutipan caj BMS di Nepal
+### 60. Abang Johari umum barisan Kabinet baharu Sarawak
 
-- Sinar Harian (tier 1, ms), 2026-12-26T14:24:00+08:00. Relevance 12, confidence 0.9.
-- Signals: integrity
-- Link: https://www.sinarharian.com.my/article/810067/berita/semasa/pegawai-diplomatik-dilanjut-reman-kes-rasuah-kutipan-caj-bms-di-nepal
-- Lead: Reman seorang pegawai diplomatik Malaysia yang bertugas di Nepal dilanjutkan selama tiga hari lagi bagi membantu siasatan kes terima rasuah daripada dua syarikat sebagai balasan membantu syarikat…
-
-### 64. New Sarawak Cabinet expected tomorrow as Abang Johari calls special press conference
-
-- Malay Mail (tier 2, en), 2026-12-26T13:42:00+08:00. Relevance 12, confidence 0.8.
+- Sinar Harian (tier 1, ms), 2026-12-27T12:48:00+08:00. Relevance 12, confidence 0.9. New this run.
 - Signals: policy
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/new-sarawak-cabinet-expected-tomorrow-as-abang-johari-calls-special-press-conference/248545
-- Lead: An announcement on the new Sarawak Cabinet is expected tomorrow following a special press conference called by Premier Datuk Patinggi Tan Sri Abang Johari Tun Openg.
+- Link: https://www.sinarharian.com.my/article/810149/berita/nasional/abang-johari-umum-barisan-kabinet-baharu-sarawak
+- Lead: Premier Sarawak, Tan Sri Abang Johari Tun Openg mengumumkan barisan Kabinet baharunya yang menyaksikan penyusunan semula portfolio kementerian dan penubuhan kementerian baharu.Kabinet baharu itu…
 
-### 65. Armed Forces ready to assist Kelantan residents if floods hit, says Defence Force chief
+### 61. Abang Jo swaps finance for energy in expanded S’wak Cabinet
 
-- Malay Mail (tier 2, en), 2026-12-26T13:13:00+08:00. Relevance 12, confidence 0.8.
-- Signals: env_health
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/armed-forces-ready-to-assist-kelantan-residents-if-floods-hit-says-defence-force-chief/248539
-- Lead: The Malaysian Armed Forces (MAF), together with other security agencies, are prepared to assist Kelantan residents in the event of floods during the current Northeast Monsoon season, said Defence…
-
-### 66. PKR kekal tentukan calon Menteri Besar Selangor - Mohd Yahya
-
-- Sinar Harian (tier 1, ms), 2026-12-26T12:50:00+08:00. Relevance 12, confidence 0.9.
+- Free Malaysia Today (tier 2, en), 2026-12-27T12:37:35+08:00. Relevance 12, confidence 0.8. New this run.
 - Signals: policy
-- Link: https://www.sinarharian.com.my/article/810060/berita/politik/pkr-kekal-tentukan-calon-menteri-besar-selangor---mohd-yahya
-- Lead: Parti Keadilan Rakyat (PKR) dijangka terus menerajui kepimpinan kerajaan Selangor susulan kemungkinan berlaku pertukaran Menteri Besar selepas Datuk Seri Amirudin Shari dilantik menganggotai Kabinet…
+- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/abang-jo-swaps-finance-for-energy-in-expanded-s-wak-cabinet
+- Lead: Sarawak premier Abang Johari Openg's expanded state Cabinet comprises 14 other ministers and 32 deputy ministers, with six assemblymen who were previously deputy ministers now promoted to full…
 
-### 67. Perangi rasuah dari dalam, SPRM galak pegawai SBK sertai Program CeIO 2027
+### 62. Full list: Abang Johari takes energy, Uggah gets finance and Len Talif heads digital in new Sarawak Cabinet
 
-- Sinar Harian (tier 1, ms), 2026-12-26T11:13:00+08:00. Relevance 12, confidence 0.9.
-- Signals: integrity
-- Link: https://www.sinarharian.com.my/article/810049/berita/semasa/perangi-rasuah-dari-dalam-sprm-galak-pegawai-sbk-sertai-program-ceio-2027
-- Lead: Dalam usaha perkukuh kemahiran dalam integriti dan pencegahan rasuah, Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) menyeru pegawai daripada Syarikat Berkepentingan Kerajaan (SBK) untuk menyertai…
-
-### 68. The King Has The Final Say On ParliamentÃ¢ÂÂs Dissolution
-
-- Bernama (tier 1, en), 2026-12-26T10:57:35+08:00. Relevance 12, confidence 0.9. Time assumed.
+- Malay Mail (tier 2, en), 2026-12-27T12:22:00+08:00. Relevance 12, confidence 0.8. New this run.
 - Signals: policy
-- Link: http://www.bernama.com/en/news.php?id=2652014
-- Lead: By Wong Chun Wai KUALA LUMPUR, Dec 26 (Bernama) -- Politicians can demand an election, political parties can call for Parliament to be dissolved, and coalitions can insist that the country return to…
+- Link: https://www.malaymail.com/news/malaysia/2026/12/27/full-list-abang-johari-takes-energy-uggah-gets-finance-and-len-talif-heads-digital-in-new-sarawak-cabinet/248620
+- Lead: The full list of Sarawak Cabinet members and their portfolios as announced by Datuk Patinggi Tan seri Abang Johari Tun Openg at a special press conference at Satria Pertiwi Complex in Kuching today.
 
-### 69. Christmas Storm Disrupts US Travel, Leaves Hundreds Of Thousands Without Power
+### 63. Floods worsen in Terengganu and Pahang
 
-- Bernama (tier 1, en), 2026-12-26T10:57:35+08:00. Relevance 12, confidence 0.9. Time assumed.
+- Free Malaysia Today (tier 2, en), 2026-12-27T11:00:33+08:00. Relevance 12, confidence 0.8. New this run.
 - Signals: env_health
-- Link: http://www.bernama.com/en/news.php?id=2651993
-- Lead: ISTANBUL, Dec 26 (Bernama-Anadolu) -- A powerful Christmas storm that battered parts of the eastern US with heavy rain, flooding and strong winds continued to disrupt travel and leave hundreds of…
+- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/floods-worsen-in-terengganu-and-pahang
+- Lead: Several rivers in Terengganu and Pahang have breached the danger threshold, flooding the surrounding areas.
 
-### 70. Sabah landfill fire burns into 10th day, air quality near Kota Kinabalu Polytechnic unhealthy
+### 64. Abang Johari unveils expanded Sarawak Cabinet with 14 ministers, 32 deputies and dedicated digital ministry (VIDEO)
 
-- Malay Mail (tier 2, en), 2026-12-26T09:22:00+08:00. Relevance 12, confidence 0.8.
+- Malay Mail (tier 2, en), 2026-12-27T10:43:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Signals: policy
+- Link: https://www.malaymail.com/news/malaysia/2026/12/27/abang-johari-unveils-expanded-sarawak-cabinet-with-14-ministers-32-deputies-and-dedicated-digital-ministry-video/248608
+- Lead: Premier Datuk Patinggi Tan Sri Abang Johari Tun Openg today announced an expanded Sarawak Cabinet line-up consisting of 14 ministers and 32 deputy ministers, along with the establishment of new…
+
+### 65. S’wak DAP man’s GE16 call his personal view, says Chong
+
+- Free Malaysia Today (tier 2, en), 2026-12-27T10:34:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Signals: policy
+- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/s-wak-dap-man-s-ge16-call-his-personal-view-says-chong
+- Lead: Sarawak DAP chief Chong Chieng Jen said the call made by state PH secretary Alan Ling was not the position of the state chapters of DAP and PH.
+
+### 66. Homebuyers should have access to landslide risk maps, says Geoscience Dept, but how much to reveal still under review
+
+- Malay Mail (tier 2, en), 2026-12-27T10:33:00+08:00. Relevance 12, confidence 0.8. New this run.
 - Signals: env_health
-- Link: https://www.malaymail.com/news/malaysia/2026/12/26/sabah-landfill-fire-burns-into-10th-day-air-quality-near-kota-kinabalu-polytechnic-unhealthy/248505
-- Lead: Firefighting operations at the Kayu Madang landfill site entered the 10th day today, with 2.1 acres of land still ablaze out of the 21 acres affected by the fire.
+- Link: https://www.malaymail.com/news/malaysia/2026/12/27/homebuyers-should-have-access-to-landslide-risk-maps-says-geoscience-dept-but-how-much-to-reveal-still-under-review/248607
+- Lead: Stronger geological risk assessments and clearer disclosure of landslide hazard information are crucial to ensuring the safety of residential developments, particularly in densely populated areas,…
+
+### 67. Air naik mendadak, empat sekeluarga terperangkap dalam SUV di ladang sawit
+
+- Sinar Harian (tier 1, ms), 2026-12-27T10:31:00+08:00. Relevance 12, confidence 0.9. New this run.
+- Signals: env_health
+- Link: https://www.sinarharian.com.my/article/810134/berita/semasa/air-naik-mendadak-empat-sekeluarga-terperangkap-dalam-suv-di-ladang-sawit
+- Lead: Empat sekeluarga berdepan detik cemas selepas kenderaan utiliti sukan (SUV) yang dinaiki mereka terperangkap dalam banjir di sebuah ladang kelapa sawit di Kampung Manggis, Simpang Ampat di sini malam…
+
+### 68. Nearly 1,300 landslides since 2021, over 1,500 slopes at critical risk: Fire Dept sounds alarm as monsoon rains intensify
+
+- Malay Mail (tier 2, en), 2026-12-27T10:25:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Signals: env_health
+- Link: https://www.malaymail.com/news/malaysia/2026/12/27/nearly-1300-landslides-since-2021-over-1500-slopes-at-critical-risk-fire-dept-sounds-alarm-as-monsoon-rains-intensify/248605
+- Lead: The country is facing an increasingly worrying trend of landslides, with a sharp rise in the frequency of such incidents over the past five years, amid the threat of extreme weather changes.
+
+### 69. Hamzah will stay as opposition leader even if Umno joins opposition, say analysts
+
+- Free Malaysia Today (tier 2, en), 2026-12-27T10:00:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Signals: policy
+- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/27/hamzah-will-stay-as-opposition-leader-even-if-umno-joins-opposition-say-analysts
+- Lead: Hamzah Zainudin's strength lies in his ability to debate in the Dewan Rakyat, said Azmi Hassan of Akademi Nusantara.
+
+### 70. Pahang MB tells residents in flood-prone areas to evacuate immediately if ordered
+
+- Malay Mail (tier 2, en), 2026-12-27T09:42:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Signals: env_health
+- Link: https://www.malaymail.com/news/malaysia/2026/12/27/pahang-mb-tells-residents-in-flood-prone-areas-to-evacuate-immediately-if-ordered/248598
+- Lead: Pahang Menteri Besar Datuk Seri Wan Rosdy Wan Ismail has urged residents, particularly those in flood-prone areas, to stay vigilant and evacuate immediately if instructed by the authorities.
