@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2026-12-31T17:47:19+08:00 (MYT). Window: last 24 hours, from 2026-12-30T17:47:19+08:00.
-- Stories in window: 378. Relevant: 157. Listed below: 70. Duplicates merged: 82. UTM named: 1. UTM/HE-linked: 25.
+- As of: 2026-12-31T18:46:44+08:00 (MYT). Window: last 24 hours, from 2026-12-30T18:46:44+08:00.
+- Stories in window: 387. Relevant: 160. Listed below: 70. Duplicates merged: 88. UTM named: 1. UTM/HE-linked: 24.
 - Feeds OK: 13 of 13.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 - Memory goes back to 2026-12-28 (keeps 14 days). 'Possible earlier reports' share rare words with the headline; check that they are the same story.
@@ -142,9 +142,10 @@
 
 ### 19. “Gugur Jawatan TPM, Menteri Pendidikan Tinggi Tak Seiring Dengan ‘Status Quo’ & Rombakan Kecil Yang Dititahkan” - UMNO
 
-- BuzzKini (tier 3, ms), 2026-12-31T09:41:05+08:00. Relevance 20, confidence 0.62. Utm/he link.
+- BuzzKini (tier 3, ms), 2026-12-31T09:41:05+08:00. Relevance 20, confidence 0.67. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM0NDdE5fbnpET3lGWTJNQjIwN2VtdWx1NTdsVDNmVmZSZkdaME1OVEU1S0RtM3pVdXEtVURSZDBrbE8weGE1clYyU0szMlZCV1RWYUpjVXVVNTd0bWNlajVZUF9IejFNU2xaemlnb2E3YVpVR0FHbDNzcW5GWXFWa0hybDg1LUM0RXdBYUdKbTlIb2hEVklWeW1zc2RYa3FTNzg4ZWNRQ2JXbXZMRC1SeS1kZjFGS21XYmQ5TG96VzZRSFM3aklzZDhiYjJnV3JYeTFuak1CNlloSk5WcXBz?oc=5
+- Also reported by: Newswav (https://news.google.com/rss/articles/CBMitwFBVV95cUxQZlFDbWJMd0ZxR09iSlNwbThNSjB3M1VjTTh2a3dPa0taSXl3XzAxdnNNMXVrUS1QMUJPUFVyeHVWZFlwRUg4aHBfaVVQWTJGcG1nM1hnQ1RVN1ZPM1h2LXJ6U1pOdzBpQzVpS3hfMmRsRU1ZaWJqV2E3RnByMmlPbTRxTE8xYXdJOG51c0FTeUhvSUJ4RmQ1RHZtLV9ybDhGcDJrOHlSV3RmdVFRb2hQVjMxd0F1SGM?oc=5)
 - Possible earlier reports: 2026-12-29 Berita Harian: Rombakan kecil Kabinet: Zambry digugurkan, Lukanisman dilantik Menteri Pendidikan Tinggi; 2026-12-29 Kosmo Online: Rombakan kecil Kabinet: Zambry gugur, Lukanisman dilantik Menteri Pendidikan Tinggi; 2026-12-29 Suara Keadilan: Rombakan: Zahid tidak lagi TPM, Menteri Pendidikan Tinggi baharu
 
 ### 20. Nasihat ibu kunci kejayaan Maheswaran
@@ -160,85 +161,77 @@
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiV0FVX3lxTE81OVBxOVZIYzlfaEFMZ1BjT1RydUtrYTE5Yzg4MkZXenFwZ0J1d296TVNxcVZMamdZSUpsTjdUN0VRazZhbFFPaUlZbHpaaHlDcktDRkw1UQ?oc=5
 
-### 22. Ex-cop’s conviction for sexual offences against college girls upheld
-
-- Free Malaysia Today (tier 2, en), 2026-12-30T18:09:00+08:00. Relevance 20, confidence 0.8. Utm/he link.
-- Signals: students, reputation
-- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/30/ex-cop-s-conviction-for-sexual-offences-against-college-girls-upheld
-- Lead: The High Court in Taiping upheld the sentence of seven years in prison and two strokes of the cane imposed on former policeman Fadhliluddin Abdul Kadir. PETALING JAYA: The High Court in Taiping has upheld a former policeman's conviction for having unnatural sex and using criminal force to outrage the modesty of two female college students six years ago.
-
-### 23. Kota Buku Achieves New Milestone With 21-Second MADANI Book Voucher Checkout
+### 22. Kota Buku Achieves New Milestone With 21-Second MADANI Book Voucher Checkout
 
 - Bernama (tier 1, en), 2026-12-31T15:47:23+08:00. Relevance 10, confidence 0.9. Utm/he link, time assumed.
 - Signals: students
 - Link: http://www.bernama.com/en/news.php?id=2653583
 - Lead: PUTRAJAYA, Dec 30 (Bernama) -- From developing a redemption system for the MADANI Book Voucher initiative in just 21 hours in 2024, Perbadanan Kota Buku (Kota Buku) has achieved another milestone…
 
-### 24. Training dates revised for 2027 PLKN
+### 23. Training dates revised for 2027 PLKN
 
 - Free Malaysia Today (tier 2, en), 2026-12-31T12:49:05+08:00. Relevance 10, confidence 0.8. Utm/he link.
 - Signals: students
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/training-dates-revised-for-2027-plkn
 - Lead: JLKN director-general Marzuki Mokhtar said the overall revision was made with due consideration for the interests of trainees, the smooth running of training operations and the readiness of all…
 
-### 25. JLKN Reschedules Three PLKN 3.0 Training Series For 2027
+### 24. JLKN Reschedules Three PLKN 3.0 Training Series For 2027
 
 - Bernama (tier 1, en), 2026-12-31T12:47:22+08:00. Relevance 10, confidence 0.9. Utm/he link, time assumed.
 - Signals: students
 - Link: http://www.bernama.com/en/news.php?id=2653526
 - Lead: KUALA LUMPUR, Dec 31 (Bernama) -- The National Service Training Department (JLKN) has revised the implementation dates for the 2027 National Service Training Programme (PLKN) 3.0, affecting three of…
 
-### 26. Perniagaan perlu perkukuh keselamatan siber pihak ketiga
+### 25. Perniagaan perlu perkukuh keselamatan siber pihak ketiga
 
 - Utusan Malaysia (tier 1, ms), 2026-12-31T06:52:03+08:00. Relevance 30, confidence 0.9.
 - Signals: cyber, safety_death
 - Link: https://www.utusan.com.my/ekonomi/2026/12/perniagaan-perlu-perkukuh-keselamatan-siber-pihak-ketiga/
 - Lead: Perniagaan di Malaysia perlu memperkukuh kawalan keselamatan siber terhadap pembekal dan rakan penyedia perkhidmatan bagi mengurangkan risiko serangan yang boleh menjejaskan operasi serta mendedahkan data pelanggan.
 
-### 27. Torrential Rains, Floods Kill 26 Across 5 Tanzanian Regions
+### 26. Torrential Rains, Floods Kill 26 Across 5 Tanzanian Regions
 
 - Bernama (tier 1, en), 2026-12-31T11:47:19+08:00. Relevance 27, confidence 0.9. Time assumed.
 - Signals: env_health, safety_death
 - Link: http://www.bernama.com/en/news.php?id=2653499
-- Possible earlier reports: 2026-12-29 Free Malaysia Today: Floods displace 6,575 people across several states
 - Lead: DAR ES SALAAM, Dec 31 (Bernama-Xinhua) -- Torrential rains and flooding have killed 26 people in five regions of Tanzania in recent weeks, destroyed homes and damaged infrastructure, according to local authorities, reported Xinhua.
 
-### 28. Heatwave Overloads Power Grid In Rio De Janeiro, Causing Outages
+### 27. Heatwave Overloads Power Grid In Rio De Janeiro, Causing Outages
 
 - Bernama (tier 1, en), 2026-12-31T12:47:22+08:00. Relevance 24, confidence 0.9. Time assumed.
 - Signals: env_health, ops
 - Link: http://www.bernama.com/en/news.php?id=2653538
 - Lead: RIO DE JANEIRO, Dec 31 (Bernama-dpa) -- Rio de Janeiro has been hit by power outages during a heatwave, with around 38,000 electricity connections without power early on Wednesday, the Metrópoles news website reported, according to German Press Agency (dpa).
 
-### 29. Umno looking to make use of grassroots to defy Agong, says Puad
+### 28. Umno looking to make use of grassroots to defy Agong, says Puad
 
 - Free Malaysia Today (tier 2, en), 2026-12-31T11:25:00+08:00. Relevance 24, confidence 0.8.
 - Signals: welfare, policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/umno-looking-to-make-use-of-grassroots-to-defy-agong-says-puad
 - Lead: Former Umno supreme council member Puad Zarkashi said the party would use its delegates 'to protest'. PETALING JAYA: Former Umno supreme council member Puad Zarkashi claimed Umno is looking to use its grassroots to defy the Yang di-Pertuan Agong's consent for ministers and deputy ministers from the party to return to their duties in the Cabinet.
 
-### 30. Bank sahkan simpanan pelanggan kekal selamat
+### 29. Bank sahkan simpanan pelanggan kekal selamat
 
 - Utusan Malaysia (tier 1, ms), 2026-12-31T07:01:53+08:00. Relevance 23, confidence 0.9.
 - Signals: cyber, funding
 - Link: https://www.utusan.com.my/ekonomi/2026/12/bank-sahkan-simpanan-pelanggan-kekal-selamat/
 - Lead: Pelanggan bank boleh terus menggunakan perkhidmatan perbankan dengan yakin kerana deposit dan dana mereka kekal selamat meskipun beberapa perkhidmatan digital mungkin mengalami gangguan sementara susulan peningkatan tahap ancaman keselamatan siber negara.
 
-### 31. Terengganu’s Crystal Mosque disputes viral flooding claims, alleges AI image manipulation
+### 30. Terengganu’s Crystal Mosque disputes viral flooding claims, alleges AI image manipulation
 
 - Malay Mail (tier 2, en), 2026-12-31T13:01:00+08:00. Relevance 22, confidence 0.8.
 - Signals: env_health, reputation
 - Link: https://www.malaymail.com/news/malaysia/2026/12/31/terengganus-crystal-mosque-disputes-viral-flooding-claims-alleges-ai-image-manipulation/249063
 - Lead: The management of Terengganu’s iconic Crystal Mosque has alleged that images altered using artificial intelligence (AI) have been circulated on social media to misrepresent the condition of the landmark, following claims that severe roof leaks had disrupted Friday prayers.
 
-### 32. Halal Certification Matching Grant Helps SME Operators To Expand Markets
+### 31. Halal Certification Matching Grant Helps SME Operators To Expand Markets
 
-- Bernama (tier 1, en), 2026-12-31T17:47:19+08:00. Relevance 20, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-31T17:47:19+08:00. Relevance 20, confidence 0.9. Time assumed.
 - Signals: sensitivity, funding
 - Link: http://www.bernama.com/en/news.php?id=2653650
 - Lead: JASIN, Dec 31 (Bernama) -- The matching grant of up to RM5,000 to help micro, small and medium enterprises (MSMEs) obtain halal certification for the first time under Budget 2027 is seen as an opportunity for more local entrepreneurs to enhance their competitiveness and expand the markets for their products.
 
-### 33. Indonesia Steps Up Efforts To Stabilise Rupiah As It Hits Record Low
+### 32. Indonesia Steps Up Efforts To Stabilise Rupiah As It Hits Record Low
 
 - Bernama (tier 1, en), 2026-12-30T22:21:07+08:00. Relevance 20, confidence 0.9. Time assumed.
 - Signals: intl, policy
@@ -246,20 +239,20 @@
 - Possible earlier reports: 2026-12-29 Malay Mail: Selangor steps up flood mitigation efforts after repeated flooding in 2026; 2026-12-30 Free Malaysia Today: Umno leaders’ remarks complicate efforts to stabilise govt
 - Lead: By Nik Nurfaqih Nik Wil JAKARTA, Dec 30 (Bernama) -- Indonesia is stepping up efforts to stabilise the rupiah and protect public purchasing power, including through monetary policy adjustments and a gradual reduction in import dependence, as the currency hit a record low against the US dollar on Wednesday.
 
-### 34. MCMC gesa PBT guna MySiren beri amaran awal banjir -Nie Ching
+### 33. MCMC gesa PBT guna MySiren beri amaran awal banjir -Nie Ching
 
 - MalaysiaGazette (tier 3, ms), 2026-12-31T15:41:16+08:00. Relevance 17, confidence 0.62.
 - Signals: scam, env_health
 - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOWWRZWU91VWFtdlJfT21abmdxTk1SN1J2QXdxRzh5X3NYMlpQNzVVNGkyR2RWSXdUQmFuM3Fyb0w4ZmpHX0RxUGtKQ1kzOXBkUXVIUVJLVmV4eDJoa2lmdTA2YzRJd0Npend4LWFRb3ByaFJCeDN2WHBPd1JqTXhVMGh0ZlVTeHBGUDQ2dXRGQlpWZC03ZkdhRktpU0k0YWVhamc?oc=5
 
-### 35. Teo urges MCMC to get more local councils on MySiren alert system for early flood warnings
+### 34. Teo urges MCMC to get more local councils on MySiren alert system for early flood warnings
 
 - Malay Mail (tier 2, en), 2026-12-31T15:23:00+08:00. Relevance 17, confidence 0.8.
 - Signals: scam, env_health
 - Link: https://www.malaymail.com/news/malaysia/2026/12/31/teo-urges-mcmc-to-get-more-local-councils-on-mysiren-alert-system-for-early-flood-warnings/249090
 - Lead: Communications Deputy Minister Teo Nie Ching has urged the Malaysian Communications and Multimedia Commission (MCMC) to get more local authorities nationwide to register the MySiren system for early…
 
-### 36. Akta Jenayah Siber 2026 berkuat kuasa 1 Januari, perluas skop kesalahan siber - MKN
+### 35. Akta Jenayah Siber 2026 berkuat kuasa 1 Januari, perluas skop kesalahan siber - MKN
 
 - Sinar Harian (tier 1, ms), 2026-12-30T20:45:00+08:00. Relevance 17, confidence 0.9. Developing.
 - Signals: scam, policy
@@ -267,21 +260,35 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Agong perkenan Akta Jenayah Siber 2026, kuat kuasa 1 Januari ini - PMO
 - Lead: Akta Jenayah Siber 2026 (Akta 889) yang memperluas skop kesalahan jenayah siber termasuk pemalsuan berkaitan komputer, penipuan komputer dan penyalahgunaan teknologi kecerdasan buatan (AI), akan mula…
 
-### 37. Kutipan hasil RM5 bilion, pasport kedua dunia terbaik antara pencapaian cemerlang JIM 2026
+### 36. Kutipan hasil RM5 bilion, pasport kedua dunia terbaik antara pencapaian cemerlang JIM 2026
 
-- Sinar Harian (tier 1, ms), 2026-12-31T17:24:00+08:00. Relevance 16, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-31T17:24:00+08:00. Relevance 16, confidence 0.9.
 - Signals: intl, funding
 - Link: https://www.sinarharian.com.my/article/810669/berita/nasional/kutipan-hasil-rm5-bilion-pasport-kedua-dunia-terbaik-antara-pencapaian-cemerlang-jim-2026
 - Lead: Jabatan Imigresen Malaysia (JIM) merekodkan kutipan hasil sebanyak RM5 bilion sepanjang 2026, selain mencatat pelbagai pencapaian termasuk kedudukan kedua dunia bagi Pasport Malaysia Antarabangsa…
 
-### 38. 23 Killed, 25 Injured As Tour Bus Plunges Off Cliff In Eastern Turkiye
+### 37. Avalanche Death Toll Feared To Reach 60 In Indian-Administered Kashmir
+
+- Bernama (tier 1, en), 2026-12-31T18:46:44+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Signals: safety_death
+- Link: http://www.bernama.com/en/news.php?id=2653686
+- Lead: HYDERABAD, Dec 31 (Bernama) -- An avalanche struck a village in the Gurez area of Indian-administered Kashmir on Thursday morning and is believed to have killed at least 60 people, Jammu and Kashmir…
+
+### 38. Singapore Healthcare Sector Faces Rising Cyberattacks, Ransom Demands
+
+- Bernama (tier 1, en), 2026-12-31T18:46:44+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Signals: cyber
+- Link: http://www.bernama.com/en/news.php?id=2653680
+- Lead: SINGAPORE, Dec 31 (Bernama) -- Singapore is facing an increase in cyberattacks targeting its healthcare sector, with ransom demands also being received, said Health Minister Ong Ye Kung.
+
+### 39. 23 Killed, 25 Injured As Tour Bus Plunges Off Cliff In Eastern Turkiye
 
 - Bernama (tier 1, en), 2026-12-31T16:47:33+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2653627
 - Lead: ISTANBUL, Dec 31 (Bernama-Anadolu) -- At least 23 people were killed and 25 others injured in a bus accident in eastern Türkiye's Erzurum province on Thursday, Interior Minister Mustafa Ciftci said,…
 
-### 39. Lelaki ditemukan maut dengan pisau tertusuk di dada
+### 40. Lelaki ditemukan maut dengan pisau tertusuk di dada
 
 - Utusan Malaysia (tier 1, ms), 2026-12-31T15:01:08+08:00. Relevance 15, confidence 0.95.
 - Signals: safety_death
@@ -289,28 +296,28 @@
 - Also reported by: Sinar Harian (https://www.sinarharian.com.my/article/810653/berita/semasa/lelaki-ditemukan-maut-dalam-kereta-pisau-tertusuk-di-dada)
 - Lead: Seorang lelaki ditemukan meninggal dunia dengan sebilah pisau tertusuk di bahagian kiri dada dalam sebuah kereta Perodua Viva ditepi jalan di Kampung Ekor Padang, Kuala Ketil dekat sini, malam tadi.
 
-### 40. Trump Signs Law Banning Prediction Bets On War, Death
+### 41. Trump Signs Law Banning Prediction Bets On War, Death
 
 - Bernama (tier 1, en), 2026-12-31T14:47:23+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2653569
 - Lead: ISTANBUL, Dec 31 (Bernama-Anadolu) -- United States (US) President Donald Trump signed legislation banning prediction market bets on war, death and similar events, said the White House, Anadolu…
 
-### 41. 'Sehingga sekarang saya masih rasa kehilangannya' - Tun M mengenang Dr Hasmah
+### 42. 'Sehingga sekarang saya masih rasa kehilangannya' - Tun M mengenang Dr Hasmah
 
 - Sinar Harian (tier 1, ms), 2026-12-31T14:38:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810647/berita/nasional/sehingga-sekarang-saya-masih-rasa-kehilangannya---tun-m-mengenang-dr-hasmah
 - Lead: Tun Dr Mahathir Mohamad mengakui masih sukar menerima kehilangan Tun Dr Hasmah Mohamad Ali, yang meninggalkan kesan mendalam dalam kehidupannya sepanjang tahun 2026.Bekas Perdana Menteri itu berkata,…
 
-### 42. Motorcyclist killed in collision with car on Jalan Bundusan in Penampang, police seek witnesses
+### 43. Motorcyclist killed in collision with car on Jalan Bundusan in Penampang, police seek witnesses
 
 - Malay Mail (tier 2, en), 2026-12-31T14:31:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.malaymail.com/news/malaysia/2026/12/31/motorcyclist-killed-in-collision-with-car-on-jalan-bundusan-in-penampang-police-seek-witnesses/249085
 - Lead: A 47-year-old motorcyclist was killed after colliding with a car along Jalan Bundusan, near Taman Golf View, here yesterday.
 
-### 43. BNM Urges Malaysians To Stay Vigilant, Take Protective Measures Against Cyber Threats
+### 44. BNM Urges Malaysians To Stay Vigilant, Take Protective Measures Against Cyber Threats
 
 - Bernama (tier 1, en), 2026-12-31T13:47:18+08:00. Relevance 15, confidence 0.95. Time assumed.
 - Signals: cyber
@@ -318,7 +325,7 @@
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/31/dont-let-ai-agents-access-your-bank-accounts-bank-negara-warns-malaysians/249067)
 - Lead: KUALA LUMPUR, Dec 31 (Bernama) -- Bank Negara Malaysia (BNM) has urged Malaysians to remain vigilant and strengthen their defences against cyber threats by adopting several measures to protect…
 
-### 44. Rogol adik kandung dalam semak, bekas tentera mengaku salah tiga pertuduhan
+### 45. Rogol adik kandung dalam semak, bekas tentera mengaku salah tiga pertuduhan
 
 - Sinar Harian (tier 1, ms), 2026-12-31T13:14:00+08:00. Relevance 15, confidence 0.95.
 - Signals: safety_death
@@ -326,21 +333,21 @@
 - Also reported by: Utusan Malaysia (https://www.utusan.com.my/nasional/2026/12/bekas-tentera-mengaku-salah-rogol-adik-kandung/)
 - Lead: Seorang bekas tentera mengaku bersalah di Mahkamah Sesyen Ayer Keroh di sini pada Khamis atas tiga pertuduhan merogol adik kandungnya dalam kejadian berasingan sejak Mei tahun lalu.Tertuduh berusia…
 
-### 45. Ancaman siber: BNM ingatkan rakyat lindungi maklumat perbankan
+### 46. Ancaman siber: BNM ingatkan rakyat lindungi maklumat perbankan
 
 - Sinar Harian (tier 1, ms), 2026-12-31T13:04:00+08:00. Relevance 15, confidence 0.9.
 - Signals: cyber
 - Link: https://www.sinarharian.com.my/article/810630/berita/nasional/ancaman-siber-bnm-ingatkan-rakyat-lindungi-maklumat-perbankan
 - Lead: Bank Negara Malaysia (BNM) menggesa rakyat Malaysia meningkatkan pertahanan terhadap ancaman keselamatan siber dengan mencadangkan beberapa langkah bagi melindungi diri dan wang mereka ketika berada…
 
-### 46. Terima LOD RM5 juta, enggan tarik balik laporan polis – Puteri Balqis
+### 47. Terima LOD RM5 juta, enggan tarik balik laporan polis – Puteri Balqis
 
 - Utusan Malaysia (tier 1, ms), 2026-12-31T13:00:20+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.utusan.com.my/nasional/2026/12/terima-lod-rm5-juta-enggan-tarik-balik-laporan-polis-puteri-balqis/
 - Lead: Pelakon, Puteri Balqis Azizi mendedahkan menerima surat tuntutan (LOD) dengan tuntutan ganti rugi berjumlah RM5 juta pada 19 November lalu susulan dakwaan gangguan seksual yang pernah dikongsikannya.
 
-### 47. Mayat wanita diikat baldi berisi simen: Tiga suspek termasuk anak mangsa disambung reman
+### 48. Mayat wanita diikat baldi berisi simen: Tiga suspek termasuk anak mangsa disambung reman
 
 - Sinar Harian (tier 1, ms), 2026-12-31T11:12:00+08:00. Relevance 15, confidence 0.9. Developing.
 - Signals: safety_death
@@ -348,7 +355,7 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Mayat wanita diikat baldi berisi simen: Polis Kelantan buru suspek utama
 - Lead: Tempoh reman tiga lelaki termasuk anak kepada wanita yang ditemukan maut dengan baldi berisi simen diikat pada badannya di Sungai Teluk Renjuna di sini, disambung tujuh hari bagi membantu siasatan…
 
-### 48. Dakwaan tiga ahli MKT keluar mesyuarat: 'Apa yang ditulis fitnah dan membohong' - Akmal Saleh
+### 49. Dakwaan tiga ahli MKT keluar mesyuarat: 'Apa yang ditulis fitnah dan membohong' - Akmal Saleh
 
 - Sinar Harian (tier 1, ms), 2026-12-31T11:11:00+08:00. Relevance 15, confidence 0.95.
 - Signals: safety_death
@@ -357,14 +364,15 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: MKT UMNO mesyuarat khas malam esok
 - Lead: Laporan sebuah portal yang mendakwa tiga ahli Majlis Kerja Tertinggi (MKT) UMNO keluar mesyuarat sebagai tanda protes terhadap keputusan Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi adalah…
 
-### 49. Juruteknik maut dalam kemalangan ketika ke tempat kerja
+### 50. Juruteknik maut dalam kemalangan ketika ke tempat kerja
 
 - Sinar Harian (tier 1, ms), 2026-12-31T10:56:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810608/berita/semasa/juruteknik-maut-dalam-kemalangan-ketika-ke-tempat-kerja
+- Possible earlier reports: 2026-12-28 Sinar Harian: Pemuda maut ketika cuba selamatkan dua kanak-kanak
 - Lead: Seorang juruteknik maut selepas motosikal ditunggangnya terbabit dalam kemalangan dengan sebuah kereta di Tawar di sini, pagi Khamis.Ketua Polis Daerah Baling, Superintenden Brandon Richard Joe…
 
-### 50. Harness Technology For Unity, National Progress - Fadillah
+### 51. Harness Technology For Unity, National Progress - Fadillah
 
 - Bernama (tier 1, en), 2026-12-31T10:47:38+08:00. Relevance 15, confidence 0.95. Time assumed.
 - Signals: cyber
@@ -372,26 +380,27 @@
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/31/dpm-fadillah-calls-for-cooler-heads-and-greater-vigilance-against-digital-misinformation-in-2027/249038)
 - Lead: KUALA LUMPUR, Dec 31 (Bernama) -- Deputy Prime Minister Datuk Seri Fadillah Yusof has called on Malaysians to prioritise facts in assessing information and harness technology to strengthen national…
 
-### 51. 41 Killed In Truck Accident In Nigeria
+### 52. 41 Killed In Truck Accident In Nigeria
 
 - Bernama (tier 1, en), 2026-12-31T09:37:12+08:00. Relevance 15, confidence 0.82.
 - Signals: safety_death
 - Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ud1NOeGVrVkNXd1VpTE0yZVZDVEZ4eW9iS0JMVncyZi1hZC1OaHYzdG5WRGd1TlRwQUx6blhVUFJIYzlXQ3I5d215MVpuRmk4dWpDdg?oc=5
 
-### 52. One Killed, 52 Wounded As Shelling Hits Residential Areas In Yemen's Taiz
+### 53. One Killed, 52 Wounded As Shelling Hits Residential Areas In Yemen's Taiz
 
 - Bernama (tier 1, en), 2026-12-31T09:00:31+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2653458
 - Lead: ISTANBUL, Dec 31 (Bernama-Anadolu) -- One civilian was killed and 52 others were wounded in the besieged Yemeni city of Taiz on Wednesday, including seven children and six women, in missile and…
 
-### 53. MATTA Monitoring Cyberattack Affecting Travel, Ticketing Agents
+### 54. MATTA Monitoring Cyberattack Affecting Travel, Ticketing Agents
 
 - Bernama (tier 1, en), 2026-12-31T01:22:38+08:00. Relevance 15, confidence 0.82.
 - Signals: cyber
 - Link: https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Q3FKWlVrU3Z5MDEwOFYtNVFubl9fVGxkSmFIbVpPY2w3Zm12aExmRG1BMk5SMHpnS0o2U1Y1WnVWY2J6OFpQZzFHWFNOaHJ6YUdwQzRCZFU5TFBvUzMzdnhSY3Q?oc=5
+- Possible earlier reports: 2026-12-30 Malay Mail: Matta: Travel agents may be left to foot the bill for fraudulent tickets after reported cyberattack
 
-### 54. Woman Killed, Three-Year-Old Daughter Seriously Injured After Lorry Overturns In Rembau
+### 55. Woman Killed, Three-Year-Old Daughter Seriously Injured After Lorry Overturns In Rembau
 
 - Bernama (tier 1, en), 2026-12-31T01:11:04+08:00. Relevance 15, confidence 0.95.
 - Signals: safety_death
@@ -399,22 +408,21 @@
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/30/mother-killed-three-year-old-daughter-seriously-injured-after-lorry-driven-by-husband-overturns-in-rembau/249004)
 - Lead: A woman died and her three-year-old daughter sustained serious injuries after the lorry they were travelling in skidded and overturned at Kilometre 36 of the Seremban–Tampin road, near Taman Nilam,…
 
-### 55. Singapore Banks To Compensate Customers For Cybersecurity Breach Losses – ABS
+### 56. Singapore Banks To Compensate Customers For Cybersecurity Breach Losses – ABS
 
 - Bernama (tier 1, en), 2026-12-30T22:21:07+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2653408
-- Possible earlier reports: 2026-12-30 Bernama: Cyberattack Compromises Data Of 494,000 Customers At Singapore Lottery Operator
 - Lead: KUALA LUMPUR, Dec 30 (Bernama) -- Banks in Singapore will compensate customers for account losses arising from a breach of the banks’ cybersecurity defences or those of their outsourced service…
 
-### 56. Cyberattack On French Land Registry Potentially Exposes Data Of 35 Mln Property Owners
+### 57. Cyberattack On French Land Registry Potentially Exposes Data Of 35 Mln Property Owners
 
 - Bernama (tier 1, en), 2026-12-30T22:21:07+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2653399
 - Lead: ISTANBUL, Dec 30 (Bernama-Anadolu) -- The personal data of around 35 million property owners in France may have been compromised in a cyberattack targeting the country's official land registry…
 
-### 57. Bayi ditemui maut dalam plastik sampah, dua wanita termasuk ibu mangsa ditahan
+### 58. Bayi ditemui maut dalam plastik sampah, dua wanita termasuk ibu mangsa ditahan
 
 - Sinar Harian (tier 1, ms), 2026-12-30T22:09:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
@@ -422,21 +430,21 @@
 - Possible earlier reports: 2026-12-28 Astro Awani: Banjir: Ibu dengan bayi pramatang bertarung selamatkan keluarga; 2026-12-29 Sinar Harian: Wanita ditemui meninggal dunia dalam kereta berkunci di parkir; 2026-12-30 Sinar Harian: Lari sekatan jerat diri, dua lelaki termasuk warga asing ditahan
 - Lead: Polis menahan dua wanita termasuk ibu kepada bayi perempuan, yang ditemukan maut di dalam plastik sampah di kawasan sebuah kondominium di Puchong Utama, Selangor pagi tadi bagi membantu…
 
-### 58. Ibu maut, anak tiga tahun parah treler dinaiki terbalik
+### 59. Ibu maut, anak tiga tahun parah treler dinaiki terbalik
 
 - Sinar Harian (tier 1, ms), 2026-12-30T20:43:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810560/berita/semasa/ibu-maut-anak-tiga-tahun-parah-treler-dinaiki-terbalik
 - Lead: Seorang ibu maut, manakala anak perempuannya yang berusia tiga tahun parah selepas treler dinaiki mereka terbabas sebelum terbalik di Kilometer 36 Jalan Seremban-Tampin, berhampiran Taman Nilam,…
 
-### 59. Duit rakyat dalam bank selamat, tiada kes kehilangan wang - Johan
+### 60. Duit rakyat dalam bank selamat, tiada kes kehilangan wang - Johan
 
 - Sinar Harian (tier 1, ms), 2026-12-30T20:21:00+08:00. Relevance 15, confidence 0.9.
 - Signals: cyber
 - Link: https://www.sinarharian.com.my/article/810556/berita/nasional/duit-rakyat-dalam-bank-selamat-tiada-kes-kehilangan-wang---johan
 - Lead: Wang rakyat dalam sistem perbankan negara kekal selamat dan tiada kes kehilangan wang dilaporkan setakat ini walaupun terdapat peningkatan ancaman keselamatan siber sejak kebelakangan ini.Menteri…
 
-### 60. Ex-bilal ordered to pay RM240,000 damages over ‘missing’ mosque funds
+### 61. Ex-bilal ordered to pay RM240,000 damages over ‘missing’ mosque funds
 
 - Free Malaysia Today (tier 2, en), 2026-12-30T19:59:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
@@ -444,7 +452,7 @@
 - Possible earlier reports: 2026-12-29 Free Malaysia Today: Influencer ordered to pay RM100,000 over defamatory Instagram posts
 - Lead: Ramly Othman (in yellow checked shirt), Rodzi Man (in blue shirt) and Arif Shah Dahalil (standing behind Ramly) with lawyer R Sagthiyaraj at the Kulim sessions court.
 
-### 61. Lelaki tinggal sendirian ditemukan meninggal dunia dalam rumah
+### 62. Lelaki tinggal sendirian ditemukan meninggal dunia dalam rumah
 
 - Sinar Harian (tier 1, ms), 2026-12-30T19:55:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
@@ -452,68 +460,60 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Wanita ditemui meninggal dunia dalam kereta berkunci di parkir; 2026-12-29 Sinar Harian: Hilang sejak Ahad, Abd Rahim ditemui meninggal dunia
 - Lead: Seorang lelaki yang dipercayai meninggal dunia sejak kira-kira dua minggu lalu dijumpai dalam bilik tidur rumahnya di Kampung Baru Semenyih, di sini pada Selasa.Ketua Polis Daerah Kajang, Asisten…
 
-### 62. Matta: Travel agents may be left to foot the bill for fraudulent tickets after reported cyberattack
+### 63. Year-end Cabinet Crisis Tests Unity Govt's Political Cohesion
 
-- Malay Mail (tier 2, en), 2026-12-30T18:33:00+08:00. Relevance 15, confidence 0.8.
-- Signals: cyber
-- Link: https://www.malaymail.com/news/malaysia/2026/12/30/matta-travel-agents-may-be-left-to-foot-the-bill-for-fraudulent-tickets-after-reported-cyberattack/248983
-- Lead: The Malaysian Association of Tour and Travel Agents (Matta) is closely monitoring a reported cyberattack on travel and ticketing agents involving compromised ticketing systems, fraudulent…
+- Bernama (tier 1, en), 2026-12-31T18:46:44+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Signals: policy
+- Link: http://www.bernama.com/en/news.php?id=2653697
+- Lead: By Mohd Fharkhan Abdul Ghapar KUALA LUMPUR, Dec 31 (Bernama) -- The year 2026 draws to a close with UMNO’s position in the Federal Government still hanging in the balance following the announced…
 
-### 63. Two Felda Kerteh 1 Families Fear For Safety As Landslide Occurs Near Homes
+### 64. Floods In Terengganu Over, All Evacuees Allowed To Return Home
 
-- Bernama (tier 1, en), 2026-12-31T17:47:19+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-31T18:46:44+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Signals: env_health
+- Link: http://www.bernama.com/en/news.php?id=2653694
+- Lead: KUALA TERENGGANU, Dec 31 (Bernama) -- Terengganu has completely recovered from the floods after the last six temporary relief centres in Kemaman and Dungun, opened last Saturday, were closed at 4 pm…
+
+### 65. Food Aid Reaches 30 Families In Flood-hit Orang Asli Village
+
+- Bernama (tier 1, en), 2026-12-31T18:46:44+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Signals: env_health
+- Link: http://www.bernama.com/en/news.php?id=2653690
+- Lead: KUANTAN, Dec 31 (Bernama) -- Thirty families in Kampung Orang Asli Embus near Maran received dry food supplies today after their village was cut off for three days due to flooding.
+
+### 66. Two Felda Kerteh 1 Families Fear For Safety As Landslide Occurs Near Homes
+
+- Bernama (tier 1, en), 2026-12-31T17:47:19+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: env_health
 - Link: http://www.bernama.com/en/news.php?id=2653647
 - Lead: DUNGUN, Dec 31 (Bernama) -- Two families in Felda Kerteh 1 near here have been living in fear following a landslide near their homes.
 
-### 64. Sixteen days on, Sabah firefighters battle final 5pc of Kayu Madang landfill blaze
+### 67. Sixteen days on, Sabah firefighters battle final 5pc of Kayu Madang landfill blaze
 
-- Malay Mail (tier 2, en), 2026-12-31T17:24:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Malay Mail (tier 2, en), 2026-12-31T17:24:00+08:00. Relevance 12, confidence 0.8.
 - Signals: ops
 - Link: https://www.malaymail.com/news/malaysia/2026/12/31/sixteen-days-on-sabah-firefighters-battle-final-5pc-of-kayu-madang-landfill-blaze/249121
 - Possible earlier reports: 2026-12-29 Bernama: Firefighting Operations At Kayu Madang Landfill Progressing Well - DBKK; 2026-12-30 Bernama: Kayu Madang Landfill Fire: Firefighting Efforts Focus On Phase 1 – DBKK
 - Lead: A total of 95 per cent of the 8.9-hectare area affected by the fire at the Kayu Madang landfill in Telipok near here had been successfully extinguished after 16 days of firefighting operations.
 
-### 65. UMNO tunggu Perhimpunan Agung Khas, paksa Anwar buat keputusan - Azmi Hassan
+### 68. UMNO tunggu Perhimpunan Agung Khas, paksa Anwar buat keputusan - Azmi Hassan
 
-- Sinar Harian (tier 1, ms), 2026-12-31T17:20:00+08:00. Relevance 12, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-31T17:20:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810668/berita/politik/umno-tunggu-perhimpunan-agung-khas-paksa-anwar-buat-keputusan---azmi-hassan
 - Possible earlier reports: 2026-12-28 Sinar Harian: Titah Agong mampu kurangkan desakan bubar Parlimen - Azmi Hassan; 2026-12-30 Sinar Harian: Rombakan Kabinet: Pemimpin UMNO tunggu keputusan MKT malam ini
 - Lead: Tindakan UMNO menunggu Perhimpunan Agung Khas pada 9 Januari 2027 bagi memuktamadkan penglibatan parti itu dalam Kabinet Kerajaan Persekutuan merupakan keputusan strategik.Felo Majlis Profesor…
 
-### 66. Majoriti Parlimen bukan ukuran kepercayaan rakyat terhadap Anwar – Wan Saiful
+### 69. Majoriti Parlimen bukan ukuran kepercayaan rakyat terhadap Anwar – Wan Saiful
 
-- Sinar Harian (tier 1, ms), 2026-12-31T16:48:00+08:00. Relevance 12, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-31T16:48:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810665/berita/politik/majoriti-parlimen-bukan-ukuran-kepercayaan-rakyat-terhadap-anwar-ndash-wan-saiful
 - Lead: Sokongan majoriti Ahli Dewan Rakyat tidak menggambarkan kepercayaan dan mandat rakyat terhadap Kerajaan Perpaduan.Ahli Parlimen Tasek Gelugor, Datuk Wan Saiful Wan Jan berkata, Perdana Menteri, Datuk…
 
-### 67. Fighting corruption is everyone’s business, MACC chief reminds Malaysians heading into 2027
+### 70. Fighting corruption is everyone’s business, MACC chief reminds Malaysians heading into 2027
 
 - Malay Mail (tier 2, en), 2026-12-31T15:49:00+08:00. Relevance 12, confidence 0.8.
 - Signals: integrity
 - Link: https://www.malaymail.com/news/malaysia/2026/12/31/fighting-corruption-is-everyones-business-macc-chief-reminds-malaysians-heading-into-2027/249100
 - Lead: Combating corruption and fostering a culture of integrity require more strategic, bold and effective approaches, as well as the involvement of all levels of society in addressing increasingly complex…
-
-### 68. 'UMNO cetus ketidaktentuan politik, pertikai pula rombakan Kabinet'
-
-- Sinar Harian (tier 1, ms), 2026-12-31T15:41:00+08:00. Relevance 12, confidence 0.9.
-- Signals: policy
-- Link: https://www.sinarharian.com.my/article/810655/berita/politik/umno-cetus-ketidaktentuan-politik-pertikai-pula-rombakan-kabinet
-- Possible earlier reports: 2026-12-29 Sinar Harian: Anwar nafi keputusan gugurkan Ahmad Zahid sebagai TPM cetus kemelut politik; 2026-12-29 Free Malaysia Today: Pemimpin Umno dakwa rombakan Kabinet Anwar percaturan dendam politik; 2026-12-29 Sinar Harian: Rombakan Kabinet dilihat dendam politik terhadap UMNO, BN - Shaiful Hazizy
-- Lead: UMNO tidak seharusnya terus mencetuskan ketidaktentuan politik dengan mempertikaikan rombakan kecil Kabinet atas alasan bercanggah dengan status quo Kerajaan Persekutuan.Timbalan Setiausaha Agung…
-
-### 69. Political stability alone isn’t enough — Sabahans must see results, says Hajiji in New Year message
-
-- Malay Mail (tier 2, en), 2026-12-31T15:23:00+08:00. Relevance 12, confidence 0.8.
-- Signals: integrity
-- Link: https://www.malaymail.com/news/malaysia/2026/12/31/political-stability-alone-isnt-enough-sabahans-must-see-results-says-hajiji-in-new-year-message/249092
-- Lead: Political stability, which is the cornerstone of continuity in Sabah’s development, must be accompanied by good governance, integrity and accountability to ensure that the people benefit from…
-
-### 70. SPRM tegas banteras rasuah, salah guna kuasa sepanjang 2026
-
-- Utusan Malaysia (tier 1, ms), 2026-12-31T14:50:09+08:00. Relevance 12, confidence 0.9.
-- Signals: integrity
-- Link: https://www.utusan.com.my/nasional/2026/12/sprm-tegas-banteras-rasuah-salah-guna-kuasa-sepanjang-2026/
-- Lead: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) terus memperkukuh usaha membanteras rasuah dan salah guna kuasa menerusi pelbagai operasi berprofil tinggi sepanjang 2026.
