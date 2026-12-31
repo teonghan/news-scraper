@@ -1,8 +1,8 @@
 # UTM risk brief feed
 
-- As of: 2026-12-31T09:00:31+08:00 (MYT). Window: last 24 hours, from 2026-12-30T09:00:31+08:00.
-- Stories in window: 247. Relevant: 106. Listed below: 70. Duplicates merged: 46. UTM named: 1. UTM/HE-linked: 20.
-- Feeds OK: 13 of 13.
+- As of: 2026-12-31T09:47:22+08:00 (MYT). Window: last 24 hours, from 2026-12-30T09:47:22+08:00.
+- Stories in window: 254. Relevant: 104. Listed below: 70. Duplicates merged: 46. UTM named: 1. UTM/HE-linked: 20.
+- Feeds OK: 12 of 13. Failed: Bernama.
 - Schema 2.2. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 
 ## Stories (UTM/HE-linked first, then by relevance)
@@ -77,70 +77,71 @@
 - Link: https://www.malaymail.com/news/malaysia/2026/12/30/zambry-bows-out-as-higher-education-minister-wishes-successor-lukanisman-well/248918
 - Lead: Former Higher Education Minister Datuk Seri Zambry Abd Kadir has thanked Prime Minister Datuk Seri Anwar Ibrahim for the trust placed in him to serve in the Cabinet for almost four years. He said he had carried out the responsibilities entrusted to him with a strong sense of duty, commitment and sincerity in the interests of the country and its people.
 
-### 11. Awan AI Berdaulat perlu buka akses teknologi kepada pemain tempatan
+### 11. Pahang tubuh tabung khas bantu kebajikan mahasiswa
+
+- Sinar Harian (tier 1, ms), 2026-12-31T09:05:00+08:00. Relevance 30, confidence 0.9. Utm/he link, new this run.
+- Signals: he_sector, students
+- Link: https://www.sinarharian.com.my/article/810541/berita/nasional/pahang-tubuh-tabung-khas-bantu-kebajikan-mahasiswa
+- Lead: Kerajaan Negeri Pahang melancarkan Inisiatif Cakna Bakti Negeri Siswa Universiti Teknologi MARA (UiTM) Se-Malaysia sebanyak RM100,000 bagi membantu kebajikan mahasiswa anak Pahang yang melanjutkan pengajian di universiti tersebut.Menteri Besar Pahang, Datuk Seri Wan Rosdy Wan Ismail berkata, bentuk bantuan yang disediakan ialah sumbangan wang kepada mahasiswa yang kurang berkemampuan, ditimpa kemalangan atau…
+
+### 12. Awan AI Berdaulat perlu buka akses teknologi kepada pemain tempatan
 
 - Utusan Malaysia (tier 1, ms), 2026-12-31T06:50:35+08:00. Relevance 28, confidence 0.9. Utm/he link.
 - Signals: he_sector, funding
 - Link: https://www.utusan.com.my/ekonomi/2026/12/awan-ai-berdaulat-perlu-buka-akses-teknologi-kepada-pemain-tempatan/
 - Lead: Pembangunan Awan AI Berdaulat di bawah Belanjawan 2027 perlu disusuli langkah pelaksanaan yang memastikan universiti, syarikat pemula dan penyelidik tempatan mendapat akses kepada infrastruktur pengkomputeran berkapasiti tinggi. Pengarah Institut Kecerdasan Buatan dan Data Raya (AIBIG), Universiti Malaysia Kelantan (UMK), Prof. Madya Ts.
 
-### 12. Hukuman jel bekas anggota peronda polis lakukan persetubuhan luar tabii, cabul pelajar kekal
+### 13. Hukuman jel bekas anggota peronda polis lakukan persetubuhan luar tabii, cabul pelajar kekal
 
 - Sinar Harian (tier 1, ms), 2026-12-30T16:54:00+08:00. Relevance 25, confidence 0.9. Utm/he link.
 - Signals: students, safety_death
 - Link: https://www.sinarharian.com.my/article/810542/berita/semasa/hukuman-jel-bekas-anggota-peronda-polis-lakukan-persetubuhan-luar-tabii-cabul-pelajar-kekal
 - Lead: Mahkamah Tinggi Taiping mengekalkan hukuman penjara tujuh tahun dan dua sebatan terhadap bekas anggota peronda polis kerana melakukan persetubuhan luar tabii dan mencabul dua pelajar kolej komuniti di kawasan kilang di Kamunting, Perak, enam tahun lepas.Pesuruhjaya Kehakiman Syed Faisal Syed Amir memutuskan demikian selepas mengetepikan rayuan Muhammad Fadhliluddin Abdul Kadir, 33, terhadap keputusan Mahkamah Sesyen…
 
-### 13. Mangsa banjir empat negeri turun 3,608 orang
+### 14. Mangsa banjir empat negeri turun 3,608 orang
 
 - Utusan Malaysia (tier 1, ms), 2026-12-30T17:41:06+08:00. Relevance 22, confidence 0.9. Utm/he link.
 - Signals: campus_geo, env_health
 - Link: https://www.utusan.com.my/nasional/2026/12/mangsa-banjir-empat-negeri-turun-3608-orang/
 - Lead: Jumlah mangsa banjir di Terengganu, Pahang, Johor dan Perak yang masih berlindung di pusat pemindahan sementara (PPS) berkurangan kepada 3,608 orang petang ini, berbanding 4,027 orang pagi tadi. Di Johor, jumlah mangsa banjir menurun kepada 496 orang daripada 142 keluarga setakat 4 petang, berbanding 529 daripada 150 keluarga pagi tadi, susulan penutupan PPS Sekolah Kebangsaan (SK) Tenglu di Mersing.
 
-### 14. Nasihat ibu kunci kejayaan Maheswaran
+### 15. Nasihat ibu kunci kejayaan Maheswaran
 
 - Utusan Malaysia (tier 1, ms), 2026-12-31T07:38:22+08:00. Relevance 20, confidence 0.9. Utm/he link.
 - Signals: he_sector
 - Link: https://www.utusan.com.my/nasional/2026/12/nasihat-ibu-kunci-kejayaan-maheswaran/
 - Lead: Pengorbanan seorang ibu yang tidak pernah mengenal erti putus asa dalam memperjuangkan pendidikan anak-anak menjadi tunjang kejayaan Maheswaran Shilowaras, 24, meraih Anugerah Pro-Canselor UCYP University.
 
-### 15. Universiti Malaysia Sabah gets 1,010 new Wi-Fi access points
+### 16. Universiti Malaysia Sabah gets 1,010 new Wi-Fi access points
 
 - Daily Express Malaysia (tier 3, en), 2026-12-30T23:28:00+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiV0FVX3lxTE81OVBxOVZIYzlfaEFMZ1BjT1RydUtrYTE5Yzg4MkZXenFwZ0J1d296TVNxcVZMamdZSUpsTjdUN0VRazZhbFFPaUlZbHpaaHlDcktDRkw1UQ?oc=5
 
-### 16. Ex-cop’s conviction for sexual offences against college girls upheld
+### 17. Ex-cop’s conviction for sexual offences against college girls upheld
 
 - Free Malaysia Today (tier 2, en), 2026-12-30T18:09:00+08:00. Relevance 20, confidence 0.8. Utm/he link.
 - Signals: students, reputation
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/30/ex-cop-s-conviction-for-sexual-offences-against-college-girls-upheld
 - Lead: The High Court in Taiping upheld the sentence of seven years in prison and two strokes of the cane imposed on former policeman Fadhliluddin Abdul Kadir. PETALING JAYA: The High Court in Taiping has upheld a former policeman's conviction for having unnatural sex and using criminal force to outrage the modesty of two female college students six years ago.
 
-### 17. UNIMAS tuan rumah Mesyuarat Majlis Kesihatan Universiti Awam Malaysia
+### 18. UNIMAS tuan rumah Mesyuarat Majlis Kesihatan Universiti Awam Malaysia
 
 - Saluran 122 (tier 3, ms), 2026-12-30T14:48:00+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2F6dUV0YnJaQk5ldmMyTkRqU3VXZUt4a3FJaWtrcThOWlpXcmFoUnpwZXQ3cnlveXFKRFpMMGNmSUFCLXJyUHJmb0Jaa3dQcDZGYlhIWnNnc1FMcUJVdnZCaTBRTEM4dHBQVHBwUi1VUl9lQXFaU3FaWGJYTFFkYmlGNGJTcld3ZDZYSnp1WHBUODFpRU1HREVnRFlUTjFKWjFQaUM3ZUlJdw?oc=5
 
-### 18. Tiga tahun teraju KPT, Zambry mohon maaf atas kekurangan
+### 19. Tiga tahun teraju KPT, Zambry mohon maaf atas kekurangan
 
 - Kosmo Online (tier 2, ms), 2026-12-30T11:23:00+08:00. Relevance 20, confidence 0.72. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPUFRXWVdUYTZMZ3dWZnlZczBiRXM3M2F3SHFORzIyNEkyMnhvQzFtbjVvOXJ4Mk45U2NQd1NuU3J2T0h1bWdaWmJPcEZYVUdxeDBRNUVfSFVtbS1CYW9jSnZxR2xTaUZmZ1J0RzdiZjNKRWdfTXV2NTdvNlFMbmtJdDdzb091VzVkalFfUWdrWWs5UFVYc1hB?oc=5
 
-### 19. Exiting Higher Education Minister Appreciates Opportunity Given To Serve
+### 20. Exiting Higher Education Minister Appreciates Opportunity Given To Serve
 
 - BusinessToday Malaysia (tier 3, en), 2026-12-30T10:54:18+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR2VaYjYtaTFRS3dvckR5dy1waGh6ZmlYQV85Y1JVR3puYVNncWJyRUJ3RGJEakdJTVFKNEt4QllFVVJDRGZLdnZOajh3MkRWendWOG5KeG83aHZ2OHdULUxDVGtYNWQxNXhKVTNuN29uaEt6YUdsSDhDeEpiWFdXUTBTeTZhUFg1ZTZ2VGl4d04zZjB6ZWVrTkNPNEJ0S2JxS2VsVUpQZmx3X3hlZFdMQzAyZkxtV2Z4?oc=5
-
-### 20. Bukan lagi Menteri KPT, Zambry titip pesanan buat pengganti
-
-- Newswav (tier 3, ms), 2026-12-30T09:20:55+08:00. Relevance 20, confidence 0.62. Utm/he link.
-- Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxPNlIwQWdUMGFDSEJ3SnBKa3lrWmdEZlNMRDNmbWh6U05tUVRhNW9GMHd4SXJsYTVoZXFhaUJQN0tLclhBNXhscl9RYjR4OVV3MzdYQjBYd2ZNQmdGdVdrc2paSlZXTVlXMHRocGRnV0p2RkpjS3VQb2xFT1Q0OWQ1RXIzd0pNaHdjM2RyZ3FNUUM5NXNxLXlYcEVDaFBaT0Jn?oc=5
 
 ### 21. Perniagaan perlu perkukuh keselamatan siber pihak ketiga
 
@@ -233,7 +234,7 @@
 
 ### 34. One Killed, 52 Wounded As Shelling Hits Residential Areas In Yemen's Taiz
 
-- Bernama (tier 1, en), 2026-12-31T09:00:31+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-31T09:00:31+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2653458
 - Lead: ISTANBUL, Dec 31 (Bernama-Anadolu) -- One civilian was killed and 52 others were wounded in the besieged Yemeni city of Taiz on Wednesday, including seven children and six women, in missile and…
@@ -252,7 +253,7 @@
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/30/mother-killed-three-year-old-daughter-seriously-injured-after-lorry-driven-by-husband-overturns-in-rembau/249004)
 - Lead: A woman died and her three-year-old daughter sustained serious injuries after the lorry they were travelling in skidded and overturned at Kilometre 36 of the Seremban–Tampin road, near Taman Nilam,…
 
-### 37. Singapore Banks To Compensate Customers For Cybersecurity Breach Losses Ã¢ÂÂ ABS
+### 37. Singapore Banks To Compensate Customers For Cybersecurity Breach Losses – ABS
 
 - Bernama (tier 1, en), 2026-12-30T22:21:07+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
@@ -339,7 +340,7 @@
 
 ### 49. Johari to abide by Agong’s order to stay in Cabinet
 
-- Free Malaysia Today (tier 2, en), 2026-12-31T08:35:55+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-31T08:35:55+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/johari-to-abide-by-agong-s-order-to-stay-in-cabinet
 - Lead: Umno vice-president Johari Ghani said he will remain as investment, trade and industry minister.
