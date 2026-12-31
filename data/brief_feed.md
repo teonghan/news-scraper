@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2026-12-31T08:45:05+08:00 (MYT). Window: last 24 hours, from 2026-12-30T08:45:05+08:00.
-- Stories in window: 239. Relevant: 103. Listed below: 70. Duplicates merged: 43. UTM named: 1. UTM/HE-linked: 20.
+- As of: 2026-12-31T09:00:31+08:00 (MYT). Window: last 24 hours, from 2026-12-30T09:00:31+08:00.
+- Stories in window: 247. Relevant: 106. Listed below: 70. Duplicates merged: 46. UTM named: 1. UTM/HE-linked: 20.
 - Feeds OK: 13 of 13.
 - Schema 2.2. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 
@@ -15,9 +15,10 @@
 
 ### 2. Kedudukan politik UMNO semakin lemah, jika keluar kerajaan boleh jejaskan sokongan Melayu – Penganalisis
 
-- Utusan Malaysia (tier 1, ms), 2026-12-30T15:33:06+08:00. Relevance 35, confidence 0.9. Utm/he link, new this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-30T15:33:06+08:00. Relevance 35, confidence 0.95. Utm/he link.
 - Signals: he_sector, safety_death
 - Link: https://www.utusan.com.my/nasional/2026/12/kedudukan-politik-umno-semakin-lemah-jika-keluar-kerajaan-boleh-jejaskan-sokongan-melayu-penganalisis/
+- Also reported by: Sinar Harian (https://www.sinarharian.com.my/article/810595/berita/politik/kedudukan-umno-semakin-lemah-jika-keluar-kerajaan-boleh-jejas-sokongan-melayu-ndash-penganalisis)
 - Lead: Kedudukan politik UMNO dijangka semakin lemah sekiranya parti itu mengambil keputusan untuk meninggalkan Kerajaan Perpaduan kerana sekian lama terbiasa dengan kedudukan dan kuasa dalam pentadbiran negara. Naib Canselor Universiti Antarabangsa MAIWP, Prof. Dr.
 
 ### 3. Zambry minta henti fitnah kaitkan pengguguran dengan GPS, GRS
@@ -78,7 +79,7 @@
 
 ### 11. Awan AI Berdaulat perlu buka akses teknologi kepada pemain tempatan
 
-- Utusan Malaysia (tier 1, ms), 2026-12-31T06:50:35+08:00. Relevance 28, confidence 0.9. Utm/he link, new this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-31T06:50:35+08:00. Relevance 28, confidence 0.9. Utm/he link.
 - Signals: he_sector, funding
 - Link: https://www.utusan.com.my/ekonomi/2026/12/awan-ai-berdaulat-perlu-buka-akses-teknologi-kepada-pemain-tempatan/
 - Lead: Pembangunan Awan AI Berdaulat di bawah Belanjawan 2027 perlu disusuli langkah pelaksanaan yang memastikan universiti, syarikat pemula dan penyelidik tempatan mendapat akses kepada infrastruktur pengkomputeran berkapasiti tinggi. Pengarah Institut Kecerdasan Buatan dan Data Raya (AIBIG), Universiti Malaysia Kelantan (UMK), Prof. Madya Ts.
@@ -92,21 +93,21 @@
 
 ### 13. Mangsa banjir empat negeri turun 3,608 orang
 
-- Utusan Malaysia (tier 1, ms), 2026-12-30T17:41:06+08:00. Relevance 22, confidence 0.9. Utm/he link, new this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-30T17:41:06+08:00. Relevance 22, confidence 0.9. Utm/he link.
 - Signals: campus_geo, env_health
 - Link: https://www.utusan.com.my/nasional/2026/12/mangsa-banjir-empat-negeri-turun-3608-orang/
 - Lead: Jumlah mangsa banjir di Terengganu, Pahang, Johor dan Perak yang masih berlindung di pusat pemindahan sementara (PPS) berkurangan kepada 3,608 orang petang ini, berbanding 4,027 orang pagi tadi. Di Johor, jumlah mangsa banjir menurun kepada 496 orang daripada 142 keluarga setakat 4 petang, berbanding 529 daripada 150 keluarga pagi tadi, susulan penutupan PPS Sekolah Kebangsaan (SK) Tenglu di Mersing.
 
 ### 14. Nasihat ibu kunci kejayaan Maheswaran
 
-- Utusan Malaysia (tier 1, ms), 2026-12-31T07:38:22+08:00. Relevance 20, confidence 0.9. Utm/he link, new this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-31T07:38:22+08:00. Relevance 20, confidence 0.9. Utm/he link.
 - Signals: he_sector
 - Link: https://www.utusan.com.my/nasional/2026/12/nasihat-ibu-kunci-kejayaan-maheswaran/
 - Lead: Pengorbanan seorang ibu yang tidak pernah mengenal erti putus asa dalam memperjuangkan pendidikan anak-anak menjadi tunjang kejayaan Maheswaran Shilowaras, 24, meraih Anugerah Pro-Canselor UCYP University.
 
 ### 15. Universiti Malaysia Sabah gets 1,010 new Wi-Fi access points
 
-- Daily Express Malaysia (tier 3, en), 2026-12-30T23:28:00+08:00. Relevance 20, confidence 0.62. Utm/he link, new this run.
+- Daily Express Malaysia (tier 3, en), 2026-12-30T23:28:00+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiV0FVX3lxTE81OVBxOVZIYzlfaEFMZ1BjT1RydUtrYTE5Yzg4MkZXenFwZ0J1d296TVNxcVZMamdZSUpsTjdUN0VRazZhbFFPaUlZbHpaaHlDcktDRkw1UQ?oc=5
 
@@ -143,14 +144,14 @@
 
 ### 21. Perniagaan perlu perkukuh keselamatan siber pihak ketiga
 
-- Utusan Malaysia (tier 1, ms), 2026-12-31T06:52:03+08:00. Relevance 30, confidence 0.9. New this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-31T06:52:03+08:00. Relevance 30, confidence 0.9.
 - Signals: cyber, safety_death
 - Link: https://www.utusan.com.my/ekonomi/2026/12/perniagaan-perlu-perkukuh-keselamatan-siber-pihak-ketiga/
 - Lead: Perniagaan di Malaysia perlu memperkukuh kawalan keselamatan siber terhadap pembekal dan rakan penyedia perkhidmatan bagi mengurangkan risiko serangan yang boleh menjejaskan operasi serta mendedahkan data pelanggan.
 
 ### 22. Dua cedera letupan bom sasar anggota polis di Yala
 
-- Utusan Malaysia (tier 1, ms), 2026-12-30T17:34:18+08:00. Relevance 27, confidence 0.9. New this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-30T17:34:18+08:00. Relevance 27, confidence 0.9.
 - Signals: ops, safety_death
 - Link: https://www.utusan.com.my/nasional/2026/12/dua-cedera-letupan-bom-sasar-anggota-polis-di-yala/
 - Lead: YALA (THAILAND): Dua anggota pasukan keselamatan Thailand cedera dalam satu letupan bom buatan sendiri (IED) yang ditanam di tepi jalan di Mukim Mae Wad, Daerah Thanto, 67 kilometer dari sini, hari ini. Kejadian kira-kira pukul 1.20 tengah hari tadi menyasarkan kenderaan peronda polis menyebabkan Sarjan Mejar Theeradet Prommek dan Sarjan Mejar Saranyu Thongyu, cedera.
@@ -171,7 +172,7 @@
 
 ### 25. Bank sahkan simpanan pelanggan kekal selamat
 
-- Utusan Malaysia (tier 1, ms), 2026-12-31T07:01:53+08:00. Relevance 23, confidence 0.9. New this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-31T07:01:53+08:00. Relevance 23, confidence 0.9.
 - Signals: cyber, funding
 - Link: https://www.utusan.com.my/ekonomi/2026/12/bank-sahkan-simpanan-pelanggan-kekal-selamat/
 - Lead: Pelanggan bank boleh terus menggunakan perkhidmatan perbankan dengan yakin kerana deposit dan dana mereka kekal selamat meskipun beberapa perkhidmatan digital mungkin mengalami gangguan sementara susulan peningkatan tahap ancaman keselamatan siber negara.
@@ -219,7 +220,7 @@
 
 ### 32. Beyond Viral ‘Strawberry Matcha’: A Glimpse Into Japan’s 400-Year-Old Tea Ceremony Chado
 
-- Bernama (tier 1, en), 2026-12-30T13:44:09+08:00. Relevance 18, confidence 0.82. New this run.
+- Bernama (tier 1, en), 2026-12-30T13:44:09+08:00. Relevance 18, confidence 0.82.
 - Signals: intl, reputation
 - Link: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZLWlUNzRLMGVjZ0VxVmhpZmxHR3dhSDJxWlkyR1BCM052SGljRmllY2ZjTWxIQlJiUUVIWk8yWTdTRnNUZHRNXzlRblhLRlNMMkFmOUpicnNYVVdkQWc?oc=5
 
@@ -230,230 +231,244 @@
 - Link: https://www.sinarharian.com.my/article/810563/berita/nasional/akta-jenayah-siber-2026-berkuat-kuasa-1-januari-perluas-skop-kesalahan-siber---mkn
 - Lead: Akta Jenayah Siber 2026 (Akta 889) yang memperluas skop kesalahan jenayah siber termasuk pemalsuan berkaitan komputer, penipuan komputer dan penyalahgunaan teknologi kecerdasan buatan (AI), akan mula…
 
-### 34. MATTA Monitoring Cyberattack Affecting Travel, Ticketing Agents
+### 34. One Killed, 52 Wounded As Shelling Hits Residential Areas In Yemen's Taiz
 
-- Bernama (tier 1, en), 2026-12-31T01:22:38+08:00. Relevance 15, confidence 0.82. New this run.
+- Bernama (tier 1, en), 2026-12-31T09:00:31+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Signals: safety_death
+- Link: http://www.bernama.com/en/news.php?id=2653458
+- Lead: ISTANBUL, Dec 31 (Bernama-Anadolu) -- One civilian was killed and 52 others were wounded in the besieged Yemeni city of Taiz on Wednesday, including seven children and six women, in missile and…
+
+### 35. MATTA Monitoring Cyberattack Affecting Travel, Ticketing Agents
+
+- Bernama (tier 1, en), 2026-12-31T01:22:38+08:00. Relevance 15, confidence 0.82.
 - Signals: cyber
 - Link: https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Q3FKWlVrU3Z5MDEwOFYtNVFubl9fVGxkSmFIbVpPY2w3Zm12aExmRG1BMk5SMHpnS0o2U1Y1WnVWY2J6OFpQZzFHWFNOaHJ6YUdwQzRCZFU5TFBvUzMzdnhSY3Q?oc=5
 
-### 35. Woman Killed, Three-Year-Old Daughter Seriously Injured After Lorry Overturns In Rembau
+### 36. Woman Killed, Three-Year-Old Daughter Seriously Injured After Lorry Overturns In Rembau
 
-- Bernama (tier 1, en), 2026-12-31T01:11:04+08:00. Relevance 15, confidence 0.95. New this run.
+- Bernama (tier 1, en), 2026-12-31T01:11:04+08:00. Relevance 15, confidence 0.95.
 - Signals: safety_death
 - Link: https://news.google.com/rss/articles/CBMia0FVX3lxTFBoeHNzVGlvbkE1MnZvQmwyMVRFTk5HeHA3bkNlOVpWa1ZYa0NWZkZ1RTBpZm9YTE5Ga2REeVVqcmhzMnpmcnJYaHVlczA4ejNwaGptMFl6U3pUQ045UzNaLW9QUzRqWlJDYnhF?oc=5
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/30/mother-killed-three-year-old-daughter-seriously-injured-after-lorry-driven-by-husband-overturns-in-rembau/249004)
 - Lead: A woman died and her three-year-old daughter sustained serious injuries after the lorry they were travelling in skidded and overturned at Kilometre 36 of the Seremban–Tampin road, near Taman Nilam,…
 
-### 36. Singapore Banks To Compensate Customers For Cybersecurity Breach Losses Ã¢ÂÂ ABS
+### 37. Singapore Banks To Compensate Customers For Cybersecurity Breach Losses Ã¢ÂÂ ABS
 
 - Bernama (tier 1, en), 2026-12-30T22:21:07+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2653408
 - Lead: KUALA LUMPUR, Dec 30 (Bernama) -- Banks in Singapore will compensate customers for account losses arising from a breach of the banks’ cybersecurity defences or those of their outsourced service…
 
-### 37. Cyberattack On French Land Registry Potentially Exposes Data Of 35 Mln Property Owners
+### 38. Cyberattack On French Land Registry Potentially Exposes Data Of 35 Mln Property Owners
 
 - Bernama (tier 1, en), 2026-12-30T22:21:07+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: cyber
 - Link: http://www.bernama.com/en/news.php?id=2653399
 - Lead: ISTANBUL, Dec 30 (Bernama-Anadolu) -- The personal data of around 35 million property owners in France may have been compromised in a cyberattack targeting the country's official land registry…
 
-### 38. Bayi ditemui maut dalam plastik sampah, dua wanita termasuk ibu mangsa ditahan
+### 39. Bayi ditemui maut dalam plastik sampah, dua wanita termasuk ibu mangsa ditahan
 
 - Sinar Harian (tier 1, ms), 2026-12-30T22:09:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810566/berita/semasa/bayi-ditemui-maut-dalam-plastik-sampah-dua-wanita-termasuk-ibu-ditahan
 - Lead: Polis menahan dua wanita termasuk ibu kepada bayi perempuan, yang ditemukan maut di dalam plastik sampah di kawasan sebuah kondominium di Puchong Utama, Selangor pagi tadi bagi membantu…
 
-### 39. Ibu maut, anak tiga tahun parah treler dinaiki terbalik
+### 40. Ibu maut, anak tiga tahun parah treler dinaiki terbalik
 
 - Sinar Harian (tier 1, ms), 2026-12-30T20:43:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810560/berita/semasa/ibu-maut-anak-tiga-tahun-parah-treler-dinaiki-terbalik
 - Lead: Seorang ibu maut, manakala anak perempuannya yang berusia tiga tahun parah selepas treler dinaiki mereka terbabas sebelum terbalik di Kilometer 36 Jalan Seremban-Tampin, berhampiran Taman Nilam,…
 
-### 40. Duit rakyat dalam bank selamat, tiada kes kehilangan wang - Johan
+### 41. Duit rakyat dalam bank selamat, tiada kes kehilangan wang - Johan
 
 - Sinar Harian (tier 1, ms), 2026-12-30T20:21:00+08:00. Relevance 15, confidence 0.9.
 - Signals: cyber
 - Link: https://www.sinarharian.com.my/article/810556/berita/nasional/duit-rakyat-dalam-bank-selamat-tiada-kes-kehilangan-wang---johan
 - Lead: Wang rakyat dalam sistem perbankan negara kekal selamat dan tiada kes kehilangan wang dilaporkan setakat ini walaupun terdapat peningkatan ancaman keselamatan siber sejak kebelakangan ini.Menteri…
 
-### 41. Ex-bilal ordered to pay RM240,000 damages over ‘missing’ mosque funds
+### 42. Ex-bilal ordered to pay RM240,000 damages over ‘missing’ mosque funds
 
 - Free Malaysia Today (tier 2, en), 2026-12-30T19:59:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/30/ex-bilal-ordered-to-pay-rm240-000-damages-over-missing-mosque-funds
 - Lead: Ramly Othman (in yellow checked shirt), Rodzi Man (in blue shirt) and Arif Shah Dahalil (standing behind Ramly) with lawyer R Sagthiyaraj at the Kulim sessions court.
 
-### 42. Lelaki tinggal sendirian ditemukan meninggal dunia dalam rumah
+### 43. Lelaki tinggal sendirian ditemukan meninggal dunia dalam rumah
 
 - Sinar Harian (tier 1, ms), 2026-12-30T19:55:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.sinarharian.com.my/article/810554/berita/semasa/lelaki-tinggal-sendirian-ditemukan-meninggal-dunia-dalam-rumah
 - Lead: Seorang lelaki yang dipercayai meninggal dunia sejak kira-kira dua minggu lalu dijumpai dalam bilik tidur rumahnya di Kampung Baru Semenyih, di sini pada Selasa.Ketua Polis Daerah Kajang, Asisten…
 
-### 43. Matta: Travel agents may be left to foot the bill for fraudulent tickets after reported cyberattack
+### 44. Matta: Travel agents may be left to foot the bill for fraudulent tickets after reported cyberattack
 
 - Malay Mail (tier 2, en), 2026-12-30T18:33:00+08:00. Relevance 15, confidence 0.8.
 - Signals: cyber
 - Link: https://www.malaymail.com/news/malaysia/2026/12/30/matta-travel-agents-may-be-left-to-foot-the-bill-for-fraudulent-tickets-after-reported-cyberattack/248983
 - Lead: The Malaysian Association of Tour and Travel Agents (Matta) is closely monitoring a reported cyberattack on travel and ticketing agents involving compromised ticketing systems, fraudulent…
 
-### 44. Warga emas maut kereta Perodua Viva dipandu terjunam ke dalam tali air
+### 45. Warga emas maut kereta Perodua Viva dipandu terjunam ke dalam tali air
 
-- Utusan Malaysia (tier 1, ms), 2026-12-30T16:17:35+08:00. Relevance 15, confidence 0.95. New this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-30T16:17:35+08:00. Relevance 15, confidence 0.95.
 - Signals: safety_death
 - Link: https://www.utusan.com.my/nasional/2026/12/warga-emas-maut-kereta-perodua-viva-dipandu-terjunam-ke-dalam-tali-air/
 - Also reported by: Sinar Harian (https://www.sinarharian.com.my/article/810535/berita/semasa/pesara-maut-kereta-terjunam-dalam-tali-air)
 - Lead: Seorang lelaki warga emas maut selepas kereta Perodua Viva dipandunya terjunam ke dalam tali air di Kampung Gong Duek, di sini hari ini.
 
-### 45. Boy in Toyota Hilux carrying eight dies in Sabah crash involving SUV and motorcycle
+### 46. Boy in Toyota Hilux carrying eight dies in Sabah crash involving SUV and motorcycle
 
 - Malay Mail (tier 2, en), 2026-12-30T13:22:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.malaymail.com/news/malaysia/2026/12/30/boy-in-toyota-hilux-carrying-eight-dies-in-sabah-crash-involving-suv-and-motorcycle/248946
 - Lead: A boy was killed in a road accident involving three vehicles at Jalan Kimanis-Keningau yesterday evening.
 
-### 46. Driver burnt to death in Bintulu crash
+### 47. Driver burnt to death in Bintulu crash
 
 - Free Malaysia Today (tier 2, en), 2026-12-30T12:22:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/30/driver-burnt-to-death-in-bintulu-crash
 - Lead: Firefighters putting out the vehicle fire in Bintulu, Sarawak, shortly after midnight last night.
 
-### 47. Motorist burnt to death as Proton Saga bursts into flames after midnight crash in Bintulu
+### 48. Motorist burnt to death as Proton Saga bursts into flames after midnight crash in Bintulu
 
 - Malay Mail (tier 2, en), 2026-12-30T11:21:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.malaymail.com/news/malaysia/2026/12/30/motorist-burnt-to-death-as-proton-saga-bursts-into-flames-after-midnight-crash-in-bintulu/248923
 - Lead: A motorist was burnt to death after the car caught fire following an accident with a four-wheel-drive (4WD) vehicle in front of Maktab Rendah Sains MARA (MRSM) Bintulu around midnight.
 
-### 48. AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027
+### 49. Johari to abide by Agong’s order to stay in Cabinet
 
-- Malay Mail (tier 2, en), 2026-12-31T07:00:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-31T08:35:55+08:00. Relevance 12, confidence 0.8. New this run.
+- Signals: policy
+- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/johari-to-abide-by-agong-s-order-to-stay-in-cabinet
+- Lead: Umno vice-president Johari Ghani said he will remain as investment, trade and industry minister.
+
+### 50. AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027
+
+- Malay Mail (tier 2, en), 2026-12-31T07:00:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/31/ai-subscriptions-pet-vaccinations-and-sports-shoes-the-new-tax-reliefs-awaiting-malaysians-in-2027/248927
 - Lead: Malaysia ushers in 2027 with a series of initiatives, regulations and policy changes aimed at strengthening the economy, enhancing governance and improving the well-being of Malaysians.
 
-### 49. Lima menteri BN setuju kembali
+### 51. Lima menteri BN setuju kembali
 
-- Utusan Malaysia (tier 1, ms), 2026-12-31T06:50:56+08:00. Relevance 12, confidence 0.9. New this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-31T06:50:56+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.utusan.com.my/nasional/2026/12/lima-menteri-bn-setuju-kembali/
 - Lead: Sekurang-ku­rang­­nya lima menteri Barisan Na­sio­nal (BN) sudah menyatakan kesediaan kembali ke Jemaah Menteri, selaras titah Yang di-Pertuan Agong, Sul­tan Ibrahim dan rombakan ke­cil Kabinet oleh…
 
-### 50. Cybercrimes Act 2026 To Take Effect On Jan 1, Expands Scope Of Offences
+### 52. Cybercrimes Act 2026 To Take Effect On Jan 1, Expands Scope Of Offences
 
-- Bernama (tier 1, en), 2026-12-31T01:23:08+08:00. Relevance 12, confidence 0.82. Developing, new this run.
+- Bernama (tier 1, en), 2026-12-31T01:23:08+08:00. Relevance 12, confidence 0.82. Developing.
 - Signals: policy
 - Link: https://news.google.com/rss/articles/CBMia0FVX3lxTFBhSlNpQ3FubzFWY1J5VGNZOWRTTWk4QW8xM2VQM2lzV2dwZU9mNkdfeFBKcTBFQkkzYS1xSHFBQmd2YW1YT1prVVJnSEFFSU9kTEFpWXhTN2NQbUZzTFRWdTVlWFB3Yjl6anhR?oc=5
 
-### 51. Tiada jawapan kepada Anwar hari ini
+### 53. Tiada jawapan kepada Anwar hari ini
 
-- Utusan Malaysia (tier 1, ms), 2026-12-31T00:49:04+08:00. Relevance 12, confidence 0.9. New this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-31T00:49:04+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.utusan.com.my/nasional/2026/12/tiada-jawapan-kepada-anwar-hari-ini/
 - Lead: UMNO tidak akan mengemukakan sebarang jawapan kepada Perdana Menteri, Datuk Seri Anwar Ibrahim berhubung tawaran jawatan dalam Kabinet, susulan rombakan kecil yang memerlukan keputusannya hari ini.
 
-### 52. Status menteri UMNO dalam Kabinet masih jadi tanda tanya
+### 54. Status menteri UMNO dalam Kabinet masih jadi tanda tanya
 
 - Sinar Harian (tier 1, ms), 2026-12-31T00:49:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810571/berita/politik/status-menteri-umno-dalam-kabinet-masih-jadi-tanda-tanya
 - Lead: Kedudukan Menteri dan Timbalan Menteri daripada UMNO dalam Kabinet Kerajaan Persekutuan masih menjadi tanda tanya apabila parti itu menangguhkan keputusan muktamad berhubung penyertaan mereka…
 
-### 53. With Anwar’s Cabinet deadline due today, Umno says reshuffle goes against spirit of King’s decree, leaves final call to Jan 9
+### 55. With Anwar’s Cabinet deadline due today, Umno says reshuffle goes against spirit of King’s decree, leaves final call to Jan 9
 
 - Malay Mail (tier 2, en), 2026-12-31T00:19:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/31/with-anwars-cabinet-deadline-due-today-umno-says-reshuffle-goes-against-spirit-of-kings-decree-leaves-final-call-to-jan-9/249017
 - Lead: Umno has maintained that the minor Cabinet reshuffle announced by Prime Minister Datuk Seri Anwar Ibrahim contradicts the spirit of the King’s decree to maintain the status quo in the federal…
 
-### 54. UMNO junjung titah Agong tapi pertikai rombakan Kabinet PMX tidak ikut prinsip 'status quo'
+### 56. UMNO junjung titah Agong tapi pertikai rombakan Kabinet PMX tidak ikut prinsip 'status quo'
 
 - Sinar Harian (tier 1, ms), 2026-12-31T00:11:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810570/berita/politik/umno-junjung-titah-agong-tapi-pertikai-rombakan-kabinet-pmx-tidak-ikut-prinsip-status-quo
 - Lead: [DIKEMAS KINI] UMNO menjunjung titah Yang di-Pertuan Agong, Sultan Ibrahim supaya status quo Kerajaan Persekutuan dikekalkan, namun mempertikaikan tindakan Perdana Menteri, Datuk Seri Anwar Ibrahim…
 
-### 55. No Infectious Disease Outbreaks Reported At Flood Evacuation Centres - MOH
+### 57. No Infectious Disease Outbreaks Reported At Flood Evacuation Centres - MOH
 
-- Bernama (tier 1, en), 2026-12-31T00:08:13+08:00. Relevance 12, confidence 0.82. New this run.
+- Bernama (tier 1, en), 2026-12-31T00:08:13+08:00. Relevance 12, confidence 0.82.
 - Signals: env_health
 - Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oN3dVaUV3aDhscHhWUjEwMF9oeExIOFpGeDNHNVRBUVRFSnplWUt4dlNOTlpZRGFpd2RmUDRqZHpnMW9BMl9fT2NwWXNiOG9NaXpVSEhVcVZJUQ?oc=5
 
-### 56. Umno leadership defers Cabinet decision to Jan 9 assembly
+### 58. Umno leadership defers Cabinet decision to Jan 9 assembly
 
 - Free Malaysia Today (tier 2, en), 2026-12-31T00:03:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/umno-leadership-defers-to-jan-9-assembly-to-decide-next-move
 - Lead: Umno information chief Azalina Othman Said said the supreme council held that the Cabinet reshuffle contradicted the Agong’s call for the 'status quo' and agreement to a 'minor reshuffle'.
 
-### 57. Aduan sofa mendap di klinik kesihatan, PM arah tindakan segera diambil
+### 59. Aduan sofa mendap di klinik kesihatan, PM arah tindakan segera diambil
 
 - Sinar Harian (tier 1, ms), 2026-12-30T23:05:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810569/berita/nasional/aduan-sofa-mendap-di-klinik-kesihatan-pm-arah-tindakan-segera-diambil
 - Lead: Perdana Menteri, Datuk Seri Anwar Ibrahim mengarahkan Setiausaha Politiknya, Datuk Ahmad Farhan Fauzi mengambil tindakan segera berhubung aduan mengenai keadaan sofa rosak di ruang menunggu Klinik…
 
-### 58. Johari Ghani misses key Umno meeting over Cabinet shake-up, reportedly on holiday abroad
+### 60. Johari Ghani misses key Umno meeting over Cabinet shake-up, reportedly on holiday abroad
 
 - Malay Mail (tier 2, en), 2026-12-30T23:04:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/30/johari-ghani-misses-key-umno-meeting-over-cabinet-shake-up-reportedly-on-holiday-abroad/249011
 - Lead: Umno vice-president Datuk Seri Johari Abdul Ghani was absent from a special meeting of the party’s supreme council tonight as he is reportedly on holiday overseas.
 
-### 59. Kerajaan boleh tadbir tanpa penyertaan UMNO, BN dalam Kabinet - Akmal Saleh
+### 61. Kerajaan boleh tadbir tanpa penyertaan UMNO, BN dalam Kabinet - Akmal Saleh
 
 - Sinar Harian (tier 1, ms), 2026-12-30T22:58:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810567/berita/politik/kerajaan-boleh-tadbir-tanpa-penyertaan-umno-bn-dalam-kabinet---akmal-saleh
 - Lead: Pemuda UMNO berpandangan bahawa Kerajaan Persekutuan boleh terus mentadbir tanpa penyertaan UMNO dan BN dalam Kabinet.Ketuanya, Datuk Dr Muhammad Akmal Saleh berkata, Perdana Menteri, Datuk Seri…
 
-### 60. Akmal demands Umno proceed with pulling out of govt
+### 62. Akmal demands Umno proceed with pulling out of govt
 
 - Free Malaysia Today (tier 2, en), 2026-12-30T21:53:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/30/umno-youth-urges-party-to-proceed-with-pulling-out-of-govt
 - Lead: Umno Youth, led by Dr Akmal Saleh, accused the prime minister of breaching the unity government agreement signed at its formation.
 
-### 61. With 128 MPs, Anwar can govern without BN in Cabinet, says Umno Youth as it challenges reshuffle
+### 63. With 128 MPs, Anwar can govern without BN in Cabinet, says Umno Youth as it challenges reshuffle
 
 - Malay Mail (tier 2, en), 2026-12-30T21:32:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/30/with-128-mps-anwar-can-govern-without-bn-in-cabinet-says-umno-youth-as-it-challenges-reshuffle/249006
 - Lead: Prime Minister Datuk Seri Anwar Ibrahim has enough parliamentary support to govern without Umno and Barisan Nasional (BN) in his Cabinet, Umno Youth said today.
 
-### 62. UMNO dijangka terima tawaran kembali sertai Kabinet - Penganalisis
+### 64. UMNO dijangka terima tawaran kembali sertai Kabinet - Penganalisis
 
 - Sinar Harian (tier 1, ms), 2026-12-30T21:07:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810562/berita/politik/umno-dijangka-terima-tawaran-kembali-sertai-kabinet---penganalisis
 - Lead: Mesyuarat Khas Majlis Kerja Tertinggi (MKT) UMNO malam ini dijangka memutuskan untuk menerima tawaran jawatan bagi kembali menganggotai Kabinet.Penganalisis politik, Dr Mohamad Hafis Amat Simin…
 
-### 63. MACC arrests senior RMAF officer in smuggling probe
+### 65. MACC arrests senior RMAF officer in smuggling probe
 
 - Free Malaysia Today (tier 2, en), 2026-12-30T21:05:00+08:00. Relevance 12, confidence 0.8.
 - Signals: integrity
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/30/macc-arrests-senior-rmaf-officer-in-smuggling-probe
 - Lead: The suspect was arrested at about 6pm today when he turned up at the MACC headquarters in Putrajaya to have his statement recorded.
 
-### 64. MACC arrests senior RMAF officer over alleged bribes to let syndicate smuggle drugs using military assets
+### 66. MACC arrests senior RMAF officer over alleged bribes to let syndicate smuggle drugs using military assets
 
 - Malay Mail (tier 2, en), 2026-12-30T20:54:00+08:00. Relevance 12, confidence 0.8.
 - Signals: integrity
 - Link: https://www.malaymail.com/news/malaysia/2026/12/30/macc-arrests-senior-rmaf-officer-over-alleged-bribes-to-let-syndicate-smuggle-drugs-using-military-assets/249003
 - Lead: The Malaysian Anti-Corruption Commission (MACC) has detained a senior Royal Malaysian Air Force (RMAF) officer suspected of accepting bribes from a smuggling syndicate in exchange for allowing the…
 
-### 65. Malaysia’s new cybercrime law takes effect Jan 1, targeting deepfakes, identity theft and online fraud
+### 67. Malaysia’s new cybercrime law takes effect Jan 1, targeting deepfakes, identity theft and online fraud
 
 - Malay Mail (tier 2, en), 2026-12-30T20:34:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/30/malaysias-new-cybercrime-law-takes-effect-jan-1-targeting-deepfakes-identity-theft-and-online-fraud/249001
 - Lead: The Cybercrimes Act 2026 (Act 889), which expands the scope of cybercrime offences to include computer-related forgery, computer fraud and the misuse of artificial intelligence (AI) technology, will…
 
-### 66. Seludup dadah guna aset tentera: Pegawai kanan TUDM ditahan SPRM
+### 68. Seludup dadah guna aset tentera: Pegawai kanan TUDM ditahan SPRM
 
 - Sinar Harian (tier 1, ms), 2026-12-30T20:21:00+08:00. Relevance 12, confidence 0.95. Developing.
 - Signals: integrity
@@ -461,30 +476,16 @@
 - Also reported by: Utusan Malaysia (https://www.utusan.com.my/nasional/2026/12/pegawai-kanan-tudm-ditahan-disyaki-terima-rasuah-salah-guna-aset-ketenteraan-bagi-penyeludupan/)
 - Lead: Seorang pegawai kanan Tentera Udara Diraja Malaysia (TUDM) ditahan Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) kerana disyaki menerima rasuah daripada sindiket penyeludupan bagi membolehkan…
 
-### 67. Zulkifli urges decorum in political, religious debates after Pakatan-Hadi row over Prophet’s biography
+### 69. Zulkifli urges decorum in political, religious debates after Pakatan-Hadi row over Prophet’s biography
 
 - Malay Mail (tier 2, en), 2026-12-30T18:36:00+08:00. Relevance 12, confidence 0.8.
 - Signals: sensitivity
 - Link: https://www.malaymail.com/news/malaysia/2026/12/30/zulkifli-urges-decorum-in-political-religious-debates-after-pakatan-hadi-row-over-prophets-biography/248985
 - Lead: Minister in the Prime Minister’s Department (Religious Affairs) Zulkifli Hasan has urged all parties to maintain proper decorum when expressing differing views, whether on matters of interpretation…
 
-### 68. Henti guna analogi tidak sesuai ulas perbezaan pandangan politik - Menteri Agama
+### 70. Henti guna analogi tidak sesuai ulas perbezaan pandangan politik - Menteri Agama
 
 - Sinar Harian (tier 1, ms), 2026-12-30T17:03:00+08:00. Relevance 12, confidence 0.9.
 - Signals: sensitivity
 - Link: https://www.sinarharian.com.my/article/810536/berita/nasional/henti-guna-analogi-tidak-sesuai-ulas-perbezaan-pandangan-politik---menteri-agama
 - Lead: Pemimpin politik dinasihatkan supaya tidak menggunakan perkataan atau analogi yang tidak bersesuaian ketika mengulas perbezaan pandangan khususnya melibatkan isu agama dan politik.Menteri di Jabatan…
-
-### 69. Tiada wabak penyakit berjangkit dilaporkan di PPS
-
-- Utusan Malaysia (tier 1, ms), 2026-12-30T15:32:50+08:00. Relevance 12, confidence 0.9. New this run.
-- Signals: env_health
-- Link: https://www.utusan.com.my/nasional/2026/12/tiada-wabak-penyakit-berjangkit-dilaporkan-di-pps/
-- Lead: Seramai 17 daripada 5,482 mangsa banjir yang menjalani pemeriksaan kesihatan di pusat pemindahan sementara (PPS) dirujuk ke hospital untuk rawatan lanjut.
-
-### 70. Isu khatan wanita perlu ditangani secara cermat, berlandaskan ilmu - Dr Zulkifli
-
-- Sinar Harian (tier 1, ms), 2026-12-30T15:25:00+08:00. Relevance 12, confidence 0.9.
-- Signals: sensitivity
-- Link: https://www.sinarharian.com.my/article/810523/berita/nasional/isu-khatan-wanita-perlu-ditangani-secara-cermat-berlandaskan-ilmu---dr-zulkifli
-- Lead: Sebarang perbincangan dan penentuan berkaitan amalan berkhatan wanita dalam konteks Islam hendaklah berteraskan prinsip dan ketetapan hukum syarak, dengan mengambil kira pandangan ulama dan bukti…
