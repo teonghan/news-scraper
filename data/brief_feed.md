@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2027-01-01T00:47:18+08:00 (MYT). Window: last 24 hours, from 2026-12-31T00:47:18+08:00.
-- Stories in window: 443. Relevant: 172. Listed below: 70. Duplicates merged: 137. UTM named: 1. UTM/HE-linked: 23.
+- As of: 2027-01-01T01:47:38+08:00 (MYT). Window: last 24 hours, from 2026-12-31T01:47:38+08:00.
+- Stories in window: 430. Relevant: 171. Listed below: 70. Duplicates merged: 132. UTM named: 1. UTM/HE-linked: 23.
 - Feeds OK: 13 of 13.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 - Memory goes back to 2026-12-28 (keeps 14 days). 'Possible earlier reports' share rare words with the headline; check that they are the same story.
@@ -27,29 +27,20 @@
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/more-cabinet-clout-for-gps-but-no-quick-wins-on-ma63
 - Lead: GPS’s Lukanisman Awang Sauni has been appointed higher education minister, with GRS’s Lo Su Fui taking over his previous post as deputy foreign minister. PETALING JAYA: The recent Cabinet reshuffle may have strengthened Gabungan Parti Sarawak's (GPS) political clout in Putrajaya, but analysts say it is unlikely to accelerate reforms under the Malaysia Agreement 1963 (MA63).
 
-### 4. Rombakan kecil jadikan Kabinet Madani lebih bersih, adil lagi bersepadu - Penganalisis
-
-- Sinar Harian (tier 1, ms), 2026-12-31T01:05:00+08:00. Relevance 32, confidence 0.95. Utm/he link.
-- Signals: he_sector, policy
-- Link: https://www.sinarharian.com.my/article/810610/berita/politik/rombakan-kecil-jadikan-kabinet-madani-lebih-bersih-adil-lagi-bersepadu---penganalisis
-- Also reported by: Utusan Malaysia (https://www.utusan.com.my/nasional/2026/12/rombakan-kecil-jadikan-kabinet-madani-lebih-bersih-adil-lagi-bersepadu-penganalisis/)
-- Possible earlier reports: 2026-12-29 Berita Harian: Rombakan kecil Kabinet: Zambry digugurkan, Lukanisman dilantik Menteri Pendidikan Tinggi; 2026-12-29 Newswav: Rombakan Kecil Kabinet: Zambry Digugurkan, Zahid Bukan Lagi TPM; 2026-12-29 Sinar Harian: Rombakan kecil Kabinet Madani perkukuh Anwar untuk kekal PM penggal kedua – Penganalisis
-- Lead: Rombakan kecil Kabinet yang dilaksanakan Perdana Menteri, Datuk Seri Anwar Ibrahim menjadikan Kerajaan Madani dilihat lebih bersih, adil dan bersepadu ketika negara bakal berdepan Pilihan Raya Kecil ke-16 (PRU16) dalam masa setahun lagi.Pensyarah Kanan Sains Politik, Fakulti Sains Pentadbiran dan Pengajian Polisi UiTM Pahang Kampus Raub, Muhammad Ariff Asyrul Adnan berkata, dengan rating Anwar yang meningkat naik,…
-
-### 5. Taman Universiti 1-storey Terraced House for Sale in Skudai, Johor by JOHNSON CHONG
+### 4. Taman Universiti 1-storey Terraced House for Sale in Skudai, Johor by JOHNSON CHONG
 
 - EdgeProp (tier 3, ms), 2026-12-31T20:20:28+08:00. Relevance 30, confidence 0.62. Utm/he link.
 - Signals: he_sector, campus_geo
 - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxPY2JTTDJzbkZYTGQ4MmhEM1BuNlBGaXBOeW9JZ2daWXRSSHNmMHZtN25RcS1MTmQ4aTJRbWNtbU9Rc0xlTnJad1VocEQ1SURrejJDRzNucW1HNDUyQUhfS3ZSZWxBWkl2RzR6cXU2MDJKZ2ZmTkdXQUg4RkdLN2NFWTZpVFJwMjdCQVdsQldmYllsbDNsNGMxRDdyeUtBdW9tQVMxcDJyb3BtQXg0czg5TUVlc1BxNVNuQUlIa2txbklIYmVPVjdCZ1VoMkxDX2N5anJSRE1fb2RYTTVaajZGSlVKcjJXS0ZocWt3QVl2SFprZEtpa1NkSQ?oc=5
 
-### 6. Schooling Aid For 500 Permatang Pauh Pupils, Laptops For 105 University Students
+### 5. Schooling Aid For 500 Permatang Pauh Pupils, Laptops For 105 University Students
 
 - Bernama (tier 1, en), 2026-12-31T14:39:00+08:00. Relevance 30, confidence 0.9. Utm/he link.
 - Signals: he_sector, students
 - Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HMG1kNjRkNktPREpfZ0cwcFUxdzAyUWpYRGdzdktBMzNYdnVKMUVicV9aWVpNTC1aS3FOZWQzenA3ajNDaEpfQ0lwUk1qNUhJLUNaZ2YyTmp0dw?oc=5
 - Lead: BUKIT MERTAJAM, Dec 31 (Bernama) -- A total of 500 pupils in the Permatang Pauh constituency have received about RM100,000 in early schooling assistance, under the ‘2027 Jom Ke Sekolah’ programme, to help ease the financial burden on families in preparing their children for the new school session.
 
-### 7. Pahang tubuh tabung khas bantu kebajikan mahasiswa
+### 6. Pahang tubuh tabung khas bantu kebajikan mahasiswa
 
 - Sinar Harian (tier 1, ms), 2026-12-31T09:05:00+08:00. Relevance 30, confidence 0.9. Utm/he link.
 - Signals: he_sector, students
@@ -57,12 +48,19 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Ancaman trafik lumpuh, kerajaan digesa tubuh jawatankuasa khas
 - Lead: Kerajaan Negeri Pahang melancarkan Inisiatif Cakna Bakti Negeri Siswa Universiti Teknologi MARA (UiTM) Se-Malaysia sebanyak RM100,000 bagi membantu kebajikan mahasiswa anak Pahang yang melanjutkan pengajian di universiti tersebut.Menteri Besar Pahang, Datuk Seri Wan Rosdy Wan Ismail berkata, bentuk bantuan yang disediakan ialah sumbangan wang kepada mahasiswa yang kurang berkemampuan, ditimpa kemalangan atau…
 
-### 8. Awan AI Berdaulat perlu buka akses teknologi kepada pemain tempatan
+### 7. Awan AI Berdaulat perlu buka akses teknologi kepada pemain tempatan
 
 - Utusan Malaysia (tier 1, ms), 2026-12-31T06:50:35+08:00. Relevance 28, confidence 0.9. Utm/he link.
 - Signals: he_sector, funding
 - Link: https://www.utusan.com.my/ekonomi/2026/12/awan-ai-berdaulat-perlu-buka-akses-teknologi-kepada-pemain-tempatan/
 - Lead: Pembangunan Awan AI Berdaulat di bawah Belanjawan 2027 perlu disusuli langkah pelaksanaan yang memastikan universiti, syarikat pemula dan penyelidik tempatan mendapat akses kepada infrastruktur pengkomputeran berkapasiti tinggi. Pengarah Institut Kecerdasan Buatan dan Data Raya (AIBIG), Universiti Malaysia Kelantan (UMK), Prof. Madya Ts.
+
+### 8. Pelajar lelaki 17 tahun ditemukan lemas
+
+- Berita Harian (tier 1, ms), 2026-12-31T22:51:00+08:00. Relevance 25, confidence 0.82. Utm/he link, new this run.
+- Signals: students, safety_death
+- Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWJqc1FyWWRlZnFJdV9Pd0lmNVRmTk1Rb0JoRWNMZTl1UjdQX1ZJTmJTQ3d0cGZOSHYzRm1zRUtHWjZMaXgxSjhLbkFDbkNQMG8zOU1PbWp2a3FzMkpQOF9KUlE0OGhBSkVlWHZmZTRhYy0wVDZZdzBiSzFhXzFkclBBT19FcHpJ?oc=5
+- Possible earlier reports: 2026-12-30 Sinar Harian: Lelaki tinggal sendirian ditemukan meninggal dunia dalam rumah
 
 ### 9. Four Districts In Johor At Risk Of Floods From Jan 2 To 4
 
@@ -112,7 +110,7 @@
 
 ### 15. Bomb threat against Kajang university a hoax, say cops
 
-- Free Malaysia Today (tier 2, en), 2026-12-31T23:16:00+08:00. Relevance 20, confidence 0.8. Utm/he link, new this run.
+- Free Malaysia Today (tier 2, en), 2026-12-31T23:16:00+08:00. Relevance 20, confidence 0.8. Utm/he link.
 - Signals: he_sector
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/bomb-threat-against-kajang-university-a-hoax-say-cops
 - Possible earlier reports: 2026-12-30 Free Malaysia Today: Suspect in attack on Kajang stray dog surrenders to cops
@@ -204,7 +202,7 @@
 
 ### 28. 580 Gaza Patients Died Awaiting Medical Evacuation In 2026: Official
 
-- Bernama (tier 1, en), 2026-12-31T22:17:11+08:00. Relevance 23, confidence 0.9. New this run.
+- Bernama (tier 1, en), 2026-12-31T22:17:11+08:00. Relevance 23, confidence 0.9.
 - Signals: intl, safety_death
 - Link: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aNUhmZm1oVDdFN3gtclhUaFgxWDRoV0d1YzB2NkI0VUJfMmlPT3RFVUhsalV0WVY4MFBYQkRZbTZqZXJBZjJ0a0dRT2NWZ011T0g1bzNLYTJvWmloZWd4aHR3?oc=5
 - Lead: GAZA CITY/ ISTANBUL, Dec 31 (Bernama-Anadolu) -- A total of 580 patients died in the Gaza Strip in 2026 while awaiting medical evacuation for treatment outside the enclave amid Israel’s ongoing blockade, Gaza's Health Ministry spokesman Zaher al-Wahidi said.
@@ -406,72 +404,72 @@
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/31/dpm-fadillah-calls-for-cooler-heads-and-greater-vigilance-against-digital-misinformation-in-2027/249038)
 - Lead: KUALA LUMPUR, Dec 31 (Bernama) -- Deputy Prime Minister Datuk Seri Fadillah Yusof has called on Malaysians to prioritise facts in assessing information and harness technology to strengthen national…
 
-### 56. 41 Killed In Truck Accident In Nigeria
+### 56. Woman Killed, Three-Year-Old Daughter Seriously Injured After Lorry Overturns In Rembau
+
+- Bernama (tier 1, en), 2026-12-31T09:49:21+08:00. Relevance 15, confidence 0.82. Developing.
+- Signals: safety_death
+- Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Od004RjdpSDJNazJvTWJwTWJBLWdQWEpHakRRU1hYckZraHRrZ2dJSWJrRXllOFl3YmNSTDlRMmZNWGFpSjA0SUJITmJrc01lNUF4Sg?oc=5
+- Possible earlier reports: 2026-12-30 Malay Mail: Mother killed, three-year-old daughter seriously injured after lorry driven by husband overturns in Rembau; 2026-12-31 Bernama: Woman Killed, Three-Year-Old Daughter Seriously Injured After Lorry Overturns In Rembau
+
+### 57. 41 Killed In Truck Accident In Nigeria
 
 - Bernama (tier 1, en), 2026-12-31T09:37:12+08:00. Relevance 15, confidence 0.82.
 - Signals: safety_death
 - Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ud1NOeGVrVkNXd1VpTE0yZVZDVEZ4eW9iS0JMVncyZi1hZC1OaHYzdG5WRGd1TlRwQUx6blhVUFJIYzlXQ3I5d215MVpuRmk4dWpDdg?oc=5
 
-### 57. One Killed, 52 Wounded As Shelling Hits Residential Areas In Yemen's Taiz
+### 58. One Killed, 52 Wounded As Shelling Hits Residential Areas In Yemen's Taiz
 
 - Bernama (tier 1, en), 2026-12-31T09:00:31+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2653458
 - Lead: ISTANBUL, Dec 31 (Bernama-Anadolu) -- One civilian was killed and 52 others were wounded in the besieged Yemeni city of Taiz on Wednesday, including seven children and six women, in missile and…
 
-### 58. Cyberattack On French Land Registry Potentially Exposes Data Of 35 Mln Property Owners
+### 59. Singapore Banks To Compensate Customers For Cybersecurity Breach Losses – ABS
+
+- Bernama (tier 1, en), 2026-12-31T04:28:33+08:00. Relevance 15, confidence 0.82. Developing.
+- Signals: cyber
+- Link: https://news.google.com/rss/articles/CBMiVEFVX3lxTE01d3BUc3U1dkhlQkx3YmkyX3BOYnBUV3FVU1BZbFN6a1ZyRjVmazk1N0MyVmFLaUMtb3daTW5aeHJScFpRcDh4SmxVNXpzb21lVzNGaA?oc=5
+- Possible earlier reports: 2026-12-30 Bernama: Singapore Banks To Compensate Customers For Cybersecurity Breach Losses – ABS
+
+### 60. Cyberattack On French Land Registry Potentially Exposes Data Of 35 Mln Property Owners
 
 - Bernama (tier 1, en), 2026-12-31T04:10:26+08:00. Relevance 15, confidence 0.82. Developing.
 - Signals: cyber
 - Link: https://news.google.com/rss/articles/CBMiYkFVX3lxTE83YXJoWkVsVFFJblhJdW1na3hFSEtOUGRSSjIwS1BORUt3T0F1QUU1RURHY0o5R2pOcTJWM25JekdxNzA3ZGFWdHEyenNFSjJVdkZ2LUQ3VFE0TjBWUVptVjBB?oc=5
 - Possible earlier reports: 2026-12-30 Bernama: Cyberattack On French Land Registry Potentially Exposes Data Of 35 Mln Property Owners
 
-### 59. MATTA Monitoring Cyberattack Affecting Travel, Ticketing Agents
+### 61. Cabinet Committed To Strengthening Development, People's Well-Being In 2027
 
-- Bernama (tier 1, en), 2026-12-31T01:22:38+08:00. Relevance 15, confidence 0.82.
-- Signals: cyber
-- Link: https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Q3FKWlVrU3Z5MDEwOFYtNVFubl9fVGxkSmFIbVpPY2w3Zm12aExmRG1BMk5SMHpnS0o2U1Y1WnVWY2J6OFpQZzFHWFNOaHJ6YUdwQzRCZFU5TFBvUzMzdnhSY3Q?oc=5
-- Possible earlier reports: 2026-12-30 Malay Mail: Matta: Travel agents may be left to foot the bill for fraudulent tickets after reported cyberattack
-
-### 60. Woman Killed, Three-Year-Old Daughter Seriously Injured After Lorry Overturns In Rembau
-
-- Bernama (tier 1, en), 2026-12-31T01:11:04+08:00. Relevance 15, confidence 0.82. Developing.
-- Signals: safety_death
-- Link: https://news.google.com/rss/articles/CBMia0FVX3lxTFBoeHNzVGlvbkE1MnZvQmwyMVRFTk5HeHA3bkNlOVpWa1ZYa0NWZkZ1RTBpZm9YTE5Ga2REeVVqcmhzMnpmcnJYaHVlczA4ejNwaGptMFl6U3pUQ045UzNaLW9QUzRqWlJDYnhF?oc=5
-- Possible earlier reports: 2026-12-30 Malay Mail: Mother killed, three-year-old daughter seriously injured after lorry driven by husband overturns in Rembau
-
-### 61. Singapore Banks To Compensate Customers For Cybersecurity Breach Losses – ABS
-
-- Bernama (tier 1, en), 2026-12-31T01:07:46+08:00. Relevance 15, confidence 0.82. Developing.
-- Signals: cyber
-- Link: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkS2pMMWtRSmJ3RVdFMExfMGhWZmMwSUlXY3pNZkFtbThkemlLVWJhOVBYazdkUnJnREtrTjN6NEF1THZoakVtNDRmRmRTVDZtcmhmbXVVQkQteUNWVXduOVdR?oc=5
-- Possible earlier reports: 2026-12-30 Bernama: Singapore Banks To Compensate Customers For Cybersecurity Breach Losses – ABS
-
-### 62. Cabinet Committed To Strengthening Development, People's Well-Being In 2027
-
-- Bernama (tier 1, en), 2027-01-01T00:47:18+08:00. Relevance 12, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2027-01-01T00:47:18+08:00. Relevance 12, confidence 0.9. Time assumed.
 - Signals: policy
 - Link: http://www.bernama.com/en/news.php?id=2653800
 - Lead: KUALA LUMPUR, Dec 31 (Bernama) -- The Cabinet hopes 2027 will bring positive developments for Malaysia and is committed to strengthening development, the people's well-being and national…
 
+### 62. Zahid’s grip on Umno leaders weakening, says analyst
+
+- Free Malaysia Today (tier 2, en), 2026-12-31T23:57:00+08:00. Relevance 12, confidence 0.8.
+- Signals: policy
+- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjF0b2xBQXoxeXoySkVKRFZKVks0c3QyMTB4LUVrenpVcTZabFNMTW1JWGppcHFKRThWdXo1TU05anhnTUYwdVhHOUZhYXFXMGF4NHFSZEliM3VSN2tZTmRQSV82dEpqdnRNTkJsb21JdE04RzBlUnczY1NjY3h2WnZORjRkWjlOc1FaMXh1X2k5SHZsR1QwX0RNenNvU3gzQk1BVGRNcFgxYkFGMkVEUGtn?oc=5
+- Lead: Analyst Ahmad Fauzi Abdul Hamid said Umno’s bargaining power had weakened as its ministers would no longer have party president Ahmad Zahid Hamidi to coordinate the party’s position in the Cabinet.
+
 ### 63. First 2027 Cabinet Meeting On Jan 6 To Focus On Economy, Governance
 
-- Bernama (tier 1, en), 2026-12-31T23:50:50+08:00. Relevance 12, confidence 0.82. New this run.
+- Bernama (tier 1, en), 2026-12-31T23:50:50+08:00. Relevance 12, confidence 0.82.
 - Signals: policy
 - Link: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hc3dBLVFWN3NFY3VNV0Z0VGVYR2Q2NHAzd3RIYkhHQ09PMWFrUTRmYjJHaU1BbjZjYlFKYzNVYV9BMVhBZXN4RHpwWGVlRndxWmNMbUYybW1MWm1ELUhUSWFZNzg?oc=5
 
 ### 64. All UMNO Ministers To Resume Duties Except Ahmad Zahid - PM Anwar
 
-- Bernama (tier 1, en), 2026-12-31T22:47:19+08:00. Relevance 12, confidence 0.95. Time assumed.
+- Bernama (tier 1, en), 2026-12-31T22:43:00+08:00. Relevance 12, confidence 0.95. New this run.
 - Signals: policy
-- Link: http://www.bernama.com/en/news.php?id=2653780
+- Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LbnhvTmFfeFRmeWtxbXphZHlHdFZqam41dy1OSEwtUk9iY01aaFdaZU1TUWRtNUJhN3pYT2RYS1FEV2dQMDFwQ2h6Wmltb1Z5bkpQdVRCZURtQQ?oc=5
 - Also reported by: Free Malaysia Today (https://www.freemalaysiatoday.com/category/nation/2026/12/31/all-umno-ministers-to-return-except-zahid-says-anwar)
 - Possible earlier reports: 2026-12-28 Free Malaysia Today: Johor Umno leaders welcome Agong’s call for ministers, deputies to resume duties; 2026-12-29 Sinar Harian: Ahmad Zahid bukan lagi Timbalan Perdana Menteri - Anwar; 2026-12-29 Free Malaysia Today: Bersatu man doubts returning Umno ministers will go all out for govt
 - Lead: PUTRAJAYA, Dec 31 (Bernama) -- Prime Minister Datuk Seri Anwar Ibrahim says that all ministers from UMNO will carry out their respective duties except Barisan Nasional (BN) chairman and UMNO…
 
 ### 65. MACC Detains Two More RMAF Officers In Connection With Drug Smuggling Case
 
-- Bernama (tier 1, en), 2026-12-31T22:22:15+08:00. Relevance 12, confidence 0.82. New this run.
+- Bernama (tier 1, en), 2026-12-31T22:22:15+08:00. Relevance 12, confidence 0.82.
 - Signals: integrity
 - Link: https://news.google.com/rss/articles/CBMia0FVX3lxTE12OGZpTDdJczgxZ21DdDlFSFdvRy1mQThBcW55elJfN2wwWVpZLW5wb2puR0U3b05vTGRBNU5KWFpXeFlPNnByMkQ0TzNJUEUyNW5kc3NCdTFmSVg3am9qR0tJYXNSMHpMeFZN?oc=5
 - Possible earlier reports: 2026-12-30 Free Malaysia Today: MACC arrests senior RMAF officer in smuggling probe
