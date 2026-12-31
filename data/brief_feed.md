@@ -1,8 +1,8 @@
 # UTM risk brief feed
 
-- As of: 2026-12-31T10:38:55+08:00 (MYT). Window: last 24 hours, from 2026-12-30T10:38:55+08:00.
-- Stories in window: 268. Relevant: 113. Listed below: 70. Duplicates merged: 48. UTM named: 1. UTM/HE-linked: 21.
-- Feeds OK: 13 of 13.
+- As of: 2026-12-31T10:47:38+08:00 (MYT). Window: last 24 hours, from 2026-12-30T10:47:38+08:00.
+- Stories in window: 269. Relevant: 114. Listed below: 70. Duplicates merged: 48. UTM named: 1. UTM/HE-linked: 21.
+- Feeds OK: 5 of 13. Failed: Google News: Bernama, Google News: UTM (EN), Google News: UTM (BM), Google News: Malaysian HE (EN), Google News: KPT / UA (BM), Google News: rankings, Google News: Johor campus area (BM), Google News: peer universities.
 - Schema 2.2. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 
 ## Stories (UTM/HE-linked first, then by relevance)
@@ -23,7 +23,7 @@
 
 ### 3. More Cabinet clout for GPS, but no quick wins on MA63
 
-- Free Malaysia Today (tier 2, en), 2026-12-31T09:00:00+08:00. Relevance 32, confidence 0.8. Utm/he link, new this run.
+- Free Malaysia Today (tier 2, en), 2026-12-31T09:00:00+08:00. Relevance 32, confidence 0.8. Utm/he link.
 - Signals: he_sector, policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/more-cabinet-clout-for-gps-but-no-quick-wins-on-ma63
 - Lead: GPS’s Lukanisman Awang Sauni has been appointed higher education minister, with GRS’s Lo Su Fui taking over his previous post as deputy foreign minister. PETALING JAYA: The recent Cabinet reshuffle may have strengthened Gabungan Parti Sarawak's (GPS) political clout in Putrajaya, but analysts say it is unlikely to accelerate reforms under the Malaysia Agreement 1963 (MA63).
@@ -100,7 +100,7 @@
 
 ### 14. Floods: Number Of Evacuees In Four States Drops To 1,931 This Morning
 
-- Bernama (tier 1, en), 2026-12-31T10:38:55+08:00. Relevance 22, confidence 0.95. Utm/he link, new this run, time assumed.
+- Bernama (tier 1, en), 2026-12-31T10:38:55+08:00. Relevance 22, confidence 0.95. Utm/he link, time assumed.
 - Signals: campus_geo, env_health
 - Link: http://www.bernama.com/en/news.php?id=2653489
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/31/new-years-eve-brings-respite-for-flood-hit-families-but-nearly-2000-remain-displaced-across-four-states/249034)
@@ -348,82 +348,89 @@
 
 ### 50. Footbridges, Sampans A Lifeline For Villagers In Flood-hit Pasir Mas
 
-- Bernama (tier 1, en), 2026-12-31T10:38:55+08:00. Relevance 12, confidence 0.95. New this run, time assumed.
+- Bernama (tier 1, en), 2026-12-31T10:38:55+08:00. Relevance 12, confidence 0.95. Time assumed.
 - Signals: env_health
 - Link: http://www.bernama.com/en/news.php?id=2653491
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2026/12/31/boats-at-the-doorstep-bridges-in-the-backyard-how-pasir-mas-villagers-cope-with-floods/249031)
 - Lead: PASIR MAS, 31 Dis (Bernama) -- Makeshift footbridges and sampans (small boats) have become a lifeline for residents of Kampung Lanchang and Kampung Tersang here, helping them get around as their…
 
-### 51. Ahmad Zahid bukan lagi TPM ketika Agong titah kekalkan status quo
+### 51. Stay put, Puad Zarkashi tells Umno, and here’s his ‘win-win’ fix
 
-- Utusan Malaysia (tier 1, ms), 2026-12-31T10:22:18+08:00. Relevance 12, confidence 0.9. New this run.
+- Malay Mail (tier 2, en), 2026-12-31T10:36:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Signals: policy
+- Link: https://www.malaymail.com/news/malaysia/2026/12/31/stay-put-puad-zarkashi-tells-umno-and-heres-his-win-win-fix/249036
+- Lead: Former Umno supreme council member Datuk Mohd Puad Zarkashi has urged the party to remain in the unity government, suggesting that Datuk Seri Zambry Abdul Kadir could take Datuk Seri Ahmad Zahid…
+
+### 52. Ahmad Zahid bukan lagi TPM ketika Agong titah kekalkan status quo
+
+- Utusan Malaysia (tier 1, ms), 2026-12-31T10:22:18+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.utusan.com.my/nasional/2026/12/ahmad-zahid-bukan-lagi-tpm-ketika-agong-titah-kekalkan-status-quo/
 - Lead: Titah yang di-Pertuan Agong, Sultan Ibrahim supaya dikekalkan status quo Kabinet dan mempekenankan rombakan kecil tidak membabitkan Presiden UMNO, Datuk Seri Dr.
 
-### 52. Seludup dadah guna aset tentera: Leftenan Kolonel TUDM berkerusi roda ke mahkamah
+### 53. Seludup dadah guna aset tentera: Leftenan Kolonel TUDM berkerusi roda ke mahkamah
 
-- Sinar Harian (tier 1, ms), 2026-12-31T10:05:00+08:00. Relevance 12, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2026-12-31T10:05:00+08:00. Relevance 12, confidence 0.9.
 - Signals: integrity
 - Link: https://www.sinarharian.com.my/article/810599/berita/semasa/seludup-dadah-guna-aset-tentera-leftenan-kolonel-tudm-berkerusi-roda-ke-mahkamah
 - Lead: Seorang pegawai kanan Tentera Udara Diraja Malaysia (TUDM) dibawa ke Mahkamah Majistret di sini pada jam 9.33 pagi Khamis, dengan berkerusi roda.Pegawai berpangkat Leftenan Kolonel itu dibawa ke…
 
-### 53. Johari akur dengan titah Agong untuk kekal dalam Kabinet
+### 54. Johari akur dengan titah Agong untuk kekal dalam Kabinet
 
-- Utusan Malaysia (tier 1, ms), 2026-12-31T10:03:19+08:00. Relevance 12, confidence 0.9. New this run.
+- Utusan Malaysia (tier 1, ms), 2026-12-31T10:03:19+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.utusan.com.my/nasional/politik/2026/12/johari-akur-dengan-titah-agong-untuk-kekal-dalam-kabinet/
 - Lead: Naib Presiden UMNO, Datuk Seri Johari Abdul Ghani akan kekal dalam Kabinet sehingga akhir penggal Parlimen, selaras dengan titah Yang di-Pertuan Agong, Sultan Ibrahim.
 
-### 54. Umno may still be deciding, but Johari’s staying in the Cabinet, says King’s order comes first
+### 55. Umno may still be deciding, but Johari’s staying in the Cabinet, says King’s order comes first
 
-- Malay Mail (tier 2, en), 2026-12-31T09:51:00+08:00. Relevance 12, confidence 0.8. New this run.
+- Malay Mail (tier 2, en), 2026-12-31T09:51:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/31/umno-may-still-be-deciding-but-joharis-staying-in-the-cabinet-says-kings-order-comes-first/249027
 - Lead: Umno vice-president Datuk Seri Johari Abdul Ghani is staying in the Cabinet until the parliamentary term ends, even as his party holds off deciding its next move.
 
-### 55. Nur Jazlan denies walkout at Umno supreme council meeting
+### 56. Nur Jazlan denies walkout at Umno supreme council meeting
 
-- Free Malaysia Today (tier 2, en), 2026-12-31T08:54:48+08:00. Relevance 12, confidence 0.8. New this run.
+- Free Malaysia Today (tier 2, en), 2026-12-31T08:54:48+08:00. Relevance 12, confidence 0.8.
 - Signals: welfare
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/nur-jazlan-denies-walkout-at-umno-supreme-council-meeting
 - Lead: Umno supreme council member Nur Jazlan Mohamed said there was no tension at the meeting last night, and that discussions centred on efforts to strengthen the party.
 
-### 56. Johari to abide by Agong’s order to stay in Cabinet
+### 57. Johari to abide by Agong’s order to stay in Cabinet
 
 - Free Malaysia Today (tier 2, en), 2026-12-31T08:35:55+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/johari-to-abide-by-agong-s-order-to-stay-in-cabinet
 - Lead: Umno vice-president Johari Ghani said he will remain as investment, trade and industry minister.
 
-### 57. AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027
+### 58. AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027
 
 - Malay Mail (tier 2, en), 2026-12-31T07:00:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/31/ai-subscriptions-pet-vaccinations-and-sports-shoes-the-new-tax-reliefs-awaiting-malaysians-in-2027/248927
 - Lead: Malaysia ushers in 2027 with a series of initiatives, regulations and policy changes aimed at strengthening the economy, enhancing governance and improving the well-being of Malaysians.
 
-### 58. Lima menteri BN setuju kembali
+### 59. Lima menteri BN setuju kembali
 
 - Utusan Malaysia (tier 1, ms), 2026-12-31T06:50:56+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.utusan.com.my/nasional/2026/12/lima-menteri-bn-setuju-kembali/
 - Lead: Sekurang-ku­rang­­nya lima menteri Barisan Na­sio­nal (BN) sudah menyatakan kesediaan kembali ke Jemaah Menteri, selaras titah Yang di-Pertuan Agong, Sul­tan Ibrahim dan rombakan ke­cil Kabinet oleh…
 
-### 59. Cybercrimes Act 2026 To Take Effect On Jan 1, Expands Scope Of Offences
+### 60. Cybercrimes Act 2026 To Take Effect On Jan 1, Expands Scope Of Offences
 
 - Bernama (tier 1, en), 2026-12-31T01:23:08+08:00. Relevance 12, confidence 0.82. Developing.
 - Signals: policy
 - Link: https://news.google.com/rss/articles/CBMia0FVX3lxTFBhSlNpQ3FubzFWY1J5VGNZOWRTTWk4QW8xM2VQM2lzV2dwZU9mNkdfeFBKcTBFQkkzYS1xSHFBQmd2YW1YT1prVVJnSEFFSU9kTEFpWXhTN2NQbUZzTFRWdTVlWFB3Yjl6anhR?oc=5
 
-### 60. Tiada jawapan kepada Anwar hari ini
+### 61. Tiada jawapan kepada Anwar hari ini
 
 - Utusan Malaysia (tier 1, ms), 2026-12-31T00:49:04+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.utusan.com.my/nasional/2026/12/tiada-jawapan-kepada-anwar-hari-ini/
 - Lead: UMNO tidak akan mengemukakan sebarang jawapan kepada Perdana Menteri, Datuk Seri Anwar Ibrahim berhubung tawaran jawatan dalam Kabinet, susulan rombakan kecil yang memerlukan keputusannya hari ini.
 
-### 61. Status menteri UMNO dalam Kabinet masih jadi tanda tanya
+### 62. Status menteri UMNO dalam Kabinet masih jadi tanda tanya
 
 - Sinar Harian (tier 1, ms), 2026-12-31T00:49:00+08:00. Relevance 12, confidence 0.95.
 - Signals: policy
@@ -431,63 +438,56 @@
 - Also reported by: Newswav (https://news.google.com/rss/articles/CBMingFBVV95cUxQcm8zRWNEaGNlQl9pQUlSWFZ4TXEta3NvNTE2ZXRrSFJPYi1YSlhRNFB3M3NzS3RYemdWakhrS1ZZZzYxNEl4eHRrQkxXSGtTRWpKaGI2NVhYdXVXRTg2eHBnMXZidlJqX21mNU9RMzVUOGtxZ05PNzZqRnhhaUpCZDBYT3owMG41YW5MRVFvSG0tME52M0NCRFdrQUVYdw?oc=5)
 - Lead: Kedudukan Menteri dan Timbalan Menteri daripada UMNO dalam Kabinet Kerajaan Persekutuan masih menjadi tanda tanya apabila parti itu menangguhkan keputusan muktamad berhubung penyertaan mereka…
 
-### 62. With Anwar’s Cabinet deadline due today, Umno says reshuffle goes against spirit of King’s decree, leaves final call to Jan 9
+### 63. With Anwar’s Cabinet deadline due today, Umno says reshuffle goes against spirit of King’s decree, leaves final call to Jan 9
 
 - Malay Mail (tier 2, en), 2026-12-31T00:19:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/31/with-anwars-cabinet-deadline-due-today-umno-says-reshuffle-goes-against-spirit-of-kings-decree-leaves-final-call-to-jan-9/249017
 - Lead: Umno has maintained that the minor Cabinet reshuffle announced by Prime Minister Datuk Seri Anwar Ibrahim contradicts the spirit of the King’s decree to maintain the status quo in the federal…
 
-### 63. Rombakan Kabinet bercanggah dengan ‘status quo’ seperti titah Agong - UMNO
+### 64. Rombakan Kabinet bercanggah dengan ‘status quo’ seperti titah Agong - UMNO
 
-- Astro Awani (tier 1, ms), 2026-12-31T00:15:00+08:00. Relevance 12, confidence 0.82. New this run.
+- Astro Awani (tier 1, ms), 2026-12-31T00:15:00+08:00. Relevance 12, confidence 0.82.
 - Signals: policy
 - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1NQZ2NtVFlEb3daUkJPd3d1QUw1b0tyanRhY2FWNWl5Sm5aM2hZSF9hNzhyWFVuYXdxa0YxVFNVT2I2czdVbzhRZmtRZlkxdG9ZZUNyQWlFanFZbDB4QnprV3A0cUwtX1QxUXk4bGdOWXNfcmRTdVV1TC0yR0Nza0llbmVJRVVXVmZDcmp3ZDE5aTNqZFhyUzY0ekdxWG1hWWZiOWt6V19nSEpvU2lpb3hB?oc=5
 
-### 64. UMNO junjung titah Agong tapi pertikai rombakan Kabinet PMX tidak ikut prinsip 'status quo'
+### 65. UMNO junjung titah Agong tapi pertikai rombakan Kabinet PMX tidak ikut prinsip 'status quo'
 
 - Sinar Harian (tier 1, ms), 2026-12-31T00:11:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810570/berita/politik/umno-junjung-titah-agong-tapi-pertikai-rombakan-kabinet-pmx-tidak-ikut-prinsip-status-quo
 - Lead: [DIKEMAS KINI] UMNO menjunjung titah Yang di-Pertuan Agong, Sultan Ibrahim supaya status quo Kerajaan Persekutuan dikekalkan, namun mempertikaikan tindakan Perdana Menteri, Datuk Seri Anwar Ibrahim…
 
-### 65. No Infectious Disease Outbreaks Reported At Flood Evacuation Centres - MOH
+### 66. No Infectious Disease Outbreaks Reported At Flood Evacuation Centres - MOH
 
 - Bernama (tier 1, en), 2026-12-31T00:08:13+08:00. Relevance 12, confidence 0.82.
 - Signals: env_health
 - Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oN3dVaUV3aDhscHhWUjEwMF9oeExIOFpGeDNHNVRBUVRFSnplWUt4dlNOTlpZRGFpd2RmUDRqZHpnMW9BMl9fT2NwWXNiOG9NaXpVSEhVcVZJUQ?oc=5
 
-### 66. Umno leadership defers Cabinet decision to Jan 9 assembly
+### 67. Umno leadership defers Cabinet decision to Jan 9 assembly
 
 - Free Malaysia Today (tier 2, en), 2026-12-31T00:03:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2026/12/31/umno-leadership-defers-to-jan-9-assembly-to-decide-next-move
 - Lead: Umno information chief Azalina Othman Said said the supreme council held that the Cabinet reshuffle contradicted the Agong’s call for the 'status quo' and agreement to a 'minor reshuffle'.
 
-### 67. Aduan sofa mendap di klinik kesihatan, PM arah tindakan segera diambil
+### 68. Aduan sofa mendap di klinik kesihatan, PM arah tindakan segera diambil
 
 - Sinar Harian (tier 1, ms), 2026-12-30T23:05:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810569/berita/nasional/aduan-sofa-mendap-di-klinik-kesihatan-pm-arah-tindakan-segera-diambil
 - Lead: Perdana Menteri, Datuk Seri Anwar Ibrahim mengarahkan Setiausaha Politiknya, Datuk Ahmad Farhan Fauzi mengambil tindakan segera berhubung aduan mengenai keadaan sofa rosak di ruang menunggu Klinik…
 
-### 68. Johari Ghani misses key Umno meeting over Cabinet shake-up, reportedly on holiday abroad
+### 69. Johari Ghani misses key Umno meeting over Cabinet shake-up, reportedly on holiday abroad
 
 - Malay Mail (tier 2, en), 2026-12-30T23:04:00+08:00. Relevance 12, confidence 0.8.
 - Signals: policy
 - Link: https://www.malaymail.com/news/malaysia/2026/12/30/johari-ghani-misses-key-umno-meeting-over-cabinet-shake-up-reportedly-on-holiday-abroad/249011
 - Lead: Umno vice-president Datuk Seri Johari Abdul Ghani was absent from a special meeting of the party’s supreme council tonight as he is reportedly on holiday overseas.
 
-### 69. Kerajaan boleh tadbir tanpa penyertaan UMNO, BN dalam Kabinet - Akmal Saleh
+### 70. Kerajaan boleh tadbir tanpa penyertaan UMNO, BN dalam Kabinet - Akmal Saleh
 
 - Sinar Harian (tier 1, ms), 2026-12-30T22:58:00+08:00. Relevance 12, confidence 0.9.
 - Signals: policy
 - Link: https://www.sinarharian.com.my/article/810567/berita/politik/kerajaan-boleh-tadbir-tanpa-penyertaan-umno-bn-dalam-kabinet---akmal-saleh
 - Lead: Pemuda UMNO berpandangan bahawa Kerajaan Persekutuan boleh terus mentadbir tanpa penyertaan UMNO dan BN dalam Kabinet.Ketuanya, Datuk Dr Muhammad Akmal Saleh berkata, Perdana Menteri, Datuk Seri…
-
-### 70. Akmal demands Umno proceed with pulling out of govt
-
-- Free Malaysia Today (tier 2, en), 2026-12-30T21:53:00+08:00. Relevance 12, confidence 0.8.
-- Signals: policy
-- Link: https://www.freemalaysiatoday.com/category/nation/2026/12/30/umno-youth-urges-party-to-proceed-with-pulling-out-of-govt
-- Lead: Umno Youth, led by Dr Akmal Saleh, accused the prime minister of breaching the unity government agreement signed at its formation.
