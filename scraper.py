@@ -23,6 +23,9 @@ v2.1 (2026-12-21): The Star removed (feed gone, terms forbid scraping); Sinar Ha
 Google News Johor and peer-university searches added; BH/HM timezone fix; honest
 User-Agent; Markdown output; --store-path. Built to run hourly.
 
+Release v2.1 (2026-12-31): Media Prima feeds (NST, Berita Harian, Harian Metro) removed;
+Utusan Malaysia and a Google News search for Bernama added. Output format unchanged (schema 2.2).
+
 Usage
   python scraper.py                       # scrape all feeds, write outputs
   python scraper.py --window-hours 12     # change the brief window
@@ -61,17 +64,14 @@ SCHEMA_VERSION = "2.2"
 #  verified: True = confirmed working when this file was written. Unverified feeds
 #            are tried every run; failures appear in health, never stop the run.
 # ─────────────────────────────────────────────
-def gnews(q: str, lang: str = "en") -> str:
+def gnews(q: str, lang: str = "en", days: int = 2) -> str:
     if lang == "ms":
-        return f"https://news.google.com/rss/search?q={quote_plus(q)}+when:2d&hl=ms&gl=MY&ceid=MY:ms"
-    return f"https://news.google.com/rss/search?q={quote_plus(q)}+when:2d&hl=en-MY&gl=MY&ceid=MY:en"
+        return f"https://news.google.com/rss/search?q={quote_plus(q)}+when:{days}d&hl=ms&gl=MY&ceid=MY:ms"
+    return f"https://news.google.com/rss/search?q={quote_plus(q)}+when:{days}d&hl=en-MY&gl=MY&ceid=MY:en"
 
 
 FEED_REGISTRY: dict[str, dict] = {
     # ── General national feeds ────────────────────────────────
-    "nst":          {"name": "New Straits Times", "url": "https://www.nst.com.my/feed",
-                     "tier": 1, "lang": "en", "kind": "rss", "verified": True,
-                     "exclude_paths": ["/lifestyle", "/sports"]},
     "malay_mail":   {"name": "Malay Mail", "url": "https://www.malaymail.com/feed/rss/malaysia",
                      "tier": 2, "lang": "en", "kind": "rss", "verified": True, "exclude_paths": []},
     "bernama":      {"name": "Bernama", "url": "https://www.bernama.com/en/rssfeed.php",
@@ -79,16 +79,20 @@ FEED_REGISTRY: dict[str, dict] = {
                      "note": "Feed has no pubDate; first_seen is used as the time."},
     "fmt":          {"name": "Free Malaysia Today", "url": "https://cms.freemalaysiatoday.com/category/nation/feed",
                      "tier": 2, "lang": "en", "kind": "rss", "verified": True, "exclude_paths": []},
-    "berita_harian": {"name": "Berita Harian", "url": "https://www.bharian.com.my/feed",
-                     "tier": 1, "lang": "ms", "kind": "rss", "verified": True, "tz_override": "+08:00",
-                     "exclude_paths": ["/sukan", "/hiburan", "/gaya-hidup"]},
-    "harian_metro": {"name": "Harian Metro", "url": "https://www.hmetro.com.my/feed",
-                     "tier": 2, "lang": "ms", "kind": "rss", "verified": True, "tz_override": "+08:00",
-                     "exclude_paths": ["/arena", "/rap", "/hits"]},
+    # NST, Berita Harian and Harian Metro removed 2026-12-31: Media Prima has refused the scraper (HTTP 403)
+    # since 23 Dec, and its robots.txt says ai-input=no. Don't add them back without permission.
+    "utusan":       {"name": "Utusan Malaysia", "url": "https://www.utusan.com.my/category/nasional/feed/",
+                     "tier": 1, "lang": "ms", "kind": "rss", "verified": True, "pages": 4,
+                     "exclude_paths": ["/sukan", "/hiburan", "/gaya"],
+                     "note": "Only 10 stories per page, so several pages are read each run."},
     # Astro Awani removed 2026-12-21: /rss/terkini returns 404. Google News still carries Awani stories.
     "sinar_harian": {"name": "Sinar Harian", "url": "https://www.sinarharian.com.my/rssFeed/211",
                      "tier": 1, "lang": "ms", "kind": "rss", "verified": True,
                      "exclude_paths": ["/sukan", "/hiburan"]},
+
+    # Bernama's own feed lists only 10 stories. This search finds about 70 to 85 a day (titles only).
+    "gn_bernama":   {"name": "Google News: Bernama", "kind": "gnews", "tier": 1, "lang": "en", "verified": False,
+                     "url": gnews("site:bernama.com", days=1), "exclude_paths": [], "max_fetch": 100},
 
     # ── Targeted searches (catch UTM / HE stories from any outlet) ──
     "gn_utm_en":    {"name": "Google News: UTM (EN)", "kind": "gnews", "tier": 3, "lang": "en", "verified": False,
@@ -397,20 +401,28 @@ def scrape_feed(key: str, meta: dict, args, lg: logging.Logger) -> tuple[list[di
     health = {"key": key, "name": meta["name"], "ok": False, "items": 0, "kept": 0,
               "error": None, "newest": None, "verified": meta.get("verified", False)}
     try:
-        root = ET.fromstring(http_get(meta["url"]).content)
+        items = ET.fromstring(http_get(meta["url"]).content).findall(".//item")
     except Exception as e:
         health["error"] = f"{type(e).__name__}: {str(e)[:120]}"
         lg.warning("Feed failed: %s — %s", meta["name"], health["error"])
         return [], health
 
-    items = root.findall(".//item")
+    # WordPress feeds with few stories per page: read older pages too. A failed extra page is not a failed feed.
+    for page in range(2, meta.get("pages", 1) + 1):
+        sleep(1)
+        try:
+            items += ET.fromstring(http_get(f"{meta['url']}?paged={page}").content).findall(".//item")
+        except Exception as e:
+            lg.warning("%s: page %d not read — %s", meta["name"], page, e)
+            break
+
     health["ok"] = True
     health["items"] = len(items)
     excludes = [p.lower() for p in meta.get("exclude_paths", []) + (args.exclude_paths or [])]
     rows: list[dict] = []
     newest = None
 
-    for it in items[: args.max_fetch or None]:
+    for it in items[: meta.get("max_fetch", args.max_fetch) or None]:
         title = clean(it.findtext("title"))
         link = clean(it.findtext("link"))
         if not title or any(x in link.lower() for x in excludes):
@@ -433,6 +445,12 @@ def scrape_feed(key: str, meta: dict, args, lg: logging.Logger) -> tuple[list[di
             if len(body) < 120 and args.fetch_bodies:
                 body = fetch_body(link, lg) or body
                 sleep(args.delay)
+
+        if key == "gn_bernama":
+            title = title.lstrip("- ")
+            # Google also indexes Bernama's section and search pages, which are not stories
+            if len(title.split()) < 3 or re.match(r"There are \d+ news based on", title):
+                continue
 
         if key == "bernama":
             title = re.sub(r"^(World|General|Politics|Business|Sports|Features)\s*:\s*", "", title)
