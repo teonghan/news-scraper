@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2027-01-01T02:47:19+08:00 (MYT). Window: last 24 hours, from 2026-12-31T02:47:19+08:00.
-- Stories in window: 432. Relevant: 172. Listed below: 70. Duplicates merged: 136. UTM named: 1. UTM/HE-linked: 24.
+- As of: 2027-01-01T03:47:18+08:00 (MYT). Window: last 24 hours, from 2026-12-31T03:47:18+08:00.
+- Stories in window: 431. Relevant: 172. Listed below: 70. Duplicates merged: 141. UTM named: 1. UTM/HE-linked: 24.
 - Feeds OK: 13 of 13.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 - Memory goes back to 2026-12-28 (keeps 14 days). 'Possible earlier reports' share rare words with the headline; check that they are the same story.
