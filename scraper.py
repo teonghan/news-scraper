@@ -25,6 +25,7 @@ User-Agent; Markdown output; --store-path. Built to run hourly.
 
 Release v2.1 (2026-12-31): Media Prima feeds (NST, Berita Harian, Harian Metro) removed;
 Utusan Malaysia and a Google News search for Bernama added. Output format unchanged (schema 2.2).
+Release v2.2 (2026-12-31): garbled apostrophes and dashes in Bernama's own feed are repaired.
 
 Usage
   python scraper.py                       # scrape all feeds, write outputs
@@ -269,10 +270,27 @@ def parse_dt(s: str | None, tz_override: str | None = None) -> datetime | None:
     return dt.astimezone(MYT)
 
 
+_GARBLED = re.compile(r"[\u0080-\u00ff]{2,}")
+
+
+def fix_garbled(s: str) -> str:
+    """Repair text whose UTF-8 bytes were wrongly read as Latin-1, once or more. Bernama's feed does
+    this to apostrophes and dashes. Text that isn't garbled fails the strict decode and is left alone."""
+    def repair(m: re.Match) -> str:
+        t = m.group()
+        for _ in range(3):
+            try:
+                t = t.encode("latin-1").decode("utf-8")
+            except UnicodeError:
+                break
+        return t
+    return _GARBLED.sub(repair, s)
+
+
 def clean(s: str | None) -> str:
     if not s:
         return ""
-    s = html.unescape(str(s)).replace("\xa0", " ").replace("​", " ")
+    s = fix_garbled(html.unescape(str(s))).replace("\xa0", " ").replace("​", " ")
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -483,9 +501,19 @@ def jaccard(a: set, b: set) -> float:
 
 def load_store(path: Path) -> dict:
     try:
-        return json.loads(path.read_text(encoding="utf-8")).get("items", {})
+        items = json.loads(path.read_text(encoding="utf-8")).get("items", {})
     except Exception:
         return {}
+    # Repair stories saved with garbled text by earlier versions, so they match the repaired feed.
+    store: dict = {}
+    for uid, rec in items.items():
+        title = fix_garbled(rec["title"])
+        rec["summary"] = fix_garbled(rec.get("summary") or "")
+        if title != rec["title"]:
+            rec["title"] = title
+            uid = rec["id"] = make_id(title, rec["url"])
+        store.setdefault(uid, rec)
+    return store
 
 
 def update_store(store: dict, rows: list[dict], now: datetime, keep_hours: int) -> dict:
