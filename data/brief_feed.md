@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2027-01-01T02:41:40+08:00 (MYT). Window: last 24 hours, from 2026-12-31T02:41:40+08:00.
-- Stories in window: 432. Relevant: 172. Listed below: 70. Duplicates merged: 135. UTM named: 1. UTM/HE-linked: 24.
+- As of: 2027-01-01T02:47:19+08:00 (MYT). Window: last 24 hours, from 2026-12-31T02:47:19+08:00.
+- Stories in window: 432. Relevant: 172. Listed below: 70. Duplicates merged: 136. UTM named: 1. UTM/HE-linked: 24.
 - Feeds OK: 13 of 13.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 - Memory goes back to 2026-12-28 (keeps 14 days). 'Possible earlier reports' share rare words with the headline; check that they are the same story.
@@ -110,7 +110,7 @@
 
 ### 15. Kemasukan 2027: Sebuah lagi universiti awam tidak lagi akan mempertimbangkan transkrip akademik.
 
-- Vietnam.vn (tier 3, ms), 2027-01-01T02:21:18+08:00. Relevance 20, confidence 0.62. Utm/he link, new this run.
+- Vietnam.vn (tier 3, ms), 2027-01-01T02:21:18+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzBBSlhScGY5NV9ocmN6WEk1TGtjZEtIc19hbGFJdE02dFFXMEFmUTJ3OTU1Nk9pYmlzOUhlUE1LREdmYkYzQklzdVBLVy1JZ1BkbnoxUEF3OGM2UlJJMnhENUQ0SXZzaFlFRXZBeUd1QzNHR1dUUmxqRVBNaU91ZEtyeXd6M0dLRmtYNw?oc=5
 - Possible earlier reports: 2026-12-29 Vietnam.vn: Bandar Raya Ho Chi Minh: Tiga lagi universiti awam mengumumkan kemasukan 2027 mereka.
