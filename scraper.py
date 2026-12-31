@@ -10,7 +10,7 @@ What changed from v1
   * Every item is tagged in code: relevance score, matched signals, source tier,
     preliminary confidence. The AI no longer has to do this arithmetic.
   * Near-duplicate stories are clustered; extra outlets become "corroboration".
-  * A rolling 72-hour store (store.json) keeps first_seen per item, so
+  * A rolling 14-day store (store.json) keeps first_seen per item, so
     nothing is lost between runs and "new since last brief" is possible.
   * A health block reports each feed's status so a dead feed shows in the brief.
   * Outputs:
@@ -26,6 +26,8 @@ User-Agent; Markdown output; --store-path. Built to run hourly.
 Release v2.1 (2026-12-31): Media Prima feeds (NST, Berita Harian, Harian Metro) removed;
 Utusan Malaysia and a Google News search for Bernama added. Output format unchanged (schema 2.2).
 Release v2.2 (2026-12-31): garbled apostrophes and dashes in Bernama's own feed are repaired.
+Release v2.3 (2026-12-31): the rolling store keeps 14 days instead of 72 hours. Each story also lists
+up to 3 possible earlier headlines and its news dates (schema 2.3). Feeds, story choice and order unchanged.
 
 Usage
   python scraper.py                       # scrape all feeds, write outputs
@@ -42,9 +44,11 @@ import hashlib
 import html
 import json
 import logging
+import math
 import re
 import sys
 import xml.etree.ElementTree as ET
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -55,7 +59,7 @@ import requests
 from bs4 import BeautifulSoup
 
 MYT = timezone(timedelta(hours=8))
-SCHEMA_VERSION = "2.2"
+SCHEMA_VERSION = "2.3"
 
 # ─────────────────────────────────────────────
 #  Feed registry
@@ -544,6 +548,49 @@ def effective_time(rec: dict) -> datetime:
     return parse_dt(rec["publishedAt"]) or parse_dt(rec["first_seen"])
 
 
+class EarlierReports:
+    """Finds older stored headlines that share rare words with a story (14-day memory).
+
+    These are candidates only: the skill reads them and decides whether it is the same story.
+    Rare words (names, acronyms) count more than common ones, so reworded follow-ups are found."""
+
+    def __init__(self, store: dict, before: datetime, threshold: float, limit: int):
+        self.threshold, self.limit = threshold, limit
+        toks = {k: title_tokens(v["title"]) for k, v in store.items()}
+        self.n = max(1, len(toks))
+        self.df = Counter(w for t in toks.values() for w in t)
+        self.old = [(store[k], t, self._norm(t)) for k, t in toks.items()
+                    if t and effective_time(store[k]) < before]
+
+    def _w(self, word: str) -> float:
+        return math.log(1 + self.n / max(1, self.df[word]))
+
+    def _norm(self, toks: set) -> float:
+        return math.sqrt(sum(self._w(w) ** 2 for w in toks))
+
+    def find(self, toks: set) -> list[dict]:
+        norm = self._norm(toks)
+        hits = []
+        for rec, t, n in self.old:
+            shared = toks & t
+            if len(shared) < 2 or not norm:
+                continue
+            s = sum(self._w(w) ** 2 for w in shared) / (norm * n)
+            if s >= self.threshold:
+                hits.append((s, rec))
+        hits.sort(key=lambda h: (-h[0], effective_time(h[1])))
+        out, seen = [], set()
+        for _, rec in hits:
+            if rec["title"] in seen:
+                continue
+            seen.add(rec["title"])
+            out.append(rec)
+            if len(out) == self.limit:
+                break
+        out.sort(key=effective_time)
+        return [{"date": iso(effective_time(x))[:10], "source": x["source"], "title": x["title"]} for x in out]
+
+
 def build_brief_feed(store: dict, health: list[dict], now: datetime, args) -> dict:
     start = now - timedelta(hours=args.window_hours)
     window = [dict(v) for v in store.values() if start <= effective_time(v) <= now + timedelta(minutes=10)]
@@ -562,7 +609,8 @@ def build_brief_feed(store: dict, health: list[dict], now: datetime, args) -> di
                 c["_merged"] += 1
                 # only a different outlet counts as corroboration
                 if rec["source"] != c["source"] and rec["source"] not in {x["source"] for x in c["corroboration"]}:
-                    c["corroboration"].append({"source": rec["source"], "url": rec["url"], "title": rec["title"]})
+                    c["corroboration"].append({"source": rec["source"], "url": rec["url"], "title": rec["title"],
+                                               "publishedAt": rec["publishedAt"]})
                 c["relevance"] = max(c["relevance"], rec["relevance"])
                 c["anchored"] = c["anchored"] or rec["anchored"]
                 c["signals"] = sorted(set(c["signals"]) | set(rec["signals"]))
@@ -577,7 +625,9 @@ def build_brief_feed(store: dict, health: list[dict], now: datetime, args) -> di
     total_merged = sum(c["_merged"] for c in clusters)
 
     # developing stories: similar coverage 24–72h ago (from the rolling store)
-    earlier = [title_tokens(v["title"]) for v in store.values() if effective_time(v) < start]
+    # Kept at 72h so this flag means the same as before, although the store now keeps 14 days.
+    recent = now - timedelta(hours=72)
+    earlier = [title_tokens(v["title"]) for v in store.values() if recent <= effective_time(v) < start]
     for c in clusters:
         n_prev = sum(1 for t in earlier if jaccard(c["_tok"], t) >= args.developing_threshold)
         c["earlier_coverage"] = n_prev
@@ -609,6 +659,13 @@ def build_brief_feed(store: dict, health: list[dict], now: datetime, args) -> di
         if c["relevance"] < 20 and c.get("summary"):
             c["summary"] = lead_summary(c["summary"], max_chars=200, max_sentences=1)
 
+    finder = EarlierReports(store, start, args.earlier_threshold, args.max_earlier)
+    for c in keep:
+        c["earlier_reports"] = finder.find(title_tokens(c["title"])) if c["relevance"] > 0 else []
+        dates = [d for d in [effective_time(c)] + [parse_dt(x.get("publishedAt")) for x in c["corroboration"]] if d]
+        c["news_dates"] = {"oldest": iso(min(dates))[:10], "latest": iso(max(dates))[:10]}
+    memory_from = min((effective_time(v) for v in store.values()), default=now)
+
     failed = [h["name"] for h in health if not h["ok"]]
     return {
         "schema": SCHEMA_VERSION,
@@ -625,6 +682,7 @@ def build_brief_feed(store: dict, health: list[dict], now: datetime, args) -> di
             "time_assumed": sum(1 for c in keep if c["timeAssumed"]),
             "developing": sum(1 for c in keep if c["developing"]),
         },
+        "memory": {"days": args.keep_hours // 24, "from": iso(memory_from)},
         "health": {"feeds_ok": sum(h["ok"] for h in health), "feeds_total": len(health),
                    "failed": failed, "feeds": health},
         "items": keep,
@@ -654,6 +712,8 @@ def build_markdown(brief: dict) -> str:
         + (f" Failed: {', '.join(h['failed'])}." if h["failed"] else ""),
         f"- Schema {brief['schema']}. Same-language duplicates are merged here; the same story in BM and English "
         "may still appear twice and should be merged when writing the brief.",
+        f"- Memory goes back to {brief['memory']['from'][:10]} (keeps {brief['memory']['days']} days). "
+        "'Possible earlier reports' share rare words with the headline; check that they are the same story.",
         "",
         "## Stories (UTM/HE-linked first, then by relevance)",
         "",
@@ -678,6 +738,9 @@ def build_markdown(brief: dict) -> str:
         lines.append(f"- Link: {c['url']}")
         if c.get("corroboration"):
             lines.append("- Also reported by: " + "; ".join(f"{x['source']} ({x['url']})" for x in c["corroboration"]))
+        if c.get("earlier_reports"):
+            lines.append("- Possible earlier reports: " + "; ".join(
+                f"{x['date']} {x['source']}: {x['title']}" for x in c["earlier_reports"]))
         if c.get("summary"):
             lines.append(f"- Lead: {c['summary']}")
         lines.append("")
@@ -706,7 +769,7 @@ def main() -> int:
     ap.add_argument("--store-path", help="Rolling store file (default: <output-dir>/store.json). "
                     "CI keeps it outside the published folder, on its own branch.")
     ap.add_argument("--window-hours", type=int, default=24, help="Brief window (daily brief = 24)")
-    ap.add_argument("--keep-hours", type=int, default=72, help="Rolling store retention")
+    ap.add_argument("--keep-hours", type=int, default=336, help="Rolling store retention")
     ap.add_argument("--max-fetch", type=int, default=50, help="Max items read per feed")
     ap.add_argument("--max-items", type=int, default=70, help="Max stories in brief_feed.json")
     ap.add_argument("--max-background", type=int, default=15, help="No-signal stories kept for context")
@@ -714,6 +777,8 @@ def main() -> int:
     ap.add_argument("--cluster-threshold", type=float, default=0.55)
     ap.add_argument("--lead-threshold", type=float, default=0.4)
     ap.add_argument("--developing-threshold", type=float, default=0.4)
+    ap.add_argument("--earlier-threshold", type=float, default=0.20)
+    ap.add_argument("--max-earlier", type=int, default=3, help="Earlier headlines listed per story")
     ap.add_argument("--fetch-bodies", action="store_true", help="Fetch article page when feed text is thin")
     ap.add_argument("--delay", type=float, default=1.0)
     ap.add_argument("--offline-csv", help="Build outputs from a v1 latest_news.csv (testing)")
