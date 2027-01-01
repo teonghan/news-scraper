@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2027-01-02T00:47:15+08:00 (MYT). Window: last 24 hours, from 2027-01-01T00:47:15+08:00.
-- Stories in window: 315. Relevant: 138. Listed below: 70. Duplicates merged: 133. UTM named: 0. UTM/HE-linked: 33.
+- As of: 2027-01-02T01:47:15+08:00 (MYT). Window: last 24 hours, from 2027-01-01T01:47:15+08:00.
+- Stories in window: 316. Relevant: 140. Listed below: 70. Duplicates merged: 127. UTM named: 0. UTM/HE-linked: 33.
 - Feeds OK: 13 of 13.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 - Memory goes back to 2026-12-28 (keeps 14 days). 'Possible earlier reports' share rare words with the headline; check that they are the same story.
@@ -70,6 +70,7 @@
 - Sinar Harian (tier 1, ms), 2027-01-01T13:12:00+08:00. Relevance 32, confidence 0.9. Utm/he link.
 - Signals: he_sector, welfare
 - Link: https://www.sinarharian.com.my/article/810746/berita/nasional/mahasiswa-tidak-seharusnya-diperlakukan-seperti-penjenayah---adam-adli
+- Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli
 - Lead: Mahasiswa tidak seharusnya diperlakukan seperti penjenayah hanya kerana berani menyuarakan pandangan dan menyatakan bantahan.Timbalan Menteri Pendidikan Tinggi, Adam Adli Abd Halim berkata, kebebasan bersuara dan kebebasan akademik merupakan prinsip asas yang wajib dihormati dan dipertahankan oleh setiap institusi pengajian tinggi (IPT).Beliau berkata demikian susulan laporan berhubung tindakan serbuan pihak…
 
 ### 10. Three UTeM students test negative for drugs
@@ -212,6 +213,7 @@
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPMm90RGZjaks4Z2ljWlNqWlhFWWhScVRKNFFTSDZNdWFKOWprQlBNdWRUeGxyMHVjS3BtSUFQMXdyb0lPOEtBVW5nUXNna0QxTWxsYlZ2SzhRSVNGVERQM1FJWFpHdTBYdzBkSW8yV09keFdsaTZtX3I4XzFCcE1lcU9WMVRCUG5RbXpOOTFscEQ2ZEQ0SGRLbDdvLURqQTVLZUItdjZHTUxtRXVmY3hF0gGvAUFVX3lxTE8yb3REZmNqSzhnaWNaU2paWEVZaFJxVEo0UVNINk11YUo5amtCUE11ZFR4bHIwdWNLcG1JQVAxd3JvSU84S0FVbmdRc2drRDFNbGxiVnZLOFFJU0ZURFAzUUlYWkd1MFh3MGRJbzJXT2R4V2xpNm1fcjhfMUJwTWVxT1YxVEJQblFtek45MWxwRDZkRDRIZEtsN28tRGpBNUtlQi12NkdNTG1FdWZjeEU?oc=5
 - Also reported by: Kosmo Online (https://news.google.com/rss/articles/CBMilgFBVV95cUxQTHpLNFdjS1B3Zkw4dk9ubzRhdEF4cDRVaUxOOVZhRXN2SGFhX2txelBXcmxoTmJjTTJGY1ZZWDNZRlJvVWkySmNQNmUwOC1XcUVVUXhETkQyMlNRYnlYaXhTR1ZiRFV1RVN2X25TVFVRcHhrOGF4VlB4M1RFTkI3V0tYN25zWFp6akptVDRMV1dpLWhjYUE?oc=5)
+- Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli
 
 ### 30. Utem raid: Deputy minister decries intimidation, varsity cites drug report
 
@@ -221,10 +223,11 @@
 
 ### 31. Adam Adli kesal tindakan intimidasi mahasiswa UTeM
 
-- Buletin TV3 (tier 3, ms), 2027-01-01T09:48:01+08:00. Relevance 20, confidence 0.67. Utm/he link.
+- Buletin TV3 (tier 3, ms), 2027-01-01T09:48:01+08:00. Relevance 20, confidence 0.67. Utm/he link, developing.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXBkZ3lzeEVPRWJ5UDBHelpMZHItTXk3UzloeXFJVnNtYkNtbkFUWmpmNE9nNWNYbTluUnhYWk1lZUdFREpyYmhGVUxXd1JISmVUdGNrbmFtSkdkUGN4NmRPMjNGb0ZlZndvN3I5UVBqRENtaVlfM0o5OEFLX1kxbXVxaDdqUm5vWWxtMFJjbw?oc=5
 - Also reported by: Suara Keadilan (https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTRDNzdLb0FPR01FOE5Ic3Q3ZWwyaFFXWWVPZmVoUFBrb1VoSFpVWlRFbEhoVE5sbFVBclhfbi1kMG05OWJlRE1saGdiWlJrNEhFWDJoVnI3VVN6RWtMWTBDWDB6SnJxcXdnU3RRc1phS3ZZZmpVSHVnUW82dkotNktadzJMS0YxclJtal92dTFyandKSXloMFJ2NmdPV0U?oc=5); Newswav (https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xfZHFfWTdnQVNfLS0ybmlLUlJNWnJHbllNdWtRYkhIN0I0QjF3WEVERlRaS2lHTlN5YklGMW5lOGVYRFdzSDREbnhWbHlmb0hMbzJINGJ2Nm9lZF9sNGhNVEgtMy02S0M1YmFRYWtpSmlvQjRvZU5DSTd4ZkRlQUNCS3BoYklQR1ptbWtzSE02aXpZeENnTzljRFBuTFZoN1F2YU5vVk9vOFhLcVE?oc=5)
+- Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli
 
 ### 32. Intimidasi terhadap mahasiswa, tenaga akademik, pendekatan lapuk - Adam Adli
 
@@ -232,6 +235,7 @@
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY3c0cU1MejFwSk51XzNLNXdoZEk2b3VOSlV3eS1IdUVKaDR5QnRFOTVNSElkOEpBdWIzNmZuMDBTUjNqZUtDUEJNalFfME9ZWkJiWVctQURDMGtIbUctZlFRTDM0c1lHRlFXUEdod1RBRVBoOVpLODN4LTY2U3RLSXp4aVMxREhuUVl1WjVBbDQ3UHI4Sm45c1RoVk90dHJwa2djQ0xhdHE5ZmxWMkJFVnAwbGZERk1EdFlNRTBPSTLSAcYBQVVfeXFMTkxhZVE4aFZVZFkzSzE2U0Q0Vlg4NTdMV09nZzI2bU1iSU5nYk9mX21fanVQZkpuU3JwMElvaG1TSXhxRkwzbnY2Z1FGM3d1YWhwSnkzUXJhTzZZT2cyMnJYMHF5bVRzdGRuYnlBNnE1ejBqQjJLdklONG5jT1Rxa0o1eXRjSndRblFNVWRTM3AtOTNFal9hdl85Y0pLa0V5VTZzS2VrT1h6ZUk3LUJDVUpRc1VQQ1VTaEtsWGtIS2Z3X21NbXdR?oc=5
 - Also reported by: Malaysia Tribune (https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2dNRWtNdVZUMjBCSU9sSWZjRE9tdFE4c29vZU9LT3ZOY3V4UU1vSjRfRUotRjVJT0hBVXM4U3lDTnk2UDFENmE2Mnc3bExBNnlIOXdqUWFJT3pySlBBSjFjM0hFQzV4bG9sdWd2SERoaUt1SkRLZzVCckhWVkJLLWJVdHE1el84Y1RfdUdYUmJKZzA?oc=5)
+- Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli
 
 ### 33. Kemasukan 2027: Sebuah lagi universiti awam tidak lagi akan mempertimbangkan transkrip akademik.
 
