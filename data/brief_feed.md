@@ -1,6 +1,6 @@
 # UTM risk brief feed
 
-- As of: 2027-01-02T00:40:22+08:00 (MYT). Window: last 24 hours, from 2027-01-01T00:40:22+08:00.
+- As of: 2027-01-02T00:47:15+08:00 (MYT). Window: last 24 hours, from 2027-01-01T00:47:15+08:00.
 - Stories in window: 315. Relevant: 138. Listed below: 70. Duplicates merged: 133. UTM named: 0. UTM/HE-linked: 33.
 - Feeds OK: 13 of 13.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
