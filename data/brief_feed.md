@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2027-01-02T05:47:14+08:00 (MYT). Window: last 24 hours, from 2027-01-01T05:47:14+08:00.
-- Stories in window: 308. Relevant: 135. Listed below: 70. Duplicates merged: 119. UTM named: 0. UTM/HE-linked: 31.
+- As of: 2027-01-02T06:43:18+08:00 (MYT). Window: last 24 hours, from 2027-01-01T06:43:18+08:00.
+- Stories in window: 294. Relevant: 132. Listed below: 70. Duplicates merged: 121. UTM named: 0. UTM/HE-linked: 31.
 - Feeds OK: 13 of 13.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 - Memory goes back to 2026-12-28 (keeps 14 days). 'Possible earlier reports' share rare words with the headline; check that they are the same story.
@@ -70,7 +70,7 @@
 - Sinar Harian (tier 1, ms), 2027-01-01T13:12:00+08:00. Relevance 32, confidence 0.9. Utm/he link.
 - Signals: he_sector, welfare
 - Link: https://www.sinarharian.com.my/article/810746/berita/nasional/mahasiswa-tidak-seharusnya-diperlakukan-seperti-penjenayah---adam-adli
-- Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli; 2027-01-01 Harian Metro: Intimidasi terhadap mahasiswa, tenaga akademik, pendekatan lapuk - Adam Adli
+- Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli; 2027-01-01 Harian Metro: Intimidasi terhadap mahasiswa, tenaga akademik, pendekatan lapuk - Adam Adli; 2027-01-01 Malaysia Tribune: Adam Adli kesal tindakan intimidasi terhadap mahasiswa UTeM
 - Lead: Mahasiswa tidak seharusnya diperlakukan seperti penjenayah hanya kerana berani menyuarakan pandangan dan menyatakan bantahan.Timbalan Menteri Pendidikan Tinggi, Adam Adli Abd Halim berkata, kebebasan bersuara dan kebebasan akademik merupakan prinsip asas yang wajib dihormati dan dipertahankan oleh setiap institusi pengajian tinggi (IPT).Beliau berkata demikian susulan laporan berhubung tindakan serbuan pihak…
 
 ### 10. Three UTeM students test negative for drugs
@@ -221,13 +221,13 @@
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQVGlUdWZhTERWandFWmRVVXBjeXA3WGJPeFdYbHBLR3hGTXB0OVhJc0t0RWtDd1B6Um1saExRekZ6dDZEcUNWejBOVlBoY19LVUN1QXF2cks1bEV2Y3l0TTRaaGY0RzRJZDZKdWRVcENMaGZBZ3FpNFdWcUVLeWNzejd6ZkM3WjNtc3E4Yk5tcFk2QUdzVnlkMHR5a1UwWmk2cld2LTBiUURlTzhQVk5rc2dhcw?oc=5
 
-### 31. Adam Adli kesal tindakan intimidasi terhadap mahasiswa UTeM
+### 31. Adam Adli kesal tindakan intimidasi mahasiswa UTeM
 
-- Malaysia Tribune (tier 3, ms), 2027-01-01T06:14:07+08:00. Relevance 20, confidence 0.67. Utm/he link, developing.
+- Buletin TV3 (tier 3, ms), 2027-01-01T09:48:01+08:00. Relevance 20, confidence 0.67. Utm/he link, developing.
 - Signals: he_sector
-- Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2dNRWtNdVZUMjBCSU9sSWZjRE9tdFE4c29vZU9LT3ZOY3V4UU1vSjRfRUotRjVJT0hBVXM4U3lDTnk2UDFENmE2Mnc3bExBNnlIOXdqUWFJT3pySlBBSjFjM0hFQzV4bG9sdWd2SERoaUt1SkRLZzVCckhWVkJLLWJVdHE1el84Y1RfdUdYUmJKZzA?oc=5
-- Also reported by: Buletin TV3 (https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXBkZ3lzeEVPRWJ5UDBHelpMZHItTXk3UzloeXFJVnNtYkNtbkFUWmpmNE9nNWNYbTluUnhYWk1lZUdFREpyYmhGVUxXd1JISmVUdGNrbmFtSkdkUGN4NmRPMjNGb0ZlZndvN3I5UVBqRENtaVlfM0o5OEFLX1kxbXVxaDdqUm5vWWxtMFJjbw?oc=5); Suara Keadilan (https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTRDNzdLb0FPR01FOE5Ic3Q3ZWwyaFFXWWVPZmVoUFBrb1VoSFpVWlRFbEhoVE5sbFVBclhfbi1kMG05OWJlRE1saGdiWlJrNEhFWDJoVnI3VVN6RWtMWTBDWDB6SnJxcXdnU3RRc1phS3ZZZmpVSHVnUW82dkotNktadzJMS0YxclJtal92dTFyandKSXloMFJ2NmdPV0U?oc=5); Newswav (https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xfZHFfWTdnQVNfLS0ybmlLUlJNWnJHbllNdWtRYkhIN0I0QjF3WEVERlRaS2lHTlN5YklGMW5lOGVYRFdzSDREbnhWbHlmb0hMbzJINGJ2Nm9lZF9sNGhNVEgtMy02S0M1YmFRYWtpSmlvQjRvZU5DSTd4ZkRlQUNCS3BoYklQR1ptbWtzSE02aXpZeENnTzljRFBuTFZoN1F2YU5vVk9vOFhLcVE?oc=5)
-- Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli; 2027-01-01 Harian Metro: Intimidasi terhadap mahasiswa, tenaga akademik, pendekatan lapuk - Adam Adli
+- Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXBkZ3lzeEVPRWJ5UDBHelpMZHItTXk3UzloeXFJVnNtYkNtbkFUWmpmNE9nNWNYbTluUnhYWk1lZUdFREpyYmhGVUxXd1JISmVUdGNrbmFtSkdkUGN4NmRPMjNGb0ZlZndvN3I5UVBqRENtaVlfM0o5OEFLX1kxbXVxaDdqUm5vWWxtMFJjbw?oc=5
+- Also reported by: Suara Keadilan (https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTRDNzdLb0FPR01FOE5Ic3Q3ZWwyaFFXWWVPZmVoUFBrb1VoSFpVWlRFbEhoVE5sbFVBclhfbi1kMG05OWJlRE1saGdiWlJrNEhFWDJoVnI3VVN6RWtMWTBDWDB6SnJxcXdnU3RRc1phS3ZZZmpVSHVnUW82dkotNktadzJMS0YxclJtal92dTFyandKSXloMFJ2NmdPV0U?oc=5); Newswav (https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xfZHFfWTdnQVNfLS0ybmlLUlJNWnJHbllNdWtRYkhIN0I0QjF3WEVERlRaS2lHTlN5YklGMW5lOGVYRFdzSDREbnhWbHlmb0hMbzJINGJ2Nm9lZF9sNGhNVEgtMy02S0M1YmFRYWtpSmlvQjRvZU5DSTd4ZkRlQUNCS3BoYklQR1ptbWtzSE02aXpZeENnTzljRFBuTFZoN1F2YU5vVk9vOFhLcVE?oc=5)
+- Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli; 2027-01-01 Harian Metro: Intimidasi terhadap mahasiswa, tenaga akademik, pendekatan lapuk - Adam Adli; 2027-01-01 Malaysia Tribune: Adam Adli kesal tindakan intimidasi terhadap mahasiswa UTeM
 
 ### 32. Tragedi Nepal: Dua rakyat Malaysia dikenal pasti menerusi padanan DNA
 
@@ -384,14 +384,7 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Wanita maut, suami cedera, motosikal berkuasa tinggi terbabas
 - Lead: Seorang wanita maut manakala tiga lagi cedera selepas sebuah bas pelancongan dipercayai membawa pelancong dari China terbabas sebelum terbalik dalam kemalangan di Jalan Batang Kali-Genting Highlands di sini pada Jumaat.Dalam kejadian kira-kira jam 11 pagi itu, bas berkenaan membawa seramai 27 penumpang terdiri daripada enam lelaki dewasa, 17 wanita dewasa dan empat kanak-kanak.Penolong Pengarah Operasi Jabatan Bomba…
 
-### 52. 580 Gaza Patients Died Awaiting Medical Evacuation In 2026: Official
-
-- Bernama (tier 1, en), 2027-01-01T06:15:23+08:00. Relevance 23, confidence 0.82. Developing.
-- Signals: safety_death, intl
-- Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsZWZXNEZTeV94UDltYjlfTVhaaE9KNDhPY2dQQU83QWN1N3FBYXhfNFoxLVlJNzZjV1JnXzdWWmxyOHNzbXl5S01pdXJLeW5rRU5VOGlWSEh2Zw?oc=5
-- Possible earlier reports: 2026-12-31 Bernama: 580 Gaza Patients Died Awaiting Medical Evacuation In 2026: Official
-
-### 53. Ibu dan anak dicekup berkhalwat dalam rumah sama
+### 52. Ibu dan anak dicekup berkhalwat dalam rumah sama
 
 - Sinar Harian (tier 1, ms), 2027-01-01T19:55:00+08:00. Relevance 22, confidence 0.9.
 - Signals: campus_geo, sensitivity
@@ -399,28 +392,28 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Suspek curi pakaian dalam wanita di ampaian dicekup
 - Lead: Tindakan seorang lelaki bermalam di rumah bekas isterinya membawa padah apabila kedua-duanya ditahan kerana disyaki berkhalwat dalam pemeriksaan di sebuah rumah pangsa di Pasir Gudang, awal pagi Jumaat.Lebih mengejutkan, pemeriksaan penguat kuasa Jabatan Agama Islam Negeri Johor (JAINJ) turut menemukan ibu kepada wanita berkenaan bersama seorang lelaki berstatus duda di bilik berasingan dalam rumah sama.Menurut…
 
-### 54. Karyawan slams racist attacks on singer after IShowSpeed ayam gepuk controversy
+### 53. Karyawan slams racist attacks on singer after IShowSpeed ayam gepuk controversy
 
 - Free Malaysia Today (tier 2, en), 2027-01-01T11:03:38+08:00. Relevance 22, confidence 0.8.
 - Signals: sensitivity, reputation
 - Link: https://www.freemalaysiatoday.com/category/nation/2027/01/01/karyawan-slams-racist-attacks-on-singer-after-ishowspeed-ayam-gepuk-controversy
 - Lead: Singer Vanessa Reynauld accompanied American streamer IShowSpeed during his visit to Malaysia this week. PETALING JAYA: The Malaysian Artistes’ Association (Karyawan) has warned that it will act against those posting racist comments about singer Vanessa Reynauld following the backlash over her recommendation of ayam gepuk to American streamer IShowSpeed.
 
-### 55. Iranian Envoy To Vatican Urges Religious Leaders To Unite To End Wars, Achieve Lasting Peace
+### 54. Iranian Envoy To Vatican Urges Religious Leaders To Unite To End Wars, Achieve Lasting Peace
 
 - Bernama (tier 1, en), 2027-01-01T19:47:17+08:00. Relevance 20, confidence 0.9. Time assumed.
 - Signals: sensitivity, intl
 - Link: http://www.bernama.com/en/news.php?id=2654051
 - Lead: LONDON, Jan 1 (Bernama-IRNA) -- Iran’s Ambassador to the Vatican, Mohammad-Hossein Mokhtari, has stressed the need for the world to move beyond the logic of force and violence, calling for religious leaders to unite to end wars and establish lasting and just peace, the Islamic Republic News Agency (IRNA) reported.
 
-### 56. Enforcement of Cybercrime Act 2026 timely with spike in online scams, say cops
+### 55. Enforcement of Cybercrime Act 2026 timely with spike in online scams, say cops
 
 - Free Malaysia Today (tier 2, en), 2027-01-01T12:37:00+08:00. Relevance 17, confidence 0.8.
 - Signals: scam, policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2027/01/01/enforcement-of-cybercrime-act-2026-timely-with-spike-in-online-scams-say-cops
 - Lead: Bukit Aman CCID director Rusdi Isa said police recorded 61,876 online scam cases between January and November 2026 involving losses of RM1.73 billion.
 
-### 57. Akta Jenayah Siber 2026 perluas tindakan terhadap ancaman digital
+### 56. Akta Jenayah Siber 2026 perluas tindakan terhadap ancaman digital
 
 - Sinar Harian (tier 1, ms), 2027-01-01T10:38:00+08:00. Relevance 17, confidence 0.9.
 - Signals: scam, policy
@@ -428,14 +421,14 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Agong perkenan Akta Jenayah Siber 2026, kuat kuasa 1 Januari ini - PMO; 2026-12-30 Sinar Harian: Akta Jenayah Siber 2026 berkuat kuasa 1 Januari, perluas skop kesalahan siber - MKN; 2026-12-31 Sinar Harian: Ancaman siber: BNM ingatkan rakyat lindungi maklumat perbankan
 - Lead: Penipuan digital, kecurian identiti dan penyalahgunaan teknologi kecerdasan buatan (AI) antara ancaman jenayah siber yang bakal ditangani menerusi penguatkuasaan Akta Jenayah Siber 2026 (Akta…
 
-### 58. PM Anwar Extends Condolences Over Death Of BJ Habibie's Son
+### 57. PM Anwar Extends Condolences Over Death Of BJ Habibie's Son
 
 - Bernama (tier 1, en), 2027-01-01T23:47:20+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2654102
 - Lead: KUALA LUMPUR, Jan 1 (Bernama) -- Prime Minister Datuk Seri Anwar Ibrahim has extended his condolences to the family of the late former Indonesian president B.J.
 
-### 59. Woman Dies Of Suspected Heart Attack At Pesta Pulau Pinang
+### 58. Woman Dies Of Suspected Heart Attack At Pesta Pulau Pinang
 
 - Bernama (tier 1, en), 2027-01-01T21:47:17+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
@@ -443,12 +436,19 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Gerakan sahkan tiada masalah dengan parti komponen PN Pulau Pinang; 2026-12-30 Sinar Harian: Rashidi tarik balik peletakan jawatan, UMNO Pulau Pinang tidak dimaklumkan
 - Lead: KEPALA BATAS, Jan 1 (Bernama) -- A local woman died after suffering a suspected heart attack while on the "Challenger" ride at Pesta Pulau Pinang in Kubang Menerong near here last night.
 
-### 60. Kepulangan Leftenan Mohamad Farid berakhir tragedi
+### 59. Kepulangan Leftenan Mohamad Farid berakhir tragedi
 
 - Utusan Malaysia (tier 1, ms), 2027-01-01T21:40:10+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.utusan.com.my/terkini/2027/01/kepulangan-leftenan-mohamad-farid-berakhir-tragedi/
 - Lead: Ahli keluarga tidak menyangka Kepulangan Leftenan Mohamad Farid Embok Mosik, 34, yang dinanti bertukar menjadi detik hitam buat mereka sekeluarga setelah arwah bersama dua anak lelakinya maut dalam…
+
+### 60. One Of Two Men Reported Missing In Ipoh River Found Dead
+
+- Bernama (tier 1, en), 2027-01-01T20:43:00+08:00. Relevance 15, confidence 0.82. New this run.
+- Signals: safety_death
+- Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTHhNdVNzbWhxMkFkR0VVamlzdTIxd1psdThpSmlMQWI2UTZFMkNJVlF3RjZJRDVnbV9pYXpmRkhnenhwUnp6VVEtdGtOd0FrdGxhdzZFeTFDUmhPd0Exa0hkbmVjZ2s?oc=5
+- Possible earlier reports: 2026-12-28 Malay Mail: Missing fisherman taken by crocodile in Lahad Datu found dead on third day of search; 2026-12-29 Malay Mail: Man, 63, found dead after falling into river while heading to farm in Kelantan; 2026-12-31 Bernama: Remand For Three Men Extended Over Murder Of Woman Found In Tumpat River
 
 ### 61. Nephew Recalls Childhood Bond With JMF Officer Killed In Yong Peng Crash
 
