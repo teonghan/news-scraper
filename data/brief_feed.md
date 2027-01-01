@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2027-01-01T23:47:20+08:00 (MYT). Window: last 24 hours, from 2026-12-31T23:47:20+08:00.
-- Stories in window: 315. Relevant: 140. Listed below: 70. Duplicates merged: 139. UTM named: 0. UTM/HE-linked: 33.
+- As of: 2027-01-02T00:40:22+08:00 (MYT). Window: last 24 hours, from 2027-01-01T00:40:22+08:00.
+- Stories in window: 315. Relevant: 138. Listed below: 70. Duplicates merged: 133. UTM named: 0. UTM/HE-linked: 33.
 - Feeds OK: 13 of 13.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 - Memory goes back to 2026-12-28 (keeps 14 days). 'Possible earlier reports' share rare words with the headline; check that they are the same story.
@@ -120,7 +120,7 @@
 - BERITA Mediacorp (tier 3, ms), 2027-01-01T10:47:00+08:00. Relevance 22, confidence 0.62. Utm/he link.
 - Signals: campus_geo, env_health
 - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkY4WF9qOW14aUR5MmdrVm80RG1BdGVsczZlaERDWW5BazJRNmQya1E2ZWVWSXNfZTNwTGR6dDRGamt2YU5wcnZzcGt0S1Q5Y1AyRGxhOUM3U0NGMjZ4dXJyMWVPU05VTGp2alFPWno0bWtWNGxrX0o4RUxTMVJ3TlBIZ2I1blRPSUY3Q2xNUVREQVlNUDBjOXZUUG5zWkVIelIwMmdJeHdVamVLNHp4MW1EZlEwd2F4WVBwWXp3?oc=5
-- Possible earlier reports: 2026-12-29 www.beritaharian.sg: Banjir di Johor paksa 524 penduduk di Mersing, Kota Tinggi berpindah; 2026-12-29 Berita Harian: Banjir: 531 mangsa masih berlindung di PPS di Mersing, Kota Tinggi; 2026-12-29 Buletin TV3: 531 mangsa banjir masih berlindung di PPS di Mersing, Kota Tinggi
+- Possible earlier reports: 2026-12-29 www.beritaharian.sg: Banjir di Johor paksa 524 penduduk di Mersing, Kota Tinggi berpindah; 2026-12-29 Berita Harian: Banjir: 531 mangsa masih berlindung di PPS di Mersing, Kota Tinggi; 2027-01-01 Harian Metro: Empat daerah di Johor berisiko banjir 2 hingga 4 Januari
 
 ### 17. Number Of Flood Evacuees Drops In Johor, Rises In Perak
 
@@ -132,11 +132,10 @@
 
 ### 18. Empat daerah di Johor berisiko banjir mulai 2 hingga 4 Januari
 
-- Astro Awani (tier 1, ms), 2027-01-01T07:40:17+08:00. Relevance 22, confidence 0.87. Utm/he link, developing.
+- Astro Awani (tier 1, ms), 2027-01-01T07:40:17+08:00. Relevance 22, confidence 0.82. Utm/he link, developing.
 - Signals: campus_geo, env_health
 - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxPd0sxem5oNExLNUJ1bjY1SlFKcnNmTjNsazFKdldPOURIa3JLMGItRGNNbDJmcnN5dGgzYXZSWWlRc0lfeXFwMjlqYkJtWEsxWUZGUEFsRzgwcTVWVXRqU01uUkZLVnZfQVhLekJhQmZvTE51eTR4RnpaTmdTVmhOLWtLelZBeGxjTmh0LW9PY0c1U1BBa2RuUlpvVQ?oc=5
-- Also reported by: Harian Metro (https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmEyV1AwdFJsLTlURXJXSUw0OXctd2hiaFF2N3BTNzBsNmhYTEE2Q0pmZW9OeWFJV2RwREtBUmgtaEd2bkZkcnoySzBKSGJPRWZBa1lWTWIxckFWVXVYdHRMRGU5R1FQZHYwQnNFeF8wQXY4Q2ZQNDItTFRWRXhjZUFiVEllT3M4c0NCY2l1ZmNyWWQtbUkwT1Q0UllXdk1GNVdqaXhreDlSbVnSAbABQVVfeXFMUEYxTmhaOGFEbXdicXU1VzFvLV94M09IUGtFS2t2Q211T2ZkWFdVeUJxcEx1dGRUOE9zS0tqODFfaHpkQ0pUMjh5OURVSFhGaXllUDlhMVMwZGk4MXJmUDh5ejByaTVraUdyaFc2cV9DcEYwR1ByUnlnOTdJQTYxZ0VWSTBZN3VaZlVrN3BNQXdYVFk4QzVpaTNJTFgzYzJ6ZmVlNnlEajZnZzA1clZkYzA?oc=5)
-- Possible earlier reports: 2026-12-30 Sinar Harian: Apa yang akan berlaku mulai 1 Januari 2027, ini yang perlu anda tahu; 2026-12-31 Sinar Harian: 8 juta rakyat terima SARA bulanan mulai 8 Januari 2027 - MOF; 2026-12-31 Sinar Harian: Empat daerah di Johor berisiko banjir | Sinar Harian
+- Possible earlier reports: 2026-12-31 Sinar Harian: 8 juta rakyat terima SARA bulanan mulai 8 Januari 2027 - MOF; 2026-12-31 Sinar Harian: Empat daerah di Johor berisiko banjir | Sinar Harian; 2027-01-01 Harian Metro: Empat daerah di Johor berisiko banjir 2 hingga 4 Januari
 
 ### 19. Projek USF selesai, pertimbang diperluas ke institusi pendidikan lain di bawah KPM
 
@@ -209,9 +208,10 @@
 
 ### 29. Isu UTeM jangan jejaskan pembelajaran mahasiswa
 
-- Berita Harian (tier 1, ms), 2027-01-01T14:15:09+08:00. Relevance 20, confidence 0.82. Utm/he link.
+- Berita Harian (tier 1, ms), 2027-01-01T14:15:09+08:00. Relevance 20, confidence 0.87. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPMm90RGZjaks4Z2ljWlNqWlhFWWhScVRKNFFTSDZNdWFKOWprQlBNdWRUeGxyMHVjS3BtSUFQMXdyb0lPOEtBVW5nUXNna0QxTWxsYlZ2SzhRSVNGVERQM1FJWFpHdTBYdzBkSW8yV09keFdsaTZtX3I4XzFCcE1lcU9WMVRCUG5RbXpOOTFscEQ2ZEQ0SGRLbDdvLURqQTVLZUItdjZHTUxtRXVmY3hF0gGvAUFVX3lxTE8yb3REZmNqSzhnaWNaU2paWEVZaFJxVEo0UVNINk11YUo5amtCUE11ZFR4bHIwdWNLcG1JQVAxd3JvSU84S0FVbmdRc2drRDFNbGxiVnZLOFFJU0ZURFAzUUlYWkd1MFh3MGRJbzJXT2R4V2xpNm1fcjhfMUJwTWVxT1YxVEJQblFtek45MWxwRDZkRDRIZEtsN28tRGpBNUtlQi12NkdNTG1FdWZjeEU?oc=5
+- Also reported by: Kosmo Online (https://news.google.com/rss/articles/CBMilgFBVV95cUxQTHpLNFdjS1B3Zkw4dk9ubzRhdEF4cDRVaUxOOVZhRXN2SGFhX2txelBXcmxoTmJjTTJGY1ZZWDNZRlJvVWkySmNQNmUwOC1XcUVVUXhETkQyMlNRYnlYaXhTR1ZiRFV1RVN2X25TVFVRcHhrOGF4VlB4M1RFTkI3V0tYN25zWFp6akptVDRMV1dpLWhjYUE?oc=5)
 
 ### 30. Utem raid: Deputy minister decries intimidation, varsity cites drug report
 
@@ -224,7 +224,7 @@
 - Buletin TV3 (tier 3, ms), 2027-01-01T09:48:01+08:00. Relevance 20, confidence 0.67. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXBkZ3lzeEVPRWJ5UDBHelpMZHItTXk3UzloeXFJVnNtYkNtbkFUWmpmNE9nNWNYbTluUnhYWk1lZUdFREpyYmhGVUxXd1JISmVUdGNrbmFtSkdkUGN4NmRPMjNGb0ZlZndvN3I5UVBqRENtaVlfM0o5OEFLX1kxbXVxaDdqUm5vWWxtMFJjbw?oc=5
-- Also reported by: Suara Keadilan (https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTRDNzdLb0FPR01FOE5Ic3Q3ZWwyaFFXWWVPZmVoUFBrb1VoSFpVWlRFbEhoVE5sbFVBclhfbi1kMG05OWJlRE1saGdiWlJrNEhFWDJoVnI3VVN6RWtMWTBDWDB6SnJxcXdnU3RRc1phS3ZZZmpVSHVnUW82dkotNktadzJMS0YxclJtal92dTFyandKSXloMFJ2NmdPV0U?oc=5)
+- Also reported by: Suara Keadilan (https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTRDNzdLb0FPR01FOE5Ic3Q3ZWwyaFFXWWVPZmVoUFBrb1VoSFpVWlRFbEhoVE5sbFVBclhfbi1kMG05OWJlRE1saGdiWlJrNEhFWDJoVnI3VVN6RWtMWTBDWDB6SnJxcXdnU3RRc1phS3ZZZmpVSHVnUW82dkotNktadzJMS0YxclJtal92dTFyandKSXloMFJ2NmdPV0U?oc=5); Newswav (https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xfZHFfWTdnQVNfLS0ybmlLUlJNWnJHbllNdWtRYkhIN0I0QjF3WEVERlRaS2lHTlN5YklGMW5lOGVYRFdzSDREbnhWbHlmb0hMbzJINGJ2Nm9lZF9sNGhNVEgtMy02S0M1YmFRYWtpSmlvQjRvZU5DSTd4ZkRlQUNCS3BoYklQR1ptbWtzSE02aXpZeENnTzljRFBuTFZoN1F2YU5vVk9vOFhLcVE?oc=5)
 
 ### 32. Intimidasi terhadap mahasiswa, tenaga akademik, pendekatan lapuk - Adam Adli
 
@@ -263,7 +263,7 @@
 
 ### 37. Banjir Nepal: Isteri sahkan Loe Solo meninggal dunia, DNA dipadankan
 
-- Sinar Harian (tier 1, ms), 2027-01-01T23:13:00+08:00. Relevance 27, confidence 0.9. New this run.
+- Sinar Harian (tier 1, ms), 2027-01-01T23:13:00+08:00. Relevance 27, confidence 0.9.
 - Signals: env_health, safety_death
 - Link: https://www.sinarharian.com.my/article/810793/berita/semasa/banjir-nepal-isteri-sahkan-loe-solo-meninggal-dunia-dna-dipadankan
 - Possible earlier reports: 2026-12-29 Sinar Harian: Wanita ditemui meninggal dunia dalam kereta berkunci di parkir; 2026-12-30 Sinar Harian: Lelaki tinggal sendirian ditemukan meninggal dunia dalam rumah
@@ -441,7 +441,7 @@
 
 ### 60. PM Anwar Extends Condolences Over Death Of BJ Habibie's Son
 
-- Bernama (tier 1, en), 2027-01-01T23:47:20+08:00. Relevance 15, confidence 0.9. New this run, time assumed.
+- Bernama (tier 1, en), 2027-01-01T23:47:20+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2654102
 - Lead: KUALA LUMPUR, Jan 1 (Bernama) -- Prime Minister Datuk Seri Anwar Ibrahim has extended his condolences to the family of the late former Indonesian president B.J.
