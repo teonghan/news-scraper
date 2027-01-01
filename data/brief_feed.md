@@ -1,7 +1,7 @@
 # UTM risk brief feed
 
-- As of: 2027-01-02T06:43:18+08:00 (MYT). Window: last 24 hours, from 2027-01-01T06:43:18+08:00.
-- Stories in window: 294. Relevant: 132. Listed below: 70. Duplicates merged: 121. UTM named: 0. UTM/HE-linked: 31.
+- As of: 2027-01-02T06:47:20+08:00 (MYT). Window: last 24 hours, from 2027-01-01T06:47:20+08:00.
+- Stories in window: 294. Relevant: 132. Listed below: 70. Duplicates merged: 125. UTM named: 0. UTM/HE-linked: 31.
 - Feeds OK: 13 of 13.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 - Memory goes back to 2026-12-28 (keeps 14 days). 'Possible earlier reports' share rare words with the headline; check that they are the same story.
@@ -445,7 +445,7 @@
 
 ### 60. One Of Two Men Reported Missing In Ipoh River Found Dead
 
-- Bernama (tier 1, en), 2027-01-01T20:43:00+08:00. Relevance 15, confidence 0.82. New this run.
+- Bernama (tier 1, en), 2027-01-01T20:43:00+08:00. Relevance 15, confidence 0.82.
 - Signals: safety_death
 - Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTHhNdVNzbWhxMkFkR0VVamlzdTIxd1psdThpSmlMQWI2UTZFMkNJVlF3RjZJRDVnbV9pYXpmRkhnenhwUnp6VVEtdGtOd0FrdGxhdzZFeTFDUmhPd0Exa0hkbmVjZ2s?oc=5
 - Possible earlier reports: 2026-12-28 Malay Mail: Missing fisherman taken by crocodile in Lahad Datu found dead on third day of search; 2026-12-29 Malay Mail: Man, 63, found dead after falling into river while heading to farm in Kelantan; 2026-12-31 Bernama: Remand For Three Men Extended Over Murder Of Woman Found In Tumpat River
