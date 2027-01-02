@@ -1,8 +1,8 @@
 # UTM risk brief feed
 
-- As of: 2027-01-02T07:47:15+08:00 (MYT). Window: last 24 hours, from 2027-01-01T07:47:15+08:00.
-- Stories in window: 294. Relevant: 134. Listed below: 70. Duplicates merged: 128. UTM named: 0. UTM/HE-linked: 31.
-- Feeds OK: 13 of 13.
+- As of: 2027-01-02T08:47:43+08:00 (MYT). Window: last 24 hours, from 2027-01-01T08:47:43+08:00.
+- Stories in window: 290. Relevant: 136. Listed below: 70. Duplicates merged: 124. UTM named: 0. UTM/HE-linked: 30.
+- Feeds OK: 5 of 13. Failed: Google News: Bernama, Google News: UTM (EN), Google News: UTM (BM), Google News: Malaysian HE (EN), Google News: KPT / UA (BM), Google News: rankings, Google News: Johor campus area (BM), Google News: peer universities.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 - Memory goes back to 2026-12-28 (keeps 14 days). 'Possible earlier reports' share rare words with the headline; check that they are the same story.
 
@@ -15,15 +15,7 @@
 - Link: https://www.freemalaysiatoday.com/category/nation/2027/01/01/melaka-govt-hopes-for-resolution-to-utem-controversy
 - Lead: Universiti Teknikal Malaysia Melaka had previously denied allegations that a police raid at a student residential college was linked to a peaceful assembly, saying police received a report of alleged drug abuse at the hostel.
 
-### 2. UMNO mahu berunding, bukan keluar kerajaan
-
-- Sinar Harian (tier 1, ms), 2027-01-01T08:00:00+08:00. Relevance 47, confidence 0.9. Utm/he link.
-- Signals: he_sector, safety_death, policy
-- Link: https://www.sinarharian.com.my/article/810702/berita/nasional/umno-mahu-berunding-bukan-keluar-kerajaan
-- Possible earlier reports: 2026-12-30 Utusan Malaysia: Kedudukan politik UMNO semakin lemah, jika keluar kerajaan boleh jejaskan sokongan Melayu – Penganalisis; 2026-12-30 Sinar Harian: Kedudukan UMNO semakin lemah, jika keluar kerajaan boleh jejas sokongan Melayu – Penganalisis; 2026-12-31 Utusan Malaysia: Tiada pemimpin UMNO keluar mesyuarat MKT – Akmal Salleh
-- Lead: Keputusan UMNO menangguhkan pendirian muktamad berhubung rombakan kecil Kabinet sehingga 9 Januari ini mengundang dua bacaan politik berbeza, sama ada parti itu masih membuka ruang rundingan atau semakin cenderung meninggalkan Kerajaan Perpaduan.Pensyarah Kanan Sosiologi Politik, Pusat Pengajian Sains Kemasyarakatan, Universiti Sains Malaysia (USM), Profesor Datuk Dr Sivamurugan Pandian berpandangan, penangguhan…
-
-### 3. Personal Info Of South Korean SNU Students, Faculties, Staff Leaked In Cyberattack
+### 2. Personal Info Of South Korean SNU Students, Faculties, Staff Leaked In Cyberattack
 
 - Bernama (tier 1, en), 2027-01-01T16:47:17+08:00. Relevance 45, confidence 0.9. Utm/he link, time assumed.
 - Signals: he_sector, students, cyber
@@ -31,41 +23,41 @@
 - Possible earlier reports: 2026-12-30 Bernama: S. Korea: 398,000 Records Of Foreigners' Personal Info Leaked In Cyberattack
 - Lead: SEOUL, Jan 1 (Bernama-Yonhap) -- Personal information of students, faculties and staff using South Korean Seoul National University's (SNU) email accounts were leaked from a cyberattack, the school said Friday, a month after the school's library website was compromised via a hacking attack, Yonhap News Agency reported.
 
-### 4. Melaka police check UTeM hostel over drug claims, three students test negative
+### 3. Melaka police check UTeM hostel over drug claims, three students test negative
 
 - Malay Mail (tier 2, en), 2027-01-01T20:02:00+08:00. Relevance 42, confidence 0.8. Utm/he link.
 - Signals: he_sector, students, welfare
 - Link: https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213
 - Lead: Three Universiti Teknikal Malaysia Melaka (UTeM) students tested negative for drugs following information received by police about possible drug abuse at the university. Melaka police chief Datuk Dzulkhairi Mukhtar said the urine tests were conducted at about 9pm yesterday by the Alor Gajah District Narcotics Criminal Investigation Division, in cooperation with UTeM Auxiliary Police.
 
-### 5. Tiga pelajar UTeM negatif dadah, tiada tangkapan dibuat
+### 4. Tiga pelajar UTeM negatif dadah, tiada tangkapan dibuat
 
 - Sinar Harian (tier 1, ms), 2027-01-01T19:12:00+08:00. Relevance 42, confidence 0.9. Utm/he link.
 - Signals: he_sector, students, welfare
 - Link: https://www.sinarharian.com.my/article/810782/berita/semasa/tiga-pelajar-utem-negatif-dadah-tiada-tangkapan-dibuat
 - Lead: Pemeriksaan polis terhadap tiga pelajar Universiti Teknikal Malaysia Melaka (UTeM) susulan aduan dakwaan penyalahgunaan dadah di kolej kediaman universiti itu mendapati kesemua mereka negatif dadah.Ketua Polis Melaka, Datuk Dzulkhairi Mukhtar berkata, hasil pemeriksaan berkenaan juga tidak membawa kepada sebarang tangkapan.Menurutnya, tindakan pemeriksaan itu diambil selepas polis bantuan UTeM menghubungi Balai…
 
-### 6. Padang Rengas Komrat Education Carnival Offers Back-To-School Aid
+### 5. Padang Rengas Komrat Education Carnival Offers Back-To-School Aid
 
 - Bernama (tier 1, en), 2027-01-01T18:47:15+08:00. Relevance 42, confidence 0.9. Utm/he link, time assumed.
 - Signals: he_sector, students, policy
 - Link: http://www.bernama.com/en/news.php?id=2654047
 - Lead: IPOH, Jan 1 (Bernama) -- The Padang Rengas Parliamentary Constituency Education Carnival: From School to University 2027, scheduled for tomorrow, will offer educational and welfare initiatives to help families prepare for the new school term while introducing students to higher education opportunities.
 
-### 7. Serbuan kolej kediaman UTeM: Mas Ermieyati tuntut penjelasan empat perkara
+### 6. Serbuan kolej kediaman UTeM: Mas Ermieyati tuntut penjelasan empat perkara
 
 - Sinar Harian (tier 1, ms), 2027-01-01T16:34:00+08:00. Relevance 42, confidence 0.9. Utm/he link.
 - Signals: he_sector, students, welfare
 - Link: https://www.sinarharian.com.my/article/810772/berita/nasional/serbuan-kolej-kediaman-utem-mas-ermieyati-tuntut-penjelasan-empat-perkara
 - Lead: Ahli Parlimen Masjid Tanah, Datuk Mas Ermieyati Samsudin menuntut penjelasan pihak bertanggungjawab berhubung empat perkara yang dibangkitkan susulan serbuan di kolej kediaman pelajar Universiti Teknikal Malaysia Melaka (UTeM).Menurutnya, antara perkara utama yang perlu diperjelaskan ialah sama ada laporan polis berkaitan dakwaan penyalahgunaan dadah dibuat sebelum atau selepas perhimpunan aman yang berlangsung…
 
-### 8. Malaysia Gazette. . Kehadiran Polis Di Asrama Sebab Laporan Pelajar Salah Guna Dadah - UTeM #MGFlash Universiti Teknikal Malaysia Melaka (UTeM) mendakwa kehadiran beberapa anggota polis ke sebuah asrama mahasiswa berikutan laporan penyalahgunaan dadah. #Melaka #PenyalahgunaanDadah #UTeM #PolisMalaysia #malaysiagazette
+### 7. Malaysia Gazette. . Kehadiran Polis Di Asrama Sebab Laporan Pelajar Salah Guna Dadah - UTeM #MGFlash Universiti Teknikal Malaysia Melaka (UTeM) mendakwa kehadiran beberapa anggota polis ke sebuah asrama mahasiswa berikutan laporan penyalahgunaan dadah. #Melaka #PenyalahgunaanDadah #UTeM #PolisMalaysia #malaysiagazette
 
 - Facebook (tier 3, ms), 2027-01-01T11:44:37+08:00. Relevance 42, confidence 0.62. Utm/he link.
 - Signals: he_sector, students, welfare
 - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMm5GWGlRNUtVNVdvY2NSOGZudUlhNjhsWlJwZjFkRlB6Z09UVmtGa0tsN3ZXT3FTTUhIU2ZoRDMyU1dmYWdnaUM5cU9LY0VkYXd2aVNFcWxtVjZrZ1NHSmZ2RHNSd2dGLWh6cWRzanZMV1k5ejhIdUo2ek1KR3VMMTBQaGcxZFFGQjhfblJLOXJiT2V3SG5rWXluOE5hNUNJU0s1R2dMY3lsU2pvOTV6dWVLQlBFNWdoUE8tdzZpeWtDWFo5WlRGaVZpSWxrX2Z1TWdsMHNzSlcyRzR1ajYw?oc=5
 
-### 9. 'Mahasiswa tidak seharusnya diperlakukan seperti penjenayah' - Adam Adli
+### 8. 'Mahasiswa tidak seharusnya diperlakukan seperti penjenayah' - Adam Adli
 
 - Sinar Harian (tier 1, ms), 2027-01-01T13:12:00+08:00. Relevance 32, confidence 0.9. Utm/he link.
 - Signals: he_sector, welfare
@@ -73,7 +65,7 @@
 - Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli; 2027-01-01 Harian Metro: Intimidasi terhadap mahasiswa, tenaga akademik, pendekatan lapuk - Adam Adli; 2027-01-01 Malaysia Tribune: Adam Adli kesal tindakan intimidasi terhadap mahasiswa UTeM
 - Lead: Mahasiswa tidak seharusnya diperlakukan seperti penjenayah hanya kerana berani menyuarakan pandangan dan menyatakan bantahan.Timbalan Menteri Pendidikan Tinggi, Adam Adli Abd Halim berkata, kebebasan bersuara dan kebebasan akademik merupakan prinsip asas yang wajib dihormati dan dipertahankan oleh setiap institusi pengajian tinggi (IPT).Beliau berkata demikian susulan laporan berhubung tindakan serbuan pihak…
 
-### 10. Three UTeM students test negative for drugs
+### 9. Three UTeM students test negative for drugs
 
 - NST Online (tier 1, en), 2027-01-01T22:04:27+08:00. Relevance 30, confidence 0.95. Utm/he link.
 - Signals: he_sector, students
@@ -81,34 +73,34 @@
 - Also reported by: Free Malaysia Today (https://news.google.com/rss/articles/CBMivAFBVV95cUxPek5RbHNscW1aeElrcVM1T2xjVGJ0YWgzekYxRmdOcmVRQ3JrY3ZKWVc5S2IybWx3eUh4cllLcWpZTklSNmhXemlFWlZwN3BKM1p3c0lFRUNIcGQtdU5zTHBzN3d4dUtQRWw3cDR3RlZBLTd2ZG8wV0RfTGlPc1M5UTJ4TndxRHBsZFdKWkNCbk5jTGg2V0ZIQldsbWNuQ0IxTjV0VFQxTGdodFhqMDZ6bEpTS2ktTDBmTWdZSg?oc=5); The Sun Malaysia (https://news.google.com/rss/articles/CBMif0FVX3lxTE5MRXRxQVY4MlluVXF1ZmhMaEItd2xUNDJlX2xsZnFhSmVNcUptMFpDQ1NxYlZJZzRaS3hEek1RQ1FSd2RGTUJ6MlVEcDRXcTAxTHBVUmo0bjIydU1FT3JYVU15akw2UkpUaUY0WW5kMWJzRmR0NGdFVlFGMFlpT3M?oc=5)
 - Lead: Melaka police chief Dzulkhairi Mukhtar said police would investigate any tip received and carry out enforcement professionally. (Bernama pic) PETALING JAYA: Three Universiti Teknikal Malaysia Melaka (UTeM) students who underwent urine tests following a police raid on their hostel rooms have tested negative for drugs.
 
-### 11. Melaka Govt Hopes UTeM Issues Will Be Resolved Amicably – Exco
+### 10. Melaka Govt Hopes UTeM Issues Will Be Resolved Amicably – Exco
 
 - Bernama (tier 1, en), 2027-01-01T19:47:17+08:00. Relevance 30, confidence 0.9. Utm/he link, time assumed.
 - Signals: he_sector, students
 - Link: http://www.bernama.com/en/news.php?id=2654031
 - Lead: MELAKA, Jan 1 (Bernama) -- The Melaka government hopes that issues involving Universiti Teknikal Malaysia Melaka (UTeM) can be resolved appropriately through procedures established by the Higher Education Ministry without affecting the welfare and studies of its students.
 
-### 12. UTeM denies police raid on hostel linked to student assembly
+### 11. UTeM denies police raid on hostel linked to student assembly
 
 - NST Online (tier 1, en), 2027-01-01T13:32:20+08:00. Relevance 30, confidence 0.82. Utm/he link.
 - Signals: he_sector, students
 - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVpjSVVkZDBIZEp4Umo2eEtMZmVTVVNaWE05ME5CYVM5Rm04Vzc1cTkwaWY2TVBfZ1R2Q1FBUFBWNExsTlltRG4wVWZQRTZqeXV3VVZ3VHJHYkhsNFBnMlphbGRUdnZuMndzY3l1WUczRHFkekhtR2hMcUpaWV9pOWdyYmpVRFVfVTFkd3ZGRWtLSTU2X1o3UDVLeVRpMXNxbF81SmR3ZC0xYnfSAbABQVVfeXFMTlBNSXRYdkc2aEtCTXVqOGF4TnJjUmR5Vk9kd192YlJrRngzMExIR2pUcDhjeFZiSXk1Tl9RRi1yRVIyUjg4TURSSjJ1ckpxT1lVcWJhZm9ORENQRFRvU0lNREtVUjZadWs5cjJzOHA4RzlCWDBSU1Y0b2YyUWpqNDhMZk1WTkZIeU5SNmg3MG9HQmJCQjhBRTZtXzl0TlY5T3RSNEhmZTNRUUVRVXRmaDE?oc=5
 
-### 13. UTeM nafi serbuan polis berkait perhimpunan pelajar
+### 12. UTeM nafi serbuan polis berkait perhimpunan pelajar
 
 - Sinar Harian (tier 1, ms), 2027-01-01T11:12:00+08:00. Relevance 30, confidence 0.9. Utm/he link.
 - Signals: he_sector, students
 - Link: https://www.sinarharian.com.my/article/810731/berita/semasa/utem-nafi-serbuan-polis-berkait-perhimpunan-pelajar
 - Lead: Universiti Teknikal Malaysia Melaka (UTeM) menafikan dakwaan serbuan Polis Diraja Malaysia (PDRM) di kolej kediaman pelajar mempunyai kaitan dengan perhimpunan yang diadakan sebelum ini.Universiti itu memaklumkan, tindakan tersebut dilakukan susulan laporan pelajar lain kepada polis berhubung dakwaan penglibatan beberapa pelajar, termasuk wakil Majlis Perwakilan Pelajar (MPP) dalam kegiatan pengambilan dan…
 
-### 14. Johor Floods Fully Recede, Last Relief Centre Closes
+### 13. Johor Floods Fully Recede, Last Relief Centre Closes
 
 - Bernama (tier 1, en), 2027-01-01T16:13:17+08:00. Relevance 22, confidence 0.9. Utm/he link, time assumed.
 - Signals: campus_geo, env_health
 - Link: http://www.bernama.com/en/news.php?id=2653979
 - Lead: JOHOR BAHRU, Jan 1 (Bernama) -- Floodwaters in Johor have fully receded after the last temporary relief centre at Sekolah Kebangsaan (SK) Labong in Mersing closed at 2 pm today.
 
-### 15. PPS Terakhir SK Labong Ditutup, Banjir Di Johor Pulih
+### 14. PPS Terakhir SK Labong Ditutup, Banjir Di Johor Pulih
 
 - Bernama (tier 1, ms), 2027-01-01T15:58:00+08:00. Relevance 22, confidence 0.87. Utm/he link, developing.
 - Signals: campus_geo, env_health
@@ -116,14 +108,14 @@
 - Also reported by: MalaysiaGazette (https://news.google.com/rss/articles/CBMilAFBVV95cUxQdkJxcC1XR3NMMnVMVlB3SnBfa3djTkN6VTU4LURJZktIS0xmc25RU1ZRT0diaXNHeWRKQkFiYXdBTzQ3UTRWRWZLenM1ZDNCamZiWnZFbVljUjhhMUpXZ1AxVExxWktlQjJxRVBKWkswZVNUeEo3TnFWdk1aSVlHRFhPX0EzT0pfMFptSGJjZGRFSTVx?oc=5)
 - Possible earlier reports: 2026-12-31 Harian Metro: Dua PPS banjir di Kota Tinggi ditutup sepenuhnya pagi tadi; 2026-12-31 Harian Metro: Banjir Johor makin pulih, dua lagi PPS di Mersing ditutup; 2026-12-31 MalaysiaGazette: Banjir Johor beransur pulih: 4 PPS ditutup serentak hari ini, hanya 2 masih dibuka di Mersing
 
-### 16. Johor Bahru, Mersing, Kota Tinggi dan Kulai berisiko banjir antara 2 hingga 4 Jan
+### 15. Johor Bahru, Mersing, Kota Tinggi dan Kulai berisiko banjir antara 2 hingga 4 Jan
 
 - BERITA Mediacorp (tier 3, ms), 2027-01-01T10:47:00+08:00. Relevance 22, confidence 0.62. Utm/he link.
 - Signals: campus_geo, env_health
 - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkY4WF9qOW14aUR5MmdrVm80RG1BdGVsczZlaERDWW5BazJRNmQya1E2ZWVWSXNfZTNwTGR6dDRGamt2YU5wcnZzcGt0S1Q5Y1AyRGxhOUM3U0NGMjZ4dXJyMWVPU05VTGp2alFPWno0bWtWNGxrX0o4RUxTMVJ3TlBIZ2I1blRPSUY3Q2xNUVREQVlNUDBjOXZUUG5zWkVIelIwMmdJeHdVamVLNHp4MW1EZlEwd2F4WVBwWXp3?oc=5
 - Possible earlier reports: 2026-12-29 www.beritaharian.sg: Banjir di Johor paksa 524 penduduk di Mersing, Kota Tinggi berpindah; 2027-01-01 Harian Metro: Empat daerah di Johor berisiko banjir 2 hingga 4 Januari; 2027-01-01 Astro Awani: Empat daerah di Johor berisiko banjir mulai 2 hingga 4 Januari
 
-### 17. Number Of Flood Evacuees Drops In Johor, Rises In Perak
+### 16. Number Of Flood Evacuees Drops In Johor, Rises In Perak
 
 - Bernama (tier 1, en), 2027-01-01T10:45:00+08:00. Relevance 22, confidence 0.9. Utm/he link.
 - Signals: campus_geo, env_health
@@ -131,15 +123,15 @@
 - Possible earlier reports: 2026-12-28 Malay Mail: Terengganu flood situation improves to 6,585 evacuees, while Johor numbers double to 407; 2026-12-31 Bernama: Floods: Number Of Evacuees In Four States Drops To 1,931 This Morning
 - Lead: KUALA LUMPUR, Jan 1 (Bernama) -- The number of flood evacuees in Johor declined this morning, while Perak recorded an increase and Pahang remained unchanged.
 
-### 18. Malaysia perlu kuasai AI, bukan sekadar sedia infrastruktur
+### 17. Malaysia perlu kuasai AI, bukan sekadar sedia infrastruktur
 
-- Utusan Malaysia (tier 1, ms), 2027-01-02T07:45:48+08:00. Relevance 20, confidence 0.9. Utm/he link, new this run.
+- Utusan Malaysia (tier 1, ms), 2027-01-02T07:45:48+08:00. Relevance 20, confidence 0.9. Utm/he link.
 - Signals: he_sector
 - Link: https://www.utusan.com.my/ekonomi/2027/01/malaysia-perlu-kuasai-ai-bukan-sekadar-sedia-infrastruktur/
 - Possible earlier reports: 2026-12-31 Sinar Harian: 2027 bukan sekadar janji, pembangunan mesti sampai kepada rakyat - Hajiji
 - Lead: Pertumbuhan pelaburan pusat data di Malaysia perlu diseimbangkan dengan pembangunan keupayaan penyelidikan dan pembangunan (R&D) kecerdasan buatan (AI) tempatan bagi mengelakkan negara sekadar menjadi hab infrastruktur kepada syarikat teknologi global. Pengarah Institut Kecerdasan Buatan dan Data Raya (AIBIG), Universiti Malaysia Kelantan (UMK), Prof. Madya Ts.
 
-### 19. Projek USF selesai, pertimbang diperluas ke institusi pendidikan lain di bawah KPM
+### 18. Projek USF selesai, pertimbang diperluas ke institusi pendidikan lain di bawah KPM
 
 - Utusan Malaysia (tier 1, ms), 2027-01-01T21:43:32+08:00. Relevance 20, confidence 0.95. Utm/he link.
 - Signals: he_sector
@@ -147,46 +139,46 @@
 - Also reported by: Newswav (https://news.google.com/rss/articles/CBMitwFBVV95cUxOeVcyZGphY1Y0RWQ0N3luZFh1M2ZaUXF6djBHMFFoeDFWOWVEZldUWldGV18wQmcyTndCaXZFeXZvS0lOMjFmVkFidTFQbGZpUEFORnZ5OWpReGozcHFDMUZad25JWHQ5WXRqQ2hiQmFPcm9Wa2s3UGR5ck1OdDdxZ3M0dk1GMTdqbnJmdExXNmdab2xUQ05reVdyUThSTlVNbjF5WWhWSE05X0E4Z3FuSmFiTlBkRkU?oc=5)
 - Lead: Projek Pemberian Perkhidmatan Sejagat (USF) bagi penyediaan kemudahan Wi-Fi di institusi pengajian tinggi (IPT), melibatkan universiti awam, telah siap sepenuhnya bagi Fasa Dua. Timbalan Menteri Komunikasi, Teo Nie Ching berkata, inisiatif kementerian itu sekali gus meningkatkan capaian internet untuk kegunaan warga IPT.
 
-### 20. Khiew Hoe Yean strikes double gold for Malaysia at ASEAN University Games
+### 19. Khiew Hoe Yean strikes double gold for Malaysia at ASEAN University Games
 
 - The Sun Malaysia (tier 2, en), 2027-01-01T20:15:32+08:00. Relevance 20, confidence 0.72. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTF5TTlHRkcxR1BoemNFaWNUMGZjdzg5UmZUYk5kMHMxUWd5OGhkT05MTmJ6cHVDbG85WTZXVHNURmVvTVN1LVptTGxvSDJsVDdramloLWZQQjRDUTZydTREeUJGUlNyLTBZT1dsVXptc1U1ZUd0S0t4d3UzeEMzeU9ldmFzR1JGSUg1bU9LeUpCMXR3QjgyQlJFZWl2NkdF?oc=5
 
-### 21. MMC lulus 75,998 permohonan pembaharuan PAT 2027 bagi pengamal perubatan
+### 20. MMC lulus 75,998 permohonan pembaharuan PAT 2027 bagi pengamal perubatan
 
 - Sinar Harian (tier 1, ms), 2027-01-01T20:01:00+08:00. Relevance 20, confidence 0.9. Utm/he link.
 - Signals: he_sector
 - Link: https://www.sinarharian.com.my/article/810788/berita/nasional/mmc-lulus-75998-permohonan-pembaharuan-pat-2027-bagi-pengamal-perubatan
 - Lead: Sebanyak 75,998 permohonan pembaharuan Perakuan Amalan Tahunan (PAT) bagi 2027 diluluskan setakat 31 Disember 2026.Majlis Perubatan Malaysia (MMC) memaklumkan, urusan pembaharuan PAT 2027 sedang giat dilaksanakan mengikut prosedur yang ditetapkan.Bagaimanapun, menurut MMC, dianggarkan sebanyak 4,311 permohonan masih belum diterima, membabitkan 3,371 daripada pengamal perubatan sektor awam, 749 dari universiti dan…
 
-### 22. Wi-fi universiti awam siap sepenuhnya, lonjak kualiti capaian digital – Nie Ching
+### 21. Wi-fi universiti awam siap sepenuhnya, lonjak kualiti capaian digital – Nie Ching
 
 - MalaysiaGazette (tier 3, ms), 2027-01-01T19:37:04+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHhNZGs0YXU1bnlmbE1IRk9qSkRJd1RDMzhDNzl0RWpITDN6cmFETXpjdHZrczJvMDdPTnFSYklHVTA1czBwbV9KeWM0UXBaTWwyYlRHY0UtMWwyMEx4N284Y3VSdTlwYlhzWXlDaHI2TzVmaEtSVTAydEhPSTBLSHpZellaUTVGUDViMDVmNGhHcHdaNTF4RF9tOVBPMU5JbVdpUmRPTkFLM3BLVS1rZlF3QUdtSnFpc2c?oc=5
 
-### 23. Lukanisman mahu perluas akses pendidikan tinggi, teliti dasar KPT
+### 22. Lukanisman mahu perluas akses pendidikan tinggi, teliti dasar KPT
 
 - Saluran 122 (tier 3, ms), 2027-01-01T18:46:00+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxQWkk4RWJfaDhwVHktbzYzM3JhWG4wbkFMVUNWYWNwbm9oR3UzSHNRa3dFT09mWDhzMHdjVy15ejl0UjJQd2lna3NqX0tUOVhaYWc4TXBoNnFDVHo2aFFWbm16eTNaREcyQWVRa29HRkpWRFRnUWJvVDdFaTNFMzFjYnB5UXIwbGxZdjN5ekRoVDd0WURJblB5WE9XZDdwX29BNHlJ?oc=5
 - Possible earlier reports: 2026-12-29 Berita Harian: Lukanisman teliti pelan KPT, sedia dengar suara warga pendidikan tinggi; 2026-12-29 Harian Metro: Lukanisman teliti pelan KPT, dengar suara warga pendidikan tinggi; 2026-12-29 Buletin TV3: Lukanisman teliti pelan sedia ada KPT
 
-### 24. 3 mahasiswa UTeM jalani ujian air kencing dipersoal
+### 23. 3 mahasiswa UTeM jalani ujian air kencing dipersoal
 
 - Harian Metro (tier 2, ms), 2027-01-01T18:04:48+08:00. Relevance 20, confidence 0.72. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPQU5IOHJhanlSREY2UHA1bk92ZlI1RWR4WkR5c3hrZGZBX19aZVd1dFVyaXhhWlUyT0tLdU01NXVKOHVaVGp4MWlmRkN4QUFjRFlxbG9TaGFZeVNFb09TNHk4U3BtRGpOblZkeW8tQm00QXo5dnFSM1pkeUVVeXVVbGhRU2dlazFfQkZ2bkxTUnpJYnhDaHZ2UTZZbVJPWDhCNTQ3OdIBqgFBVV95cUxOdzROWHBla080NlRFdUR4NWE3MEZ5SFZJV093MmVXTFFkY19MaHViZFBTM2NaZjI1bmRNUHhkc1l2LVZ4VXR2Z05qd210QXlCWTNWUmtyM3lnMTFmTkJVS2ZWUDJzZ3A4ZkpnTHQteF9LQ0ZtZ2lfMHZuRFFlVkg3R19KeGQxMDI4bXVCR2ttOUFFSzNPY3VNUXFBVmhiM3ZFSTVSakRfNWQxZw?oc=5
 
-### 25. Kerajaan negeri harap isu UTeM diselesaikan secara baik - Exco Melaka
+### 24. Kerajaan negeri harap isu UTeM diselesaikan secara baik - Exco Melaka
 
 - Astro Awani (tier 1, ms), 2027-01-01T17:30:00+08:00. Relevance 20, confidence 0.87. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxOalg3NjU5MHVuY3o1RGRpekxnSzI0M3lTOFlaRFc0LVNhQ2xVb01CMXRHQmlOTGpNSjlaZnNBMWwzZzBlczNRaXVUYmJuRTY0WmFDOURBMF9JTUh5dU9Zd1pkZUV3OTdTWjFvbkRjcmFpN1dfN0h0LTBHdFBNMjJadXFvbFlLUGh6S1dYMWUyQnY5UFdwWWV5RFdteXE4b3lPQ21uOVJYUWJHeUo0WU5F?oc=5
 - Also reported by: Harian Metro (https://news.google.com/rss/articles/CBMiugFBVV95cUxPbGh1akJ5Sjh4c1ZSY2MyZGd4aWFzaHBtMDBud0dPN1BxSkh2bmpSR1JwaEpJZktSR0pzXzZyYTFacEtibWd1V1FmVzFoc2FqUDJjQms5dW5iRkd1OVRidThnZTdoVlpYOTZuNC1CMGJ5SmRDSWhycy14dXhPdDduc3ZRblMzMndZZEpWTkx2M0x0bW5GUk1CTHhGRE1RWExnS0dXMXJLZ1I4aVZObTFmTWQ1LXlBemlkUXfSAb8BQVVfeXFMTlZ1UTF5TGlqWndFQl9FMlluS0RjaktfRy1ocThwaUk3R1RmMFVqUFVRR2tZeWlJaEVjNDFOSmwtakpLbDZlQkF4b0YzVlhaeU9fUkE0VHE4TmYyc0xnelFKUElCM192VXNfT2xFNjBPZGZ1aUxMUy05MVVYS2dPMW5mVFlhVGpjbEZBWGNBN0xzekZjTHhrNmZVSjFQT3E0dkdOOWllY3NmYmtYbjVhMkk5NVlfYlVjcldJQXAtMEE?oc=5)
 
-### 26. Lukanisman teliti dasar KPT, teruskan amalan baik pentadbiran terdahulu
+### 25. Lukanisman teliti dasar KPT, teruskan amalan baik pentadbiran terdahulu
 
 - Sinar Harian (tier 1, ms), 2027-01-01T16:46:00+08:00. Relevance 20, confidence 0.9. Utm/he link.
 - Signals: he_sector
@@ -194,21 +186,21 @@
 - Possible earlier reports: 2026-12-29 Berita Harian: Lukanisman teliti pelan KPT, sedia dengar suara warga pendidikan tinggi; 2026-12-29 Harian Metro: Lukanisman teliti pelan KPT, dengar suara warga pendidikan tinggi; 2026-12-29 Buletin TV3: Lukanisman teliti pelan sedia ada KPT
 - Lead: Dasar sedia ada Kementerian Pendidikan Tinggi (KPT) akan diteliti semula, manakala amalan baik daripada pentadbiran terdahulu akan diteruskan.Menteri Pendidikan Tinggi, Datuk Lukanisman Awang Sauni berkata, setiap kementerian mempunyai isu dan cabaran tersendiri yang memerlukan pendekatan secara berpasukan dalam menanganinya.Menurut beliau, antara keutamaannya adalah memastikan lebih ramai penuntut mendapat peluang…
 
-### 27. Kerajaan Melaka harap kemelut UTeM segera selesai
+### 26. Kerajaan Melaka harap kemelut UTeM segera selesai
 
 - MalaysiaGazette (tier 3, ms), 2027-01-01T15:20:02+08:00. Relevance 20, confidence 0.62. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVVSMGFRVTIzUUVrSjJzMEU2TUQ2OHpndlAycnRadnVnNm13RkNfejdKam9RTlB6b0p3V0R2MEhPSUxrcjdxdW1BR2ZzOEFTZDJtWW5vOVRUM25DYnNib2RtYUdEeFlvRWw2SzNNeHFPbU9fMm1TckoyVFFKNzl0THhSY09sZGRxdUdUaDM5WXRpZ0k?oc=5
 - Possible earlier reports: 2026-12-29 MalaysiaGazette: Kemelut UTeM Menyatukan Semua Parti Politik, Rafizi Desak Rungkai Segera!; 2026-12-29 Facebook: Malaysia Gazette. . Kemelut UTeM Menyatukan Semua Parti Politik, Rafizi Desak Rungkai Segera! Perdana Menteri, Datuk Seri Anwar Ibrahim dan Menteri Pendidikan Tinggi (KPT) yang baharu dilantik digesa mengambil tindakan segera bagi menyelesaikan kemelut Universiti Teknikal Malaysia Melaka (UTeM) susulan pemecatan lima kakitangan akademik universiti itu. Video: Hafiz Zaharuddin #malaysiagazette #Melaka #Pendidikan #KPT
 
-### 28. Good higher education policies to be retained after review, says Lukanisman
+### 27. Good higher education policies to be retained after review, says Lukanisman
 
 - The Star (tier 1, en), 2027-01-01T15:04:00+08:00. Relevance 20, confidence 0.82. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDJkeGNCX1AyLVpFN3ZLcGdLUms4OFVkRFU0VjcwYlBMZWY3a0lmOVRiclpWdHdXai1pZm5aYVktOUw3MU1PdnUyeHQ2bVFXSlc2eGxHZmhkdmhFNjh5ZDdkRldMd0w5ZUV3c3kzWWs2cHo5amVFWHEtOUlrQk84TDBnUzllZTdUTzhGNlFRbXBkdDVESWkwMkxjZW54amt6VnFTZEJCeUdmVE5ZTFBlRXZYbjROemxrbzhZVUpmajQ1UQ?oc=5
 - Possible earlier reports: 2026-12-29 NST Online: [UPDATED] Zambry dropped, replaced by Lukanisman as higher education minister [WATCH]; 2026-12-29 Free Malaysia Today: Zambry dropped as Lukanisman takes over higher education portfolio; 2026-12-30 Malay Mail: Zambry bows out as higher education minister, wishes successor Lukanisman well
 
-### 29. Isu UTeM jangan jejaskan pembelajaran mahasiswa
+### 28. Isu UTeM jangan jejaskan pembelajaran mahasiswa
 
 - Berita Harian (tier 1, ms), 2027-01-01T14:15:09+08:00. Relevance 20, confidence 0.87. Utm/he link.
 - Signals: he_sector
@@ -216,13 +208,13 @@
 - Also reported by: Kosmo Online (https://news.google.com/rss/articles/CBMilgFBVV95cUxQTHpLNFdjS1B3Zkw4dk9ubzRhdEF4cDRVaUxOOVZhRXN2SGFhX2txelBXcmxoTmJjTTJGY1ZZWDNZRlJvVWkySmNQNmUwOC1XcUVVUXhETkQyMlNRYnlYaXhTR1ZiRFV1RVN2X25TVFVRcHhrOGF4VlB4M1RFTkI3V0tYN25zWFp6akptVDRMV1dpLWhjYUE?oc=5)
 - Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli
 
-### 30. Utem raid: Deputy minister decries intimidation, varsity cites drug report
+### 29. Utem raid: Deputy minister decries intimidation, varsity cites drug report
 
 - Malaysiakini (tier 2, en), 2027-01-01T11:33:00+08:00. Relevance 20, confidence 0.72. Utm/he link.
 - Signals: he_sector
 - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQVGlUdWZhTERWandFWmRVVXBjeXA3WGJPeFdYbHBLR3hGTXB0OVhJc0t0RWtDd1B6Um1saExRekZ6dDZEcUNWejBOVlBoY19LVUN1QXF2cks1bEV2Y3l0TTRaaGY0RzRJZDZKdWRVcENMaGZBZ3FpNFdWcUVLeWNzejd6ZkM3WjNtc3E4Yk5tcFk2QUdzVnlkMHR5a1UwWmk2cld2LTBiUURlTzhQVk5rc2dhcw?oc=5
 
-### 31. Adam Adli kesal tindakan intimidasi mahasiswa UTeM
+### 30. Adam Adli kesal tindakan intimidasi mahasiswa UTeM
 
 - Buletin TV3 (tier 3, ms), 2027-01-01T09:48:01+08:00. Relevance 20, confidence 0.67. Utm/he link, developing.
 - Signals: he_sector
@@ -230,38 +222,45 @@
 - Also reported by: Suara Keadilan (https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTRDNzdLb0FPR01FOE5Ic3Q3ZWwyaFFXWWVPZmVoUFBrb1VoSFpVWlRFbEhoVE5sbFVBclhfbi1kMG05OWJlRE1saGdiWlJrNEhFWDJoVnI3VVN6RWtMWTBDWDB6SnJxcXdnU3RRc1phS3ZZZmpVSHVnUW82dkotNktadzJMS0YxclJtal92dTFyandKSXloMFJ2NmdPV0U?oc=5); Newswav (https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xfZHFfWTdnQVNfLS0ybmlLUlJNWnJHbllNdWtRYkhIN0I0QjF3WEVERlRaS2lHTlN5YklGMW5lOGVYRFdzSDREbnhWbHlmb0hMbzJINGJ2Nm9lZF9sNGhNVEgtMy02S0M1YmFRYWtpSmlvQjRvZU5DSTd4ZkRlQUNCS3BoYklQR1ptbWtzSE02aXpZeENnTzljRFBuTFZoN1F2YU5vVk9vOFhLcVE?oc=5)
 - Possible earlier reports: 2027-01-01 MalaysiaGazette: Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli; 2027-01-01 Harian Metro: Intimidasi terhadap mahasiswa, tenaga akademik, pendekatan lapuk - Adam Adli; 2027-01-01 Malaysia Tribune: Adam Adli kesal tindakan intimidasi terhadap mahasiswa UTeM
 
-### 32. Tragedi Nepal: Dua rakyat Malaysia dikenal pasti menerusi padanan DNA
+### 31. Tragedi Nepal: Dua rakyat Malaysia dikenal pasti menerusi padanan DNA
 
 - Utusan Malaysia (tier 1, ms), 2027-01-01T15:39:57+08:00. Relevance 39, confidence 0.9.
 - Signals: env_health, ops, safety_death
 - Link: https://www.utusan.com.my/nasional/2027/01/tragedi-nepal-dua-rakyat-malaysia-dikenal-pasti-menerusi-padanan-dna/
 - Lead: Dua daripada 54 rakyat Malaysia yang dilaporkan hilang dalam tragedi banjir dan tanah runtuh di Rasuwa-Bhotekoshi, Nepal dikenal pasti menerusi pemadanan asid deoksiribonukleik (DNA), 129 hari selepas tragedi itu berlaku. Pengasas Bersama dan Jurucakap Malaysia Solidarity Families in Hope (MASFIH), Ts. Dr.
 
-### 33. DNA dua rakyat Malaysia hilang di Nepal berjaya dipadankan
+### 32. DNA dua rakyat Malaysia hilang di Nepal berjaya dipadankan
 
 - Sinar Harian (tier 1, ms), 2027-01-01T13:43:00+08:00. Relevance 39, confidence 0.9.
 - Signals: env_health, ops, safety_death
 - Link: https://www.sinarharian.com.my/article/810749/berita/semasa/dna-dua-rakyat-malaysia-hilang-di-nepal-berjaya-dipadankan
 - Lead: Dua sampel asid deoksiribonukleik (DNA) milik rakyat Malaysia yang dilaporkan hilang tragedi banjir dan tanah runtuh di Nepal, Ogos lalu berjaya dipadankan.Jurucakap Solidariti Malaysia: Keluarga Dalam Harapan (MASFIH), Dr R Manivannan berkata, Wisma Putra telah menghubungi keluarga kedua-dua individu berkenaan bagi memaklumkan perkembangan tersebut.Menurut beliau, identiti kedua-dua individu itu bagaimanapun tidak…
 
-### 34. At Least 4 Dead, 13 Missing After Floods Hit Indonesia's Sulawesi Island
+### 33. At Least 4 Dead, 13 Missing After Floods Hit Indonesia's Sulawesi Island
 
 - Bernama (tier 1, en), 2027-01-01T19:47:17+08:00. Relevance 35, confidence 0.9. Time assumed.
 - Signals: env_health, safety_death, intl
 - Link: http://www.bernama.com/en/news.php?id=2654052
 - Lead: JAKARTA, Jan 1 (Bernama) -- At least four people have been confirmed dead and 13 others remain missing after floods struck Parigi Moutong regency in Central Sulawesi province on Indonesia's Sulawesi island Thursday.
 
-### 35. Bank berdepan peningkatan kos keselamatan siber
+### 34. Bank berdepan peningkatan kos keselamatan siber
 
-- Utusan Malaysia (tier 1, ms), 2027-01-02T07:12:31+08:00. Relevance 30, confidence 0.9. New this run.
+- Utusan Malaysia (tier 1, ms), 2027-01-02T07:12:31+08:00. Relevance 30, confidence 0.9.
 - Signals: cyber, safety_death
 - Link: https://www.utusan.com.my/ekonomi/2027/01/bank-berdepan-peningkatan-kos-keselamatan-siber/
 - Possible earlier reports: 2026-12-31 Utusan Malaysia: Perniagaan perlu perkukuh keselamatan siber pihak ketiga
 - Lead: Institusi perbankan di Malaysia dijangka berdepan tekanan kos lebih tinggi pada 2027 berikutan keperluan meningkatkan perbelanjaan bagi melindungi platform digital daripada ancaman serangan siber yang semakin kompleks.
 
+### 35. DNA match confirms death of Malaysian firefighter missing for four months after Nepal floods
+
+- Malay Mail (tier 2, en), 2027-01-02T08:13:00+08:00. Relevance 27, confidence 0.8. New this run.
+- Signals: env_health, safety_death
+- Link: https://www.malaymail.com/news/malaysia/2027/01/02/dna-match-confirms-death-of-malaysian-firefighter-missing-for-four-months-after-nepal-floods/249218
+- Lead: Senior Fire Officer II Mohd Fakhrul Munir Mohd Isa, better known as Loe, who was reported missing in last year’s floods in Nepal, has been confirmed dead. His wife, Hani Othman, 40, confirmed this when contacted by Bernama via WhatsApp.
+
 ### 36. DNA Match Confirms Death Of Malaysian Fireman In Nepal Floods
 
-- Bernama (tier 1, en), 2027-01-02T07:13:07+08:00. Relevance 27, confidence 0.82. New this run.
+- Bernama (tier 1, en), 2027-01-02T07:13:07+08:00. Relevance 27, confidence 0.82.
 - Signals: env_health, safety_death
 - Link: https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZTMyVW5zdzBNaHFzd01PQ1VsMmk4WHQxN1RBSHVTQ0hRZVBPaHhqRDh0bnNDblk1a2ZrNkIwdW5QREFoT2dfQTBSelRfWk9Ca1dHUk1ucG4zRHh5MVZsYXZqSXppZTdWM0VR?oc=5
 
@@ -436,50 +435,66 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Agong perkenan Akta Jenayah Siber 2026, kuat kuasa 1 Januari ini - PMO; 2026-12-30 Sinar Harian: Akta Jenayah Siber 2026 berkuat kuasa 1 Januari, perluas skop kesalahan siber - MKN; 2026-12-31 Sinar Harian: Ancaman siber: BNM ingatkan rakyat lindungi maklumat perbankan
 - Lead: Penipuan digital, kecurian identiti dan penyalahgunaan teknologi kecerdasan buatan (AI) antara ancaman jenayah siber yang bakal ditangani menerusi penguatkuasaan Akta Jenayah Siber 2026 (Akta…
 
-### 59. 'Saya cuba tenangkan budak itu, 15 minit kemudian ibunya meninggal dunia'
+### 59. Two men found dead in separate incidents in Ipoh and Putrajaya, another still missing
 
-- Harian Metro (tier 2, ms), 2027-01-01T23:49:00+08:00. Relevance 15, confidence 0.72. New this run.
+- Malay Mail (tier 2, en), 2027-01-02T08:25:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Signals: safety_death
+- Link: https://www.malaymail.com/news/malaysia/2027/01/02/two-men-found-dead-in-separate-incidents-in-ipoh-and-putrajaya-another-still-missing/249227
+- Lead: One of two men reported missing after they were believed to have jumped into a river near Empangan Tepi Lebuh Raya in Kampung Tawas here was found dead in Sungai Kati, near the Merdeka Garden Bridge,…
+
+### 60. Police suspect brake problems in Genting Highlands tour bus crash that killed Indonesian woman, injured 24
+
+- Malay Mail (tier 2, en), 2027-01-02T08:14:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Signals: safety_death
+- Link: https://www.malaymail.com/news/malaysia/2027/01/02/police-suspect-brake-problems-in-genting-highlands-tour-bus-crash-that-killed-indonesian-woman-injured-24/249221
+- Possible earlier reports: 2026-12-31 Bernama: Woman Killed, Three-Year-Old Daughter Seriously Injured After Lorry Overturns In Rembau; 2026-12-31 Bernama: 23 Killed, 25 Injured As Tour Bus Plunges Off Cliff In Eastern Turkiye; 2026-12-31 Bernama: No Malaysians Involved In Turkiye Bus Crash That Killed 23
+- Lead: Brake problems are believed to have caused a tour bus to veer off the road and overturn on Jalan Batang Kali-Genting Highlands near here yesterday, killing an Indonesian woman.
+
+### 61. 'Saya cuba tenangkan budak itu, 15 minit kemudian ibunya meninggal dunia'
+
+- Harian Metro (tier 2, ms), 2027-01-01T23:49:00+08:00. Relevance 15, confidence 0.72.
 - Signals: safety_death
 - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1NudmVYVWRRcVlaNEk5d0dXMWFqeTNDcDR4V0NZaEhwNFMwQjh5S2RWc0trbU9NWHRXTXdMV2J3amNlWXFCeGNEbDlVempLaUNEUTViNmhnc0NGZTBIMmVJN3k4ZUZQOElQQUtmRDR0MU45MVB2MUdieXBsVzZKeDhQX3hDTzQ?oc=5
 - Possible earlier reports: 2026-12-30 Sinar Harian: Lelaki tinggal sendirian ditemukan meninggal dunia dalam rumah
 
-### 60. PM Anwar Extends Condolences Over Death Of BJ Habibie's Son
+### 62. PM Anwar Extends Condolences Over Death Of BJ Habibie's Son
 
 - Bernama (tier 1, en), 2027-01-01T23:47:20+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2654102
 - Lead: KUALA LUMPUR, Jan 1 (Bernama) -- Prime Minister Datuk Seri Anwar Ibrahim has extended his condolences to the family of the late former Indonesian president B.J.
 
-### 61. Woman Dies Of Suspected Heart Attack At Pesta Pulau Pinang
+### 63. Woman Dies Of Suspected Heart Attack At Pesta Pulau Pinang
 
-- Bernama (tier 1, en), 2027-01-01T21:47:17+08:00. Relevance 15, confidence 0.9. Time assumed.
+- Bernama (tier 1, en), 2027-01-01T21:47:17+08:00. Relevance 15, confidence 0.95. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2654079
+- Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2027/01/02/woman-21-dies-after-suspected-heart-attack-on-challenger-ride-at-penang-fair-on-new-years-eve/249225)
 - Possible earlier reports: 2026-12-29 Sinar Harian: Gerakan sahkan tiada masalah dengan parti komponen PN Pulau Pinang; 2026-12-30 Sinar Harian: Rashidi tarik balik peletakan jawatan, UMNO Pulau Pinang tidak dimaklumkan
 - Lead: KEPALA BATAS, Jan 1 (Bernama) -- A local woman died after suffering a suspected heart attack while on the "Challenger" ride at Pesta Pulau Pinang in Kubang Menerong near here last night.
 
-### 62. Kepulangan Leftenan Mohamad Farid berakhir tragedi
+### 64. Kepulangan Leftenan Mohamad Farid berakhir tragedi
 
 - Utusan Malaysia (tier 1, ms), 2027-01-01T21:40:10+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.utusan.com.my/terkini/2027/01/kepulangan-leftenan-mohamad-farid-berakhir-tragedi/
 - Lead: Ahli keluarga tidak menyangka Kepulangan Leftenan Mohamad Farid Embok Mosik, 34, yang dinanti bertukar menjadi detik hitam buat mereka sekeluarga setelah arwah bersama dua anak lelakinya maut dalam…
 
-### 63. One Of Two Men Reported Missing In Ipoh River Found Dead
+### 65. One Of Two Men Reported Missing In Ipoh River Found Dead
 
 - Bernama (tier 1, en), 2027-01-01T20:43:00+08:00. Relevance 15, confidence 0.82.
 - Signals: safety_death
 - Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTHhNdVNzbWhxMkFkR0VVamlzdTIxd1psdThpSmlMQWI2UTZFMkNJVlF3RjZJRDVnbV9pYXpmRkhnenhwUnp6VVEtdGtOd0FrdGxhdzZFeTFDUmhPd0Exa0hkbmVjZ2s?oc=5
 - Possible earlier reports: 2026-12-28 Malay Mail: Missing fisherman taken by crocodile in Lahad Datu found dead on third day of search; 2026-12-29 Malay Mail: Man, 63, found dead after falling into river while heading to farm in Kelantan; 2026-12-31 Bernama: Remand For Three Men Extended Over Murder Of Woman Found In Tumpat River
 
-### 64. Nephew Recalls Childhood Bond With JMF Officer Killed In Yong Peng Crash
+### 66. Nephew Recalls Childhood Bond With JMF Officer Killed In Yong Peng Crash
 
 - Bernama (tier 1, en), 2027-01-01T19:47:17+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2654060
 - Lead: BATU PAHAT, Jan 1 (Bernama) -- Fond childhood memories shared with his uncle during a family aqiqah ceremony in Kampung Parit Stan, Benut, last month have taken on a deeper meaning for Riduan Abd…
 
-### 65. Lelaki lemas, rakan masih hilang di empangan
+### 67. Lelaki lemas, rakan masih hilang di empangan
 
 - Sinar Harian (tier 1, ms), 2027-01-01T19:24:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
@@ -487,7 +502,7 @@
 - Possible earlier reports: 2026-12-31 Sinar Harian: Remaja lemas ketika mandi bersama rakan di air terjun; 2026-12-31 Berita Harian: Pelajar lelaki 17 tahun ditemukan lemas
 - Lead: Seorang lelaki ditemukan lemas manakala rakannya masih hilang dalam kejadian di sebuah empangan berhampiran Kampung Tawas di sini pada Jumaat.Mayat lelaki berusia 34 tahun itu ditemukan terapung…
 
-### 66. Remaja maut selepas naik permainan Challenger di Pesta Pulau Pinang
+### 68. Remaja maut selepas naik permainan Challenger di Pesta Pulau Pinang
 
 - Sinar Harian (tier 1, ms), 2027-01-01T19:15:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
@@ -495,7 +510,7 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Remaja 16 tahun maut dihempap kontena; 2026-12-29 Sinar Harian: Gerakan sahkan tiada masalah dengan parti komponen PN Pulau Pinang
 - Lead: Seorang remaja perempuan meninggal dunia selepas menaiki permainan Challenger di Pesta Pulau Pinang yang diadakan di Kubang Menerong, Tasek Gelugor di sini pada malam Khamis.Difahamkan remaja berusia…
 
-### 67. Pusara Tun Dr Siti Hasmah tidak putus-putus dikunjungi rakyat
+### 69. Pusara Tun Dr Siti Hasmah tidak putus-putus dikunjungi rakyat
 
 - Utusan Malaysia (tier 1, ms), 2027-01-01T17:55:56+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
@@ -503,24 +518,10 @@
 - Possible earlier reports: 2026-12-31 Sinar Harian: 'Sehingga sekarang saya masih rasa kehilangannya' - Tun M mengenang Dr Hasmah
 - Lead: Biarpun sudah lebih tiga bulan Allahyarhamah Tun Dr.
 
-### 68. Communications Ministry, MCMC To Step Up Efforts Against Online Scams This Year - Teo
+### 70. Communications Ministry, MCMC To Step Up Efforts Against Online Scams This Year - Teo
 
 - Bernama (tier 1, en), 2027-01-01T16:47:17+08:00. Relevance 15, confidence 0.95. Time assumed.
 - Signals: campus_geo, scam
 - Link: http://www.bernama.com/en/news.php?id=2653993
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-to-intensify-anti-scam-drive-as-losses-reach-rm173b/249198)
 - Lead: KULAI, Jan 1 (Bernama) -- The Communications Ministry, in collaboration with the Malaysian Communications and Multimedia Commission (MCMC), will continue to step up efforts to address the threat of…
-
-### 69. Two Indian Seafarers Missing After Liberia-Flagged Tanker Attacked Near Strait Of Hormuz
-
-- Bernama (tier 1, en), 2027-01-01T16:47:17+08:00. Relevance 15, confidence 0.9. Time assumed.
-- Signals: safety_death
-- Link: http://www.bernama.com/en/news.php?id=2653983
-- Lead: NEW DELHI, Jan 1 (Bernama-Anadolu) -- India said early Friday that two Indian seafarers are among three crew members missing after a Liberia-flagged tanker came under attack while heading towards…
-
-### 70. ‘Tak nak tidur, takut ayah sedih dan menangis’ - Kata-kata Adam sebelum maut dipatuk ular
-
-- Sinar Harian (tier 1, ms), 2027-01-01T16:25:00+08:00. Relevance 15, confidence 0.9.
-- Signals: safety_death, school
-- Link: https://www.sinarharian.com.my/article/810770/berita/semasa/tak-nak-tidur-takut-ayah-sedih-dan-menangis---kata-kata-adam-sebelum-maut-dipatuk-ular
-- Lead: Seorang kanak-kanak lelaki orang kurang upaya (OKU) meninggal dunia dipercayai dipatuk ular di dalam bilik air rumahnya di Kampung Air Tawar, dekat Kampung Raja, di sini, malam Khamis.Muhammad Adam…
