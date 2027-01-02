@@ -1,8 +1,8 @@
 # UTM risk brief feed
 
-- As of: 2027-01-02T08:47:43+08:00 (MYT). Window: last 24 hours, from 2027-01-01T08:47:43+08:00.
-- Stories in window: 290. Relevant: 136. Listed below: 70. Duplicates merged: 124. UTM named: 0. UTM/HE-linked: 30.
-- Feeds OK: 5 of 13. Failed: Google News: Bernama, Google News: UTM (EN), Google News: UTM (BM), Google News: Malaysian HE (EN), Google News: KPT / UA (BM), Google News: rankings, Google News: Johor campus area (BM), Google News: peer universities.
+- As of: 2027-01-02T09:47:17+08:00 (MYT). Window: last 24 hours, from 2027-01-01T09:47:17+08:00.
+- Stories in window: 288. Relevant: 134. Listed below: 70. Duplicates merged: 127. UTM named: 0. UTM/HE-linked: 30.
+- Feeds OK: 13 of 13.
 - Schema 2.3. Same-language duplicates are merged here; the same story in BM and English may still appear twice and should be merged when writing the brief.
 - Memory goes back to 2026-12-28 (keeps 14 days). 'Possible earlier reports' share rare words with the headline; check that they are the same story.
 
@@ -253,7 +253,7 @@
 
 ### 35. DNA match confirms death of Malaysian firefighter missing for four months after Nepal floods
 
-- Malay Mail (tier 2, en), 2027-01-02T08:13:00+08:00. Relevance 27, confidence 0.8. New this run.
+- Malay Mail (tier 2, en), 2027-01-02T08:13:00+08:00. Relevance 27, confidence 0.8.
 - Signals: env_health, safety_death
 - Link: https://www.malaymail.com/news/malaysia/2027/01/02/dna-match-confirms-death-of-malaysian-firefighter-missing-for-four-months-after-nepal-floods/249218
 - Lead: Senior Fire Officer II Mohd Fakhrul Munir Mohd Isa, better known as Loe, who was reported missing in last year’s floods in Nepal, has been confirmed dead. His wife, Hani Othman, 40, confirmed this when contacted by Bernama via WhatsApp.
@@ -306,21 +306,13 @@
 
 ### 42. Tiga beranak antara empat maut nahas tiga kenderaan di Yong Peng
 
-- Utusan Malaysia (tier 1, ms), 2027-01-01T11:45:23+08:00. Relevance 27, confidence 0.9.
+- Utusan Malaysia (tier 1, ms), 2027-01-01T11:45:23+08:00. Relevance 27, confidence 0.9. Developing.
 - Signals: ops, safety_death
 - Link: https://www.utusan.com.my/nasional/2027/01/tiga-beranak-antara-empat-maut-nahas-tiga-kenderaan-di-yong-peng/
-- Possible earlier reports: 2026-12-30 Sinar Harian: Nahas dua kenderaan: Kereta terbakar, pemandu rentung
+- Possible earlier reports: 2026-12-30 Sinar Harian: Nahas dua kenderaan: Kereta terbakar, pemandu rentung; 2027-01-01 Sinar Harian: Empat maut nahas tiga kenderaan, dua daripadanya rentung
 - Lead: Tiga beranak antara empat orang maut dalam nahas jalan raya membabitkan tiga kenderaan di Jalan Yong Peng–Chaah, Yong Peng, di sini, lewat malam tadi. Kemalangan yang berlaku menjelang ambang tahun baharu itu membabitkan kenderaan utiliti sukan (SUV) Lexus, Perodua Bezza dan Proton Exora yang terbakar sehingga 90 peratus.
 
-### 43. Empat maut nahas tiga kenderaan, dua daripadanya rentung
-
-- Sinar Harian (tier 1, ms), 2027-01-01T09:32:00+08:00. Relevance 27, confidence 0.9.
-- Signals: ops, safety_death
-- Link: https://www.sinarharian.com.my/article/810722/berita/semasa/empat-maut-nahas-tiga-kenderaan-dua-daripadanya-rentung
-- Possible earlier reports: 2026-12-30 Sinar Harian: Nahas dua kenderaan: Kereta terbakar, pemandu rentung
-- Lead: Empat individu termasuk dua kanak-kanak maut dalam kemalangan membabitkan tiga kenderaan di Jalan Yong Peng–Chaah, di sini, malam Khamis.Dua daripada mangsa ditemukan rentung di dalam sebuah kenderaan pelbagai guna (MPV) jenis Proton Exora yang terbakar kira-kira 90 peratus dalam kejadian itu.Komander Operasi, PBK I Zulmazi Ariffin berkata, seramai 17 anggota dari Balai Bomba dan Penyelamat (BBP) Yong Peng, BBP…
-
-### 44. JMF Officer Killed With Two Sons Shared Live Location On WhatsApp
+### 43. JMF Officer Killed With Two Sons Shared Live Location On WhatsApp
 
 - Bernama (tier 1, en), 2027-01-01T18:47:15+08:00. Relevance 25, confidence 0.95. Time assumed.
 - Signals: campus_geo, safety_death
@@ -328,44 +320,45 @@
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2027/01/01/we-thought-he-had-stopped-for-dinner-johor-military-officer-killed-with-two-sons-had-shared-live-location-on-whatsapp-family-says/249206)
 - Lead: PONTIAN, Jan 1 (Bernama) -- A Johor Military Force (JMF) officer, Lt Muhamad Farid Embok Mosik, who was killed with his two young sons in a crash last night, had shared his live location via WhatsApp during the journey, his family said.
 
-### 45. ‘Kami rancang nak pergi memancing’ - Hasrat terakhir pegawai JMF sebelum maut bersama dua anak
+### 44. ‘Kami rancang nak pergi memancing’ - Hasrat terakhir pegawai JMF sebelum maut bersama dua anak
 
 - Sinar Harian (tier 1, ms), 2027-01-01T16:17:00+08:00. Relevance 25, confidence 0.9.
 - Signals: campus_geo, safety_death
 - Link: https://www.sinarharian.com.my/article/810774/berita/semasa/kami-rancang-nak-pergi-memancing---hasrat-terakhir-pegawai-jmf-sebelum-maut-bersama-dua-anak
 - Lead: Kenangan mandi sungai dan memancing ikan antara perkara dibualkan mangsa kemalangan maut di Yong Peng, Allahyarham Leftenan Mohamad Farid Embok Mosik, 34, bersama-sama anak saudaranya, Riduan Abd Manap, pada pertemuan terakhir mereka pada satu majlis kenduri bulan lepas.Riduan, 46, berkata, hubungan arwah dan dirinya sangat rapat dan dia amat sebak apabila dimaklumkan Pegawai Askar Timbalan Setia Negeri Johor itu…
 
-### 46. SUV gagal memotong lori, pegawai JMF dan dua anak antara empat maut
+### 45. SUV gagal memotong lori, pegawai JMF dan dua anak antara empat maut
 
 - Sinar Harian (tier 1, ms), 2027-01-01T15:59:00+08:00. Relevance 25, confidence 0.9.
 - Signals: campus_geo, safety_death
 - Link: https://www.sinarharian.com.my/article/810767/berita/semasa/suv-gagal-memotong-lori-pegawai-jmf-dan-dua-anak-antara-empat-maut
+- Possible earlier reports: 2027-01-01 Sinar Harian: Empat maut nahas tiga kenderaan, dua daripadanya rentung
 - Lead: Tindakan sebuah kenderaan utiliti sukan (SUV) dipercayai cuba memotong lori di kawasan garisan berkembar berakhir tragedi apabila empat individu termasuk seorang pegawai Askar Timbalan Setia Negeri Johor (JMF) dan dua anak lelakinya maut dalam nahas di Batu 4, Jalan Yong Peng-Segamat di sini pada Khamis.Ketua Polis Daerah Batu Pahat, Asisten Komisioner Shahrulanuar Mushaddat Abdullah Sani berkata, kejadian berlaku…
 
-### 47. King and Queen express grief over death of military officer and two sons in Johor
+### 46. King and Queen express grief over death of military officer and two sons in Johor
 
 - Malay Mail (tier 2, en), 2027-01-01T13:25:00+08:00. Relevance 25, confidence 0.8.
 - Signals: campus_geo, safety_death
 - Link: https://www.malaymail.com/news/malaysia/2027/01/01/king-and-queen-express-grief-over-death-of-military-officer-and-two-sons-in-johor/249169
-- Possible earlier reports: 2026-12-31 Bernama: Senior RMAF Officer Held Over Alleged Misuse Of Military Assets For Smuggling; 2026-12-31 Bernama: King, Queen Extend New Year 2027 Greetings To Malaysians
+- Possible earlier reports: 2026-12-31 Bernama: King, Queen Extend New Year 2027 Greetings To Malaysians
 - Lead: The King and Queen of Malaysia, His Majesty Sultan Ibrahim and Her Majesty Raja Zarith Sofiah, have extended their condolences to the family of Johor Military Force (ATSNJ) officer, Lt Mohd Farid Embok Mosik, who was killed in a road accident along Jalan Yong Peng-Cha’ah in Batu Pahat, last night, together with his two sons.
 
-### 48. King, Queen Extend Condolences To Family Of ATSNJ Officer Killed In Crash With Two Sons
+### 47. King, Queen Extend Condolences To Family Of ATSNJ Officer Killed In Crash With Two Sons
 
 - Bernama (tier 1, en), 2027-01-01T13:19:09+08:00. Relevance 25, confidence 0.9.
 - Signals: campus_geo, safety_death
 - Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kejFOZWhoSER5UnBGMXdxQ05LSXpocVB6bjJMQ0lPVnlzM3ZQR09Bckg2SW9KNlV5WmF2QVhhSDAzTXV2MWVYTDRoQVQxUWpLZzNKdmphU0loZw?oc=5
-- Possible earlier reports: 2026-12-31 Bernama: King, Queen Extend New Year 2027 Greetings To Malaysians
+- Possible earlier reports: 2026-12-31 Bernama: King, Queen Extend New Year 2027 Greetings To Malaysians; 2027-01-01 Malay Mail: King and Queen extend warm New Year wishes, call for unity and mutual respect
 - Lead: JOHOR BAHRU, Jan 1 (Bernama) -- The King and Queen of Malaysia, His Majesty Sultan Ibrahim and Her Majesty Raja Zarith Sofiah, have extended their condolences to the family of Johor Military Force (ATSNJ) officer, Lt Mohd Farid Embok Mosik, who was killed in a road accident along Jalan Yong Peng-Cha’ah in Batu Pahat, last night, together with his two sons.
 
-### 49. Kenduri akikah jadi kenangan terakhir, pegawai JMF maut bersama dua anak
+### 48. Kenduri akikah jadi kenangan terakhir, pegawai JMF maut bersama dua anak
 
 - Sinar Harian (tier 1, ms), 2027-01-01T12:39:00+08:00. Relevance 25, confidence 0.9.
 - Signals: campus_geo, safety_death
 - Link: https://www.sinarharian.com.my/article/810743/berita/semasa/kenduri-akikah-jadi-kenangan-terakhir-pegawai-jmf-maut-bersama-dua-anak
 - Lead: Kenduri akikah di kampung pada awal bulan lalu menjadi pertemuan terakhir Riduan Abd Manaf, 40, bersama arwah pakcik saudaranya, Leftenan Mohamad Farid Embok Mosik, 34, pegawai Askar Timbalan Setia Negeri Johor (JMF) yang maut dalam nahas empat kenderaan di Jalan Yong Peng–Segamat, dekat Lam Lee, malam Khamis.Menurut Riduan yang merupakan anak saudara mangsa, arwah yang menetap di Johor Bahru itu sempat pulang ke…
 
-### 50. 4, including 2 children, killed in Johor crash
+### 49. 4, including 2 children, killed in Johor crash
 
 - Free Malaysia Today (tier 2, en), 2027-01-01T10:36:56+08:00. Relevance 25, confidence 0.8.
 - Signals: campus_geo, safety_death
@@ -373,15 +366,16 @@
 - Possible earlier reports: 2026-12-31 Bernama: No Malaysians Involved In Turkiye Bus Crash That Killed 23
 - Lead: The accident at Jalan Yong Peng-Cha’ah in Batu Pahat, Johor, involved two cars and an SUV. (Facebook pic) BATU PAHAT: Four people, including two children, were killed in an accident involving three vehicles at Jalan Yong Peng-Cha’ah here last night.
 
-### 51. Nahas bas pelancong: Wanita maut disahkan warga Indonesia
+### 50. Nahas bas pelancong: Wanita maut disahkan warga Indonesia
 
 - Sinar Harian (tier 1, ms), 2027-01-01T19:46:00+08:00. Relevance 23, confidence 0.95.
 - Signals: intl, safety_death
 - Link: https://www.sinarharian.com.my/article/810785/berita/semasa/nahas-bas-pelancong-wanita-maut-disahkan-warga-indonesia
 - Also reported by: Utusan Malaysia (https://www.utusan.com.my/nasional/2027/01/wanita-maut-kemalangan-bas-pelancong-disahkan-warga-indonesia/)
+- Possible earlier reports: 2027-01-01 Sinar Harian: Empat maut nahas tiga kenderaan, dua daripadanya rentung
 - Lead: Wanita yang maut dalam kemalangan membabitkan sebuah bas pelancongan di Jalan Batang Kali-Genting Highlands, di sini pada Jumaat disahkan warga Indonesia.Penolong Pengarah Operasi Jabatan Bomba dan Penyelamat Malaysia (JBPM) Selangor, Ashrul Riezal Asbar berkata, wanita berkenaan merupakan satu-satunya mangsa yang disahkan meninggal dunia dalam kejadian itu.Menurutnya, bas bernombor pendaftaran NEE 7738 itu membawa…
 
-### 52. Death Toll From Israeli Attacks In Gaza Rises To 10, Including 2 Children, On New Year’s Day
+### 51. Death Toll From Israeli Attacks In Gaza Rises To 10, Including 2 Children, On New Year’s Day
 
 - Bernama (tier 1, en), 2027-01-01T16:47:17+08:00. Relevance 23, confidence 0.9. Time assumed.
 - Signals: safety_death, intl
@@ -389,16 +383,16 @@
 - Possible earlier reports: 2026-12-31 Bernama: Avalanche Death Toll Feared To Reach 60 In Indian-Administered Kashmir; 2026-12-31 Bernama: Arab League Condemns Ongoing Israeli Attacks On Syria, Urges Immediate Withdrawal
 - Lead: GAZA CITY / ISTANBUL, Jan 1 (Bernama-Anadolu) -- Fresh Israeli attacks killed nine Palestinians, including two children and two women, across the Gaza Strip on Friday, while another Palestinian died from wounds sustained several days earlier, bringing the death toll on the first day of 2027 to 10, medical sources told Anadolu.
 
-### 53. Wanita maut tercampak keluar, tiga lagi tersepit nahas bas terbabas
+### 52. Wanita maut tercampak keluar, tiga lagi tersepit nahas bas terbabas
 
 - Sinar Harian (tier 1, ms), 2027-01-01T14:18:00+08:00. Relevance 23, confidence 0.95.
 - Signals: intl, safety_death
 - Link: https://www.sinarharian.com.my/article/810751/berita/semasa/wanita-maut-tercampak-keluar-tiga-lagi-tersepit-nahas-bas-terbabas
 - Also reported by: Utusan Malaysia (https://www.utusan.com.my/nasional/2027/01/bas-pelancong-bawa-28-individu-ke-genting-highlands-terbalik-seorang-maut-tercampak/)
-- Possible earlier reports: 2026-12-29 Sinar Harian: Wanita maut, suami cedera, motosikal berkuasa tinggi terbabas
+- Possible earlier reports: 2026-12-29 Sinar Harian: Wanita maut, suami cedera, motosikal berkuasa tinggi terbabas; 2027-01-01 Sinar Harian: Empat maut nahas tiga kenderaan, dua daripadanya rentung
 - Lead: Seorang wanita maut manakala tiga lagi cedera selepas sebuah bas pelancongan dipercayai membawa pelancong dari China terbabas sebelum terbalik dalam kemalangan di Jalan Batang Kali-Genting Highlands di sini pada Jumaat.Dalam kejadian kira-kira jam 11 pagi itu, bas berkenaan membawa seramai 27 penumpang terdiri daripada enam lelaki dewasa, 17 wanita dewasa dan empat kanak-kanak.Penolong Pengarah Operasi Jabatan Bomba…
 
-### 54. Ibu dan anak dicekup berkhalwat dalam rumah sama
+### 53. Ibu dan anak dicekup berkhalwat dalam rumah sama
 
 - Sinar Harian (tier 1, ms), 2027-01-01T19:55:00+08:00. Relevance 22, confidence 0.9.
 - Signals: campus_geo, sensitivity
@@ -406,28 +400,28 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Suspek curi pakaian dalam wanita di ampaian dicekup
 - Lead: Tindakan seorang lelaki bermalam di rumah bekas isterinya membawa padah apabila kedua-duanya ditahan kerana disyaki berkhalwat dalam pemeriksaan di sebuah rumah pangsa di Pasir Gudang, awal pagi Jumaat.Lebih mengejutkan, pemeriksaan penguat kuasa Jabatan Agama Islam Negeri Johor (JAINJ) turut menemukan ibu kepada wanita berkenaan bersama seorang lelaki berstatus duda di bilik berasingan dalam rumah sama.Menurut…
 
-### 55. Karyawan slams racist attacks on singer after IShowSpeed ayam gepuk controversy
+### 54. Karyawan slams racist attacks on singer after IShowSpeed ayam gepuk controversy
 
 - Free Malaysia Today (tier 2, en), 2027-01-01T11:03:38+08:00. Relevance 22, confidence 0.8.
 - Signals: sensitivity, reputation
 - Link: https://www.freemalaysiatoday.com/category/nation/2027/01/01/karyawan-slams-racist-attacks-on-singer-after-ishowspeed-ayam-gepuk-controversy
 - Lead: Singer Vanessa Reynauld accompanied American streamer IShowSpeed during his visit to Malaysia this week. PETALING JAYA: The Malaysian Artistes’ Association (Karyawan) has warned that it will act against those posting racist comments about singer Vanessa Reynauld following the backlash over her recommendation of ayam gepuk to American streamer IShowSpeed.
 
-### 56. Iranian Envoy To Vatican Urges Religious Leaders To Unite To End Wars, Achieve Lasting Peace
+### 55. Iranian Envoy To Vatican Urges Religious Leaders To Unite To End Wars, Achieve Lasting Peace
 
 - Bernama (tier 1, en), 2027-01-01T19:47:17+08:00. Relevance 20, confidence 0.9. Time assumed.
 - Signals: sensitivity, intl
 - Link: http://www.bernama.com/en/news.php?id=2654051
 - Lead: LONDON, Jan 1 (Bernama-IRNA) -- Iran’s Ambassador to the Vatican, Mohammad-Hossein Mokhtari, has stressed the need for the world to move beyond the logic of force and violence, calling for religious leaders to unite to end wars and establish lasting and just peace, the Islamic Republic News Agency (IRNA) reported.
 
-### 57. Enforcement of Cybercrime Act 2026 timely with spike in online scams, say cops
+### 56. Enforcement of Cybercrime Act 2026 timely with spike in online scams, say cops
 
 - Free Malaysia Today (tier 2, en), 2027-01-01T12:37:00+08:00. Relevance 17, confidence 0.8.
 - Signals: scam, policy
 - Link: https://www.freemalaysiatoday.com/category/nation/2027/01/01/enforcement-of-cybercrime-act-2026-timely-with-spike-in-online-scams-say-cops
 - Lead: Bukit Aman CCID director Rusdi Isa said police recorded 61,876 online scam cases between January and November 2026 involving losses of RM1.73 billion.
 
-### 58. Akta Jenayah Siber 2026 perluas tindakan terhadap ancaman digital
+### 57. Akta Jenayah Siber 2026 perluas tindakan terhadap ancaman digital
 
 - Sinar Harian (tier 1, ms), 2027-01-01T10:38:00+08:00. Relevance 17, confidence 0.9.
 - Signals: scam, policy
@@ -435,36 +429,37 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Agong perkenan Akta Jenayah Siber 2026, kuat kuasa 1 Januari ini - PMO; 2026-12-30 Sinar Harian: Akta Jenayah Siber 2026 berkuat kuasa 1 Januari, perluas skop kesalahan siber - MKN; 2026-12-31 Sinar Harian: Ancaman siber: BNM ingatkan rakyat lindungi maklumat perbankan
 - Lead: Penipuan digital, kecurian identiti dan penyalahgunaan teknologi kecerdasan buatan (AI) antara ancaman jenayah siber yang bakal ditangani menerusi penguatkuasaan Akta Jenayah Siber 2026 (Akta…
 
-### 59. Two men found dead in separate incidents in Ipoh and Putrajaya, another still missing
+### 58. Two men found dead in separate incidents in Ipoh and Putrajaya, another still missing
 
-- Malay Mail (tier 2, en), 2027-01-02T08:25:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Malay Mail (tier 2, en), 2027-01-02T08:25:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.malaymail.com/news/malaysia/2027/01/02/two-men-found-dead-in-separate-incidents-in-ipoh-and-putrajaya-another-still-missing/249227
 - Lead: One of two men reported missing after they were believed to have jumped into a river near Empangan Tepi Lebuh Raya in Kampung Tawas here was found dead in Sungai Kati, near the Merdeka Garden Bridge,…
 
-### 60. Police suspect brake problems in Genting Highlands tour bus crash that killed Indonesian woman, injured 24
+### 59. Police suspect brake problems in Genting Highlands tour bus crash that killed Indonesian woman, injured 24
 
-- Malay Mail (tier 2, en), 2027-01-02T08:14:00+08:00. Relevance 15, confidence 0.8. New this run.
+- Malay Mail (tier 2, en), 2027-01-02T08:14:00+08:00. Relevance 15, confidence 0.8.
 - Signals: safety_death
 - Link: https://www.malaymail.com/news/malaysia/2027/01/02/police-suspect-brake-problems-in-genting-highlands-tour-bus-crash-that-killed-indonesian-woman-injured-24/249221
 - Possible earlier reports: 2026-12-31 Bernama: Woman Killed, Three-Year-Old Daughter Seriously Injured After Lorry Overturns In Rembau; 2026-12-31 Bernama: 23 Killed, 25 Injured As Tour Bus Plunges Off Cliff In Eastern Turkiye; 2026-12-31 Bernama: No Malaysians Involved In Turkiye Bus Crash That Killed 23
 - Lead: Brake problems are believed to have caused a tour bus to veer off the road and overturn on Jalan Batang Kali-Genting Highlands near here yesterday, killing an Indonesian woman.
 
-### 61. 'Saya cuba tenangkan budak itu, 15 minit kemudian ibunya meninggal dunia'
+### 60. 'Saya cuba tenangkan budak itu, 15 minit kemudian ibunya meninggal dunia'
 
 - Harian Metro (tier 2, ms), 2027-01-01T23:49:00+08:00. Relevance 15, confidence 0.72.
 - Signals: safety_death
 - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1NudmVYVWRRcVlaNEk5d0dXMWFqeTNDcDR4V0NZaEhwNFMwQjh5S2RWc0trbU9NWHRXTXdMV2J3amNlWXFCeGNEbDlVempLaUNEUTViNmhnc0NGZTBIMmVJN3k4ZUZQOElQQUtmRDR0MU45MVB2MUdieXBsVzZKeDhQX3hDTzQ?oc=5
 - Possible earlier reports: 2026-12-30 Sinar Harian: Lelaki tinggal sendirian ditemukan meninggal dunia dalam rumah
 
-### 62. PM Anwar Extends Condolences Over Death Of BJ Habibie's Son
+### 61. PM Anwar Extends Condolences Over Death Of BJ Habibie's Son
 
-- Bernama (tier 1, en), 2027-01-01T23:47:20+08:00. Relevance 15, confidence 0.9. Time assumed.
+- Bernama (tier 1, en), 2027-01-01T23:47:20+08:00. Relevance 15, confidence 0.95. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2654102
+- Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2027/01/02/anwar-recalls-enduring-bond-with-bj-habibies-family-after-death-of-former-indonesian-presidents-son/249219)
 - Lead: KUALA LUMPUR, Jan 1 (Bernama) -- Prime Minister Datuk Seri Anwar Ibrahim has extended his condolences to the family of the late former Indonesian president B.J.
 
-### 63. Woman Dies Of Suspected Heart Attack At Pesta Pulau Pinang
+### 62. Woman Dies Of Suspected Heart Attack At Pesta Pulau Pinang
 
 - Bernama (tier 1, en), 2027-01-01T21:47:17+08:00. Relevance 15, confidence 0.95. Time assumed.
 - Signals: safety_death
@@ -473,28 +468,28 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Gerakan sahkan tiada masalah dengan parti komponen PN Pulau Pinang; 2026-12-30 Sinar Harian: Rashidi tarik balik peletakan jawatan, UMNO Pulau Pinang tidak dimaklumkan
 - Lead: KEPALA BATAS, Jan 1 (Bernama) -- A local woman died after suffering a suspected heart attack while on the "Challenger" ride at Pesta Pulau Pinang in Kubang Menerong near here last night.
 
-### 64. Kepulangan Leftenan Mohamad Farid berakhir tragedi
+### 63. Kepulangan Leftenan Mohamad Farid berakhir tragedi
 
 - Utusan Malaysia (tier 1, ms), 2027-01-01T21:40:10+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
 - Link: https://www.utusan.com.my/terkini/2027/01/kepulangan-leftenan-mohamad-farid-berakhir-tragedi/
 - Lead: Ahli keluarga tidak menyangka Kepulangan Leftenan Mohamad Farid Embok Mosik, 34, yang dinanti bertukar menjadi detik hitam buat mereka sekeluarga setelah arwah bersama dua anak lelakinya maut dalam…
 
-### 65. One Of Two Men Reported Missing In Ipoh River Found Dead
+### 64. One Of Two Men Reported Missing In Ipoh River Found Dead
 
 - Bernama (tier 1, en), 2027-01-01T20:43:00+08:00. Relevance 15, confidence 0.82.
 - Signals: safety_death
 - Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTHhNdVNzbWhxMkFkR0VVamlzdTIxd1psdThpSmlMQWI2UTZFMkNJVlF3RjZJRDVnbV9pYXpmRkhnenhwUnp6VVEtdGtOd0FrdGxhdzZFeTFDUmhPd0Exa0hkbmVjZ2s?oc=5
 - Possible earlier reports: 2026-12-28 Malay Mail: Missing fisherman taken by crocodile in Lahad Datu found dead on third day of search; 2026-12-29 Malay Mail: Man, 63, found dead after falling into river while heading to farm in Kelantan; 2026-12-31 Bernama: Remand For Three Men Extended Over Murder Of Woman Found In Tumpat River
 
-### 66. Nephew Recalls Childhood Bond With JMF Officer Killed In Yong Peng Crash
+### 65. Nephew Recalls Childhood Bond With JMF Officer Killed In Yong Peng Crash
 
 - Bernama (tier 1, en), 2027-01-01T19:47:17+08:00. Relevance 15, confidence 0.9. Time assumed.
 - Signals: safety_death
 - Link: http://www.bernama.com/en/news.php?id=2654060
 - Lead: BATU PAHAT, Jan 1 (Bernama) -- Fond childhood memories shared with his uncle during a family aqiqah ceremony in Kampung Parit Stan, Benut, last month have taken on a deeper meaning for Riduan Abd…
 
-### 67. Lelaki lemas, rakan masih hilang di empangan
+### 66. Lelaki lemas, rakan masih hilang di empangan
 
 - Sinar Harian (tier 1, ms), 2027-01-01T19:24:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
@@ -502,7 +497,7 @@
 - Possible earlier reports: 2026-12-31 Sinar Harian: Remaja lemas ketika mandi bersama rakan di air terjun; 2026-12-31 Berita Harian: Pelajar lelaki 17 tahun ditemukan lemas
 - Lead: Seorang lelaki ditemukan lemas manakala rakannya masih hilang dalam kejadian di sebuah empangan berhampiran Kampung Tawas di sini pada Jumaat.Mayat lelaki berusia 34 tahun itu ditemukan terapung…
 
-### 68. Remaja maut selepas naik permainan Challenger di Pesta Pulau Pinang
+### 67. Remaja maut selepas naik permainan Challenger di Pesta Pulau Pinang
 
 - Sinar Harian (tier 1, ms), 2027-01-01T19:15:00+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
@@ -510,7 +505,7 @@
 - Possible earlier reports: 2026-12-29 Sinar Harian: Remaja 16 tahun maut dihempap kontena; 2026-12-29 Sinar Harian: Gerakan sahkan tiada masalah dengan parti komponen PN Pulau Pinang
 - Lead: Seorang remaja perempuan meninggal dunia selepas menaiki permainan Challenger di Pesta Pulau Pinang yang diadakan di Kubang Menerong, Tasek Gelugor di sini pada malam Khamis.Difahamkan remaja berusia…
 
-### 69. Pusara Tun Dr Siti Hasmah tidak putus-putus dikunjungi rakyat
+### 68. Pusara Tun Dr Siti Hasmah tidak putus-putus dikunjungi rakyat
 
 - Utusan Malaysia (tier 1, ms), 2027-01-01T17:55:56+08:00. Relevance 15, confidence 0.9.
 - Signals: safety_death
@@ -518,10 +513,17 @@
 - Possible earlier reports: 2026-12-31 Sinar Harian: 'Sehingga sekarang saya masih rasa kehilangannya' - Tun M mengenang Dr Hasmah
 - Lead: Biarpun sudah lebih tiga bulan Allahyarhamah Tun Dr.
 
-### 70. Communications Ministry, MCMC To Step Up Efforts Against Online Scams This Year - Teo
+### 69. Communications Ministry, MCMC To Step Up Efforts Against Online Scams This Year - Teo
 
 - Bernama (tier 1, en), 2027-01-01T16:47:17+08:00. Relevance 15, confidence 0.95. Time assumed.
 - Signals: campus_geo, scam
 - Link: http://www.bernama.com/en/news.php?id=2653993
 - Also reported by: Malay Mail (https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-to-intensify-anti-scam-drive-as-losses-reach-rm173b/249198)
 - Lead: KULAI, Jan 1 (Bernama) -- The Communications Ministry, in collaboration with the Malaysian Communications and Multimedia Commission (MCMC), will continue to step up efforts to address the threat of…
+
+### 70. Two Indian Seafarers Missing After Liberia-Flagged Tanker Attacked Near Strait Of Hormuz
+
+- Bernama (tier 1, en), 2027-01-01T16:47:17+08:00. Relevance 15, confidence 0.9. Time assumed.
+- Signals: safety_death
+- Link: http://www.bernama.com/en/news.php?id=2653983
+- Lead: NEW DELHI, Jan 1 (Bernama-Anadolu) -- India said early Friday that two Indian seafarers are among three crew members missing after a Liberia-flagged tanker came under attack while heading towards…
